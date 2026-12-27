@@ -1,12 +1,13 @@
 ---
-aliases:
-  - 
+aliases: []
 category: PM
 updated: 2025-09-27
 tags:
   - documentation
   - ML_Tools
   - architecture
+description: "Generating HTML documentation from Python docstrings"
+type: tool
 ---
 ## **pdoc Overview**
 
@@ -69,5 +70,4 @@ This command creates documentation for all Python files in `scripts/` and output
 | Purpose         | Command                                                |
 | --------------- | ------------------------------------------------------ |
 | Generate HTML   | `pdoc your_module.py --output-dir docs`                |
-| Force overwrite | `pdoc --html --force --output-dir docs your_module.py` |
 | Live preview    | `pdoc your_module.py`                                  |

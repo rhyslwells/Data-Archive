@@ -1,10 +1,11 @@
 ---
-aliases:
-- null
+aliases: []
 category: PM
 updated: 2025-09-27
 tags:
 - deep_learning
+description: "Using reinforcement learning in adaptive learning systems"
+type: concept
 ---
 Adaptive Learning Systems
 

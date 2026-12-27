@@ -4,6 +4,8 @@ category: PM
 updated: 2025-09-27
 tags:
 - communication
+description: "A high-level model of business entities and their relationships"
+type: concept
 ---
 Conceptual Model
    - Entities: Customer, Order, Book

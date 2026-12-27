@@ -1,3 +1,11 @@
+---
+aliases: []
+category: PM
+tags:
+  - communication
+description: "Using formal communication frameworks as a deliberate reference"
+type: reference
+---
 #communication #frameworks #professional_development
 
 
@@ -5,7 +13,7 @@ Related:
 * [[Minto Pyramid Principle]]
 * [[Locus of Control]]
 * [[Being a Facilitator]]
-* [[Tell me about yourself question]]
+* [[Tell Me About Yourself Question]]
 * [[STAR Job Interview Method]]
 
 Different communication paradigms tend to be applied implicitly in day-to-day work. In practice, most people draw on multiple structures without explicitly naming them. The value of a formal framework is not that it replaces instinct, but that it provides a ==reference model== that can be deliberately applied when clarity, persuasion, or executive alignment is required.

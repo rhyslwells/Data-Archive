@@ -5,8 +5,10 @@ updated: 2025-09-27
 tags:
 - documentation
 - modeling
+description: "Unified Modeling Language and tools for drawing it"
+type: concept
 ---
-Universal modeling language.
+Unified Modeling Language.
 
 Sometimes diagrams are good enough.
 

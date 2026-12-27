@@ -2,7 +2,10 @@
 aliases: []
 category: PM
 updated: 2025-09-27
-tags: []
+tags:
+  - management
+description: "Notes on justifying, planning and delivering data science work"
+type: concept
 ---
 Data wrangling is the biggest job
 

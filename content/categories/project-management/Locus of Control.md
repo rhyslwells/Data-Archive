@@ -2,7 +2,10 @@
 aliases: []
 category: PM
 updated: 2026-03-11
-tags: []
+tags:
+  - career
+description: "Whether outcomes are seen as driven by your actions or by outside forces"
+type: concept
 ---
 ## Internal vs External Locus of Control
 

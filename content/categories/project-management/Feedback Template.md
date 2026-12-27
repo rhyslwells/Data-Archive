@@ -1,10 +1,11 @@
 ---
-aliases:
-- null
+aliases: []
 category: PM
 updated: 2025-09-27
 tags:
 - documentation
+description: "Template for giving feedback, graded by how strongly it is meant"
+type: reference
 ---
 - Praise: I really appreciate your work on this
     

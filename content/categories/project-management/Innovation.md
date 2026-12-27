@@ -5,6 +5,8 @@ updated: 2025-12-29
 tags:
   - change
   - innovation
+description: "Creating and applying change that produces sustained value"
+type: concept
 ---
 **Innovation** is the deliberate creation and application of change that produces sustained value. It involves introducing new or improved ways of working, delivering, or deciding that materially alter outcomes. Innovation is not limited to new technology. It can occur in:
 

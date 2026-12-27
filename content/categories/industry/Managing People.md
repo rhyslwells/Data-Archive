@@ -44,7 +44,7 @@ Burnout:
 BlueSky thinking
 - creative thinking, and an enviroment for it.
 - Reqard risk taking, processes for submitting ideas: setting aside time.
-- ideas should move to prototyping, is there a process for this: [[Process for prototyping]]: problems statmenet and assessment
+- ideas should move to prototyping, is there a process for this: [[Process for Prototyping]]: problems statmenet and assessment
 - Ensure prototype are linked to buiesness problems
 - Remember to [[Showcase Value]] you are demonstrating
 

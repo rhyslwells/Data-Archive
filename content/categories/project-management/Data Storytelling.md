@@ -1,6 +1,11 @@
 ---
-tags: []
+tags:
+  - communication
+  - visualization
 category: PM
+aliases: []
+description: "Using narrative and simple visuals to motivate action from data"
+type: method
 ---
 Plot to go on the quest.
 

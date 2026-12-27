@@ -9,7 +9,7 @@ tags:
 ER Diagrams are a visual representation of the database structure.
 
 Related:
-- [[Why use ER diagrams]]
+- [[Why Use ER Diagrams]]
 - [[Mermaid]]
 #### Example
 

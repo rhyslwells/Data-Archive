@@ -31,5 +31,5 @@ Use a formula to design a prompt.
 - What’s the smallest next step to test this idea?
 
 ### Related
-- [[Asking questions]]
+- [[Asking Questions]]
 - [[Code Prompting with AI]]

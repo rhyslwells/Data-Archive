@@ -5,6 +5,8 @@ category: PM
 updated: 2025-09-27
 tags:
 - business
+description: "A structured approach to moving people and organisations to a new state"
+type: concept
 ---
 Change management is a structured approach to transitioning individuals, teams, and organizations from a current state to a desired future state. It involves
 - preparing, 

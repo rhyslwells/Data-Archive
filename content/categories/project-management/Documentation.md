@@ -1,11 +1,12 @@
 ---
-aliases:
-- null
+aliases: []
 category: PM
 updated: 2025-09-27
 tags:
 - communication
 - documentation
+description: "Ways of transferring ideas, with documentation tools"
+type: concept
 ---
 How you transfer ideas.
 

@@ -1,10 +1,13 @@
 ---
-aliases: []
+aliases:
+  - JTBD
 category: PM
 updated: 2025-09-27
 tags:
 - business
 - communication
+description: "Framing customer needs as the job a product is hired to do"
+type: method
 ---
 ## Jobs to Be Done (JTBD) Framework
 
@@ -15,7 +18,7 @@ It focuses instead on the progress the customer seeks to make in a specific situ
 
 | Dimension    | Meaning | Example |
 |:-------------|:--------|:--------|
-| Physical     | Tangible actions or bodily experiences | A runner buys lightweight shoes to reduce foot strain. |
+| Social       | How the customer wants to be seen by others | Choosing an electric car to be seen as environmentally aware. |
 | Emotional    | Feelings, status, identity concerns | A luxury car purchase to feel powerful or successful. |
 | Functional   | Practical tasks to accomplish | Buying accounting software to automate expense reports. |
 ## Pains and Gains
@@ -36,7 +39,7 @@ https://www.strategyzer.com/library/the-value-proposition-canvas
 The idea is "fit" — your solution should tightly align with the customer's pains, gains, and jobs.
 
 Example:  
-If small business owners "hire" a service to handle taxes (functional), feel relief (emotional), and save time (physical), a fractional CFO service could offer that — if positioned correctly.
+If small business owners "hire" a service to handle taxes (functional), feel relief (emotional), and look organised to their accountant or lender (social), a fractional CFO service could offer that — if positioned correctly.
 
 ![[Pasted image 20250427074650.png]]
 

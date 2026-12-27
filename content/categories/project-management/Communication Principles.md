@@ -4,6 +4,8 @@ category: PM
 updated: 2025-09-27
 tags:
 - communication
+description: "Diagrams summarising communication principles"
+type: reference
 ---
 [[Project Management Portal]]
 

@@ -2,7 +2,10 @@
 aliases: []
 category: PM
 updated: 2026-03-11
-tags: []
+tags:
+  - communication
+description: "Structuring communication with the conclusion first"
+type: method
 ---
 Minto Pyramid Principle
 Barbara Minto communications 

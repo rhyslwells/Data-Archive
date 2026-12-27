@@ -2,7 +2,11 @@
 aliases: []
 category: PM
 updated: 2026-03-11
-tags: []
+tags:
+  - career
+  - communication
+description: "A formula for answering the opening interview question"
+type: method
 ---
 ### Tell me about yourself question
 

@@ -6,6 +6,8 @@ tags:
 - business
 - documentation
 - software
+description: "The future cost of development shortcuts, and how to reduce it"
+type: concept
 ---
 Technical debt refers to the concept in software development where developers take shortcuts or make suboptimal decisions to speed up the delivery of a project. 
 

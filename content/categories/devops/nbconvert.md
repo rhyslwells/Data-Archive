@@ -34,7 +34,7 @@ See:
 
 ### 2. Converting to Reveal.js Slides: [[Reveal.js]]
 
-Turn a notebook into an interactive slideshow: See [[nbconvert slideshows]]
+Turn a notebook into an interactive slideshow: See [[nbconvert Slideshows|nbconvert slideshows]]
 
 ```bash
 jupyter nbconvert notebook.ipynb --to slides --post serve

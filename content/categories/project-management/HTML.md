@@ -4,6 +4,8 @@ category: PM
 updated: 2025-09-27
 tags:
 - documentation
+description: "The markup format for web pages, reports and prototypes"
+type: tool
 ---
 An HTML file is the foundational format for structuring content on the web. 
 

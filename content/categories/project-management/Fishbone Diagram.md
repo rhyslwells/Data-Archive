@@ -5,6 +5,8 @@ updated: 2025-09-27
 tags:
 - communication
 - documentation
+description: "Root cause analysis using a fishbone diagram and the 5 Whys"
+type: method
 ---
 Fishbone diagram
 [[Documentation & Meetings]]

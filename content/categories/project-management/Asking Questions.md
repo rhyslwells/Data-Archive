@@ -8,6 +8,8 @@ tags:
 - GenAI
 - learning
 - NLP
+description: "What makes a good question, and the main types"
+type: method
 ---
 ### Why Ask Better Questions?
 

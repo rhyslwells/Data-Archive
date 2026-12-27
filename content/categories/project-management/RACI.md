@@ -2,7 +2,10 @@
 aliases: []
 category: PM
 updated: 2025-09-27
-tags: []
+tags:
+  - management
+description: "Clarifying who is responsible, accountable, consulted and informed"
+type: method
 ---
 RACI is a [[Project Management]] and organizational tool used to define and clarify the roles and responsibilities of individuals within a project or a process. 
 

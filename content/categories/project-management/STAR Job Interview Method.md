@@ -2,7 +2,11 @@
 aliases: []
 category: PM
 updated: 2026-03-11
-tags: []
+tags:
+  - career
+  - communication
+description: "Answering behavioural interview questions with situation, task, action and result"
+type: method
 ---
 ## STAR Job Interview Method
 

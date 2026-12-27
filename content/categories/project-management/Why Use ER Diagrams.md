@@ -4,6 +4,8 @@ category: PM
 updated: 2025-09-27
 tags:
 - documentation
+description: "Why to clean data before drawing an ER diagram"
+type: concept
 ---
 Cleaning a dataset before creating an [[ER Diagrams|ER diagram]] is crucial for ensuring accuracy and reliability in your database design
 

@@ -2,7 +2,11 @@
 aliases: []
 category: PM
 updated: 2025-09-27
-tags: []
+tags:
+  - business
+  - communication
+description: "Keeping stakeholders informed, aligned and involved in a project"
+type: method
 ---
 Purpose
 * Ensure stakeholders understand the relevance and impact of the solution.

@@ -66,13 +66,13 @@ To do:
 
 ## Project Management
 
-### [[Jobs to be done]]
+### [[Jobs to Be Done]]
 - Understanding pains and gains helps you design solutions that reduce {{pains and create gains}}.
 
-### [[Asking questions]]
+### [[Asking Questions]]
 - A good question is characterized by being {{purposeful, contextual, open/expansive, challenging, precise, and sequenced}}.
 - Asking better questions enhances {{thinking, learning, problem-solving, and communication}}.
-### [[Communication principles]]
+### [[Communication Principles]]
 - The main goal of effective communication is to {{enhance clarity and engagement}} in discussions.
     
 

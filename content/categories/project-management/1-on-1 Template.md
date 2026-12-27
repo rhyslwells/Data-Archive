@@ -4,6 +4,8 @@ category: PM
 updated: 2025-09-27
 tags:
 - documentation
+description: "Meeting template for decisions, actions, discussion topics and updates"
+type: reference
 ---
 - Decisions
     - [Your name] _add decisions that need to be made_

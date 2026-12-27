@@ -1,8 +1,12 @@
 ---
-aliases: []
+aliases:
+  - REX
 category: PM
 updated: 2025-09-27
-tags: []
+tags:
+  - documentation
+description: "Form for capturing lessons from a delivered project"
+type: reference
 ---
 This document is a "Return of Experience" (REX) form from (Business Support & Performance) Department, focusing on a project delivered.
   

@@ -4,8 +4,10 @@ category: PM
 updated: 2025-09-27
 tags:
 - communication
+description: "HTML framework for making slide presentations"
+type: tool
 ---
-[[html]] presentation framework for making slides.
+[[HTML|html]] presentation framework for making slides.
 
 Course:
 - https://www.youtube.com/watch?v=a6ioNtv2H-E&ab_channel=CodinginPublic
@@ -13,5 +15,5 @@ Course:
 See: https://github.com/hakimel/reveal.js/tree/master?tab=readme-ov-file
 
 Related:
-- [[nbconvert slideshows]]
+- [[nbconvert Slideshows|nbconvert slideshows]]
 

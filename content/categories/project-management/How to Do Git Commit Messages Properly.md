@@ -4,6 +4,8 @@ category: PM
 updated: 2025-09-27
 tags:
 - process
+description: "Structure and examples of good Git commit messages"
+type: method
 ---
 ## Structure of a good [[Git]] Commit Message
 

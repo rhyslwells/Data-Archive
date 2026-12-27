@@ -9,7 +9,7 @@ An EPUB (short for *electronic publication*) file is a widely used open eBook fo
 
 ### Key Features of EPUB
 - Reflowable Text: The content adjusts to screen size, font preferences, and orientation. This is ideal for smartphones, tablets, and e-readers like Kobo or Apple Books.
-- [[html]] + CSS Based: Internally, an EPUB file is a compressed archive (`.zip`) that contains HTML files, images, stylesheets, metadata, and a manifest.
+- [[HTML|html]] + CSS Based: Internally, an EPUB file is a compressed archive (`.zip`) that contains HTML files, images, stylesheets, metadata, and a manifest.
 - Navigation: It supports table of contents, internal links, and chapters for easy navigation.
 - Supports Rich Media: EPUB 3 can include audio, video, interactive elements, and MathML.
 

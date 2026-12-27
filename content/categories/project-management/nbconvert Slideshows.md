@@ -1,11 +1,12 @@
 ---
-aliases:
-- null
+aliases: []
 category: PM
 updated: 2025-09-27
 tags:
 - communication
 - documentation
+description: "Turning Jupyter notebooks into slideshows"
+type: tool
 ---
 This tool converts [[ipynb]] into a slideshow.
 

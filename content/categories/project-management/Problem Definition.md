@@ -1,11 +1,11 @@
 ---
-aliases:
-- null
+aliases: []
 category: PM
 updated: 2025-09-27
 tags:
 - communication
 type: process
+description: "Questions for framing a machine learning problem"
 ---
 # What is involved:
 
