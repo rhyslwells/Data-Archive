@@ -21,7 +21,7 @@ Reinforcement Learning ( [[Reinforcement learning|RL]]) is a branch of machine l
 
 [[Q-Learning]]
 [[Deep Q-Learning]]
-[[Sarsa]]
+[[SARSA]]
 #### Components
 
 - Agent: An entity that interacts with the environment and learns to optimize its actions based on rewards.

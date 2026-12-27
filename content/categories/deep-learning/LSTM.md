@@ -7,10 +7,21 @@ updated: 2025-09-27
 tags:
 - deep_learning
 - time_series
+description: "Recurrent network with gates for long-term dependencies in sequences"
+type: method
+hub:
+  - "[[Deep Learning]]"
+  - "[[Time Series]]"
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[Recurrent Neural Networks]]"
+  - "[[GRU]]"
+  - "[[Transformer]]"
 ---
 # What is LSTM
 
-LSTM (Long Short-Term Memory) networks are a specialized type of Recurrent Neural Network (RNN) designed to overcome the [[vanishing and exploding gradients problem]] that affects traditional [[Recurrent Neural Networks]]. 
+LSTM (Long Short-Term Memory) networks are a specialized type of Recurrent Neural Network (RNN) designed to mitigate the vanishing side of the [[vanishing and exploding gradients problem]] that affects traditional [[Recurrent Neural Networks]]. Exploding gradients usually still need clipping. 
 
 LSTMs address this challenge through their unique architecture.
 
@@ -21,7 +32,7 @@ The key strength of LSTMs is their ability to manage ==long-term dependencies== 
 
 Resources: [Understanding LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 
-$x_t$ input, $h_t$ output, cell state $C_t$, conveyer belt
+$x_t$ input, $h_t$ output, cell state $C_t$, conveyor belt
 
 ![[Pasted image 20241015211424.png|500]]
 
@@ -33,7 +44,7 @@ Memory Cell:
    - Forget Gate: Determines which information should be discarded from the memory cell.
    - Output Gate: Controls what part of the cell's memory should be output as the hidden state for the current time step.
 
-These gates are regulated by ==sigmoid== activation, which output values between 0 and 1, acting like a filter to determine the amount of information that should pass through. This gate mechanism allows the LSTM network to maintain a balance between retaining relevant data and discarding unnecessary information over time.
+These gates are regulated by ==sigmoid== activation, which outputs values between 0 and 1, acting like a filter to determine the amount of information that should pass through. This gate mechanism allows the LSTM network to maintain a balance between retaining relevant data and discarding unnecessary information over time.
 # Why is LSTM less favourable over using transformers
 
 >[!Summary]  

@@ -4,8 +4,17 @@ category: DL
 updated: 2025-09-27
 tags:
 - deep_learning
+description: "On-policy value-based reinforcement learning algorithm"
+type: method
+hub:
+  - "[[Deep Learning]]"
+status: draft
+related:
+  - "[[Q-Learning]]"
+  - "[[Policy]]"
+  - "[[Bellman Equations]]"
 ---
-SARSA stands for State-Action-Reward-State-Action
+SARSA stands for State-Action-Reward-State-Action.
 
 SARSA is another value-based [[Reinforcement learning]] algorithm, differing from Q-learning in that it updates the Q-values based on the action actually taken by the policy.
 

@@ -4,7 +4,7 @@ description: Index of the vault's major areas and their hub (portal) notes, foun
 status: draft
 type: reference
 created: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-27
 tags: [claude]
 ---
 
@@ -19,9 +19,10 @@ A hub is any note tagged `portal`, whatever its title. Use the tag to find hubs,
 - [[Project Management Portal]]
 - [[NLP Portal]]
 - [[Science Portal]]
+- [[Energy Sector Portal]]
 
 ## Tagged hubs
-Notes tagged `portal` that are not named "Portal". Snapshot as of 2026-10-18. Search for `portal` in frontmatter `tags` to refresh it.
+Notes tagged `portal` that are not named "Portal". Snapshot as of 2026-12-27. Search for `portal` in frontmatter `tags` to refresh it.
 - [[Statistics]]
 - [[Mathematics]]
 - [[Time Series]]
@@ -34,6 +35,8 @@ Notes tagged `portal` that are not named "Portal". Snapshot as of 2026-10-18. Se
 - [[Database Techniques]]
 - [[Performance Dimensions]]
 - [[Language Models]]
+- [[Computer Science]]
+- [[Deep Learning]]
 
 ## Pages
 - [[Data Archive]]

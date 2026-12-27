@@ -38,6 +38,23 @@
       "preprocessing": ["Preprocessing"]
     },
     "folders": {
+      "categories/deep-learning": {
+        "default": [
+          "Deep Learning"
+        ],
+        "ignored_tags": [
+          "deep_learning",
+          "time_series",
+          "agents",
+          "learning"
+        ],
+        "overrides": {
+          "LSTM": [
+            "Deep Learning",
+            "Time Series"
+          ]
+        }
+      },
       "categories/computer-science": {
         "default": [
           "Computer Science"

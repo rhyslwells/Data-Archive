@@ -35,5 +35,5 @@ The vanishing gradient problem is linked to the product of Jacobian matrices acr
 ## Related
 - [[Batch Normalisation]]
 - [[Xaiver]]
-- [[Relu]] or [[initialization methods]]
+- [[ReLU]] or [[initialization methods]]
 - [[Recurrent Neural Networks|RNN]]
