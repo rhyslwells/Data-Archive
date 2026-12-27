@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: PM
-date modified: 11-03-2026
+updated: 2026-03-11
 tags: []
 ---
 A facilitator enables a group to move from an ill-defined problem to a structured outcome. The role is not to supply the answers, but to design and guide the process so that the relevant actors can generate and commit to them.

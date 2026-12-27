@@ -19,7 +19,7 @@
   "unpublished_dirs": ["Inbox", "storage"],
 
   "statuses": ["draft", "reviewed", "reference", "archived"],
-  "types": ["context", "data", "idea", "build", "strategy", "project", "reference", "implementation", "process", "term", "grouping", "language"],
+  "types": ["context", "data", "idea", "build", "strategy", "project", "reference", "implementation", "process", "term", "grouping", "language", "concept", "method", "tool", "comparison"],
   "stages": ["proposed", "tested", "approved", "building", "live", "retired", "rejected"],
   "sources_required_types": ["context", "data"],
   "templates_dir": ".claude/templates",
@@ -29,5 +29,24 @@
     "neighbourhood_hops": 1,
     "connect_max_hops": 3
   },
-  "min_hubs_per_note": 1
+  "min_hubs_per_note": 1,
+
+  "hub_rules": {
+    "tags": {
+      "statistics": ["Statistics"],
+      "math": ["Mathematics"],
+      "preprocessing": ["Preprocessing"]
+    },
+    "folders": {
+      "categories/statistics": {
+        "default": ["Statistics"],
+        "ignored_tags": ["analysis", "visualization", "test", "ML_Tools", "selection", "NLP", "code_snippet", "security", "data_management", "data_storage", "graph", "management", "process", "modeling", "term", "GenAI", "communication", "explainability", "optimisation", "transformation"],
+        "overrides": {
+          "Standard Deviation": ["Mathematics", "Statistics"],
+          "Mean Absolute Error": ["Mathematics", "Statistics"],
+          "Reasoning tokens": ["Mathematics", "Language Models"]
+        }
+      }
+    }
+  }
 }

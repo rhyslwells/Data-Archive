@@ -1,13 +1,15 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
   - "[[DS & ML Portal]]"
 status: draft
+description: "Instability in regression caused by highly correlated predictors"
+type: concept
 ---
 When two or more regressors are in [[Correlation]]
 

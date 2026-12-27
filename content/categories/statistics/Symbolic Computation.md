@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - math
 hub:
   - "[[Mathematics]]"
 status: draft
+description: "Exact manipulation of mathematical expressions, as in Wolfram Alpha"
+type: concept
 ---
 [[Mathematical Reasoning in Transformers]]
 ### Summary of Wolfram Alpha’s Approach:

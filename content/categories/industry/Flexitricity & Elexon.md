@@ -1,7 +1,7 @@
 ---
 aliases: []
 category:
-date modified: 3-04-2026
+updated: 2026-04-03
 tags: []
 ---
 The relationship between **E[[Elexon|lexon*]]* and **[[Flexitricity]]** is that of **market administrator** and **market participant**. While they are separate entities, they collaborate closely to enable smaller, flexible energy assets (like batteries and EVs) to participate in the UK's wholesale electricity market.

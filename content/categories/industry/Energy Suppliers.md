@@ -2,7 +2,7 @@
 aliases:
   - Supplier
 category:
-date modified: 3-04-2026
+updated: 2026-04-03
 tags: []
 ---
 For growth resources need to be Affordable, Sustainable, Secure

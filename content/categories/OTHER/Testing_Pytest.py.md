@@ -2,7 +2,7 @@
 aliases:
 - null
 category: OTHER
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 The `pytest` example script demonstrates several key features of the [[Pytest]] testing framework:

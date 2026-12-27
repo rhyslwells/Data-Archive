@@ -2,7 +2,7 @@
 aliases:
 - SLM
 category: LANG
-date modified: 27-09-2025
+updated: 2025-09-27
 resources: https://arxiv.org/pdf/2409.06857
 tags:
 - language_models

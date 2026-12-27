@@ -2,7 +2,7 @@
 aliases:
   - Delta Table
 category: DEVOPS
-date modified: 19-10-2025
+updated: 2025-10-19
 tags:
   - data_engineering
   - data_management

@@ -1,13 +1,15 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - process
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Detecting outliers with the interquartile range"
+type: method
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Preprocess/Outliers/outliers_IQR.py
 

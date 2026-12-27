@@ -2,7 +2,7 @@
 aliases:
 - null
 category: OTHER
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main\Explorations/Build/Classifiers/SVM/SVM_Example.py

@@ -1,11 +1,13 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 - test
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Statistical tests that assume a data distribution"
+type: concept
 ---

@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DE
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 an open source distributed database management system designed to handle large amounts of data across many commodity servers, providing high availability with no single point of failure. 

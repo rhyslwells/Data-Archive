@@ -2,7 +2,7 @@
 aliases: 
 tags: []
 category: 
-date modified: Sunday, July 27th 2025
+updated: 2025-07-27
 ---
 Format your notes.
 

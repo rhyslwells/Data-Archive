@@ -1,13 +1,15 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
   - statistics
   - ML_Tools
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Using PCA to reduce multicollinearity in regression models"
+type: method
 ---
 Multicollinearity can impact the performance and [[Interpretability]] of regression models by causing instability in coefficient estimates and complicating the analysis of variable significance. Techniques like PCA can help by transforming correlated variables into uncorrelated principal components, thereby improving model stability and interpretability.
 

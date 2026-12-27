@@ -1,5 +1,5 @@
 ---
-date modified: 28-09-2025
+updated: 2025-09-28
 aliases:
 category: DE
 title: Investigate pyodbc

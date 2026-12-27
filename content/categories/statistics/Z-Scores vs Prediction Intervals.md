@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Assessing existing values versus forecasting new ones"
+type: comparison
 ---
 [[Z-Score]] and [[Prediction Intervals]] serve different purposes. Z-scores assess existing values within a dataset, while prediction intervals estimate the likely range for future observations.
 

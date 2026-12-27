@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Why the Central Limit Theorem matters when samples are small"
+type: concept
 ---
 The [[Central Limit Theorem]] (CLT) is particularly important for data scientists working with small sample sizes. It enables the use of various statistical methods, and helps in making valid inferences about the population from limited data.
 

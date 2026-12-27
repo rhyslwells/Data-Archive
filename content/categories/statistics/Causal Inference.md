@@ -2,12 +2,14 @@
 aliases:
   - Casual Inference
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Causal inference viewed as a missing data problem"
+type: concept
 ---
 missing data problem
 

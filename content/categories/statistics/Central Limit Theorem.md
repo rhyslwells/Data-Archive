@@ -2,12 +2,14 @@
 aliases:
   - CLT
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Sums and averages of many independent variables tend to a normal distribution"
+type: concept
 ---
 The Central Limit Theorem states that the distribution of the sum (or average) of a large number of independent, identically distributed random variables approaches a normal distribution, regardless of the original distribution.
 

@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 A kernel machine is a class of [[Algorithms]] that use a ([[Kernelling]]) kernel function to implicitly map data into a higher-dimensional feature space, without explicitly computing the mapping. This is useful for handling nonlinear decision boundaries.

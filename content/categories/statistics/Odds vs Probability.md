@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - math
 - statistics
@@ -9,6 +9,8 @@ hub:
   - "[[Statistics]]"
   - "[[Mathematics]]"
 status: draft
+description: "How odds and probability differ and convert"
+type: comparison
 ---
 The terms [[Odds]] and [[Probability]] are related but distinct concepts used to describe the likelihood of events.
 

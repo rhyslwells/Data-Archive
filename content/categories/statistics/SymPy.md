@@ -1,11 +1,13 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - math
 hub:
   - "[[Mathematics]]"
 status: draft
+description: "Python library for symbolic mathematics"
+type: tool
 ---
 symbolic differentiation

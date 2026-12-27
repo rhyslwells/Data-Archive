@@ -1,10 +1,12 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - math
 - portal
+description: "Hub for mathematics notes"
+type: grouping
 ---
 [[Johnson–Lindenstrauss Lemma]]
 

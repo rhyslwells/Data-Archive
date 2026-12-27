@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: PM
-date modified: 29-12-2025
+updated: 2025-12-29
 tags:
   - change
   - innovation

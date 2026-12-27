@@ -1,13 +1,15 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - analysis
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Why an association between variables does not show cause and effect"
+type: comparison
 ---
 What does "[[Correlation]] does not imply causation" mean?
 

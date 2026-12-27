@@ -3,7 +3,7 @@ aliases:
   - embedding
   - word embedding
 category: ML
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
   - language_models
   - math

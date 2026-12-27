@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "A range of plausible values for a population parameter"
+type: concept
 ---
 A confidence interval is a range of values, derived from sample data, that is likely to contain the true population parameter. It is associated with a confidence level, such as 95%, meaning that if sampling were repeated many times, about 95% of intervals built this way would contain the true parameter.
 

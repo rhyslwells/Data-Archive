@@ -1,7 +1,7 @@
 ---
 aliases: [DR]
 category: INDUSTRY
-date modified: 3-04-2026
+updated: 2026-04-03
 tags: [demand_response, energy, flexibility, market_design]
 ---
 # Demand Response (DR)

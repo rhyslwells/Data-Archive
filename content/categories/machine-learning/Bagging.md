@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: ML
-date modified: 5-11-2025
+updated: 2025-11-05
 tags:
   - architecture
   - classifier

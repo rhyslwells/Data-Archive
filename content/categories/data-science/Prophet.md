@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DS
-date modified: 16-10-2025
+updated: 2025-10-16
 tags:
   - analysis
   - forecasting

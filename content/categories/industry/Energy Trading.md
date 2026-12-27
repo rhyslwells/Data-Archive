@@ -1,7 +1,7 @@
 ---
 aliases: []
 category:
-date modified: 30-03-2026
+updated: 2026-03-30
 tags: []
 ---
 https://www.youtube.com/@modoenergy/videos

@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - code_snippet
 - math
@@ -9,6 +9,8 @@ tags:
 hub:
   - "[[Mathematics]]"
 status: draft
+description: "Hashing, encryption and signing, with Node.js examples"
+type: concept
 ---
 Cryptography is the foundation of digital [[Data Security]], enabling privacy and secure communication over the internet.
 

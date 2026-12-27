@@ -1,13 +1,15 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - graph
 - math
 hub:
   - "[[Mathematics]]"
 status: draft
+description: "Links to graph theory topics and libraries"
+type: concept
 ---
 [[Graph Theory Community]]
 

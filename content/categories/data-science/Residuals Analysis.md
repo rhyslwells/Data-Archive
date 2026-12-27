@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DS
-date modified: 9-11-2025
+updated: 2025-11-09
 tags: [analysis, ml_process, statistics]
 ---
 Residual analysis is the process of examining the difference between observed values and the values predicted by a model. These differences, known as residuals, indicate what the model has *not* explained. Studying residuals helps determine whether the model is appropriate and whether there are patterns left to model.

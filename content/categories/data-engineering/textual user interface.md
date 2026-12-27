@@ -2,7 +2,7 @@
 aliases:
   - TUI
 category: DE
-date modified: 7-02-2026
+updated: 2026-02-07
 tags: []
 ---
 Instead of GUI. More [[AI]] friendly.

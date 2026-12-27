@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 The Partial Autocorrelation Function (PACF) plot shows how a time series is correlated with its **lagged values**, ==while controlling for correlations at shorter lags.== PACF differs from the [[ACF Plots]] in that it **isolates direct correlations**, removing the effects of intermediate lags. Examining **both ACF and PACF together** provides a more complete view of the time series structure.

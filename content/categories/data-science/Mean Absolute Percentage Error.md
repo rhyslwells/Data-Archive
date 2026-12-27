@@ -2,7 +2,7 @@
 aliases:
 - MAPE
 category: DS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 MAPE is a metric for evaluating forecasting or regression models. It measures the **average absolute error between predicted and actual values**, expressed as a **percentage of the actual values**. This makes it intuitive for communicating model accuracy to stakeholders or management. Lower values indicate better model performance.

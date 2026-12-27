@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DEVOPS
-date modified: 25-03-2026
+updated: 2026-03-25
 tags: []
 ---
 # 1. What uv *is* and what it sets up

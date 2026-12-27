@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: ML
-date modified: 27-09-2025
+updated: 2025-09-27
 media_link: https://www.youtube.com/watch?v=5eqRuVp65eY
 tags:
 - drafting

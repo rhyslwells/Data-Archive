@@ -1,13 +1,15 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - analysis
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Rank-based versus linear correlation"
+type: comparison
 ---
 Spearman [[Correlation]] is a rank-based measure of association, whereas Pearson correlation quantifies the strength of a linear relationship between two continuous variables.
 ### Key Differences

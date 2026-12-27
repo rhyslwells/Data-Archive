@@ -2,7 +2,7 @@
 aliases:
   - dta
 category: STATISTICS
-date modified: 25-12-2025
+updated: 2025-12-25
 tags:
   - data_management
   - data_storage
@@ -10,6 +10,8 @@ tags:
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Stata's .dta format compared with CSV"
+type: comparison
 ---
 
 A **`.dta` file** is the native data format used by **Stata**, whereas a **`.csv` file** is a plain-text, tool-agnostic format. They serve similar purposes (tabular data storage) but differ significantly in structure and capabilities.

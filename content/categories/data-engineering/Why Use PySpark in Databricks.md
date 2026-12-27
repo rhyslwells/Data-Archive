@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DE
-date modified: 19-10-2025
+updated: 2025-10-19
 tags:
   - python
 ---

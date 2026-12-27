@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - math
 hub:
   - "[[Mathematics]]"
 status: draft
+description: "The mathematics of quantifying, storing and transmitting information"
+type: concept
 ---
 Information theory is a mathematical framework for quantifying the transmission, processing, and storage of information. 
 

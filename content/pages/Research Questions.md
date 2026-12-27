@@ -1,7 +1,7 @@
 ---
 aliases: []
 category:
-date modified: 1-08-2025
+updated: 2025-08-01
 tags: []
 ---
 This note contains dataview queries and they will not display. I will insert those of interest above the queries.

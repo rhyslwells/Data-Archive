@@ -1,7 +1,7 @@
 ---
 aliases: []
 category:
-date modified: 27-03-2026
+updated: 2026-03-27
 tags: [evaluation, ml, ml_process, term]
 ---
 In machine learning, **validation** refers to the process of evaluating a model on data that was **not used during training**, in order to guide model development.

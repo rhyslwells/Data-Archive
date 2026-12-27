@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: INDUSTRY
-date modified: 3-04-2026
+updated: 2026-04-03
 tags:
   - energy
   - flexibility_markets

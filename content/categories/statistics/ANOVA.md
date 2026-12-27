@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
   - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Test for whether a numerical variable's mean differs across groups"
+type: method
 ---
 Analysis of Variance (ANOVA)
 

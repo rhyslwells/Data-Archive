@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: INDUSTRY
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 - Analytics engineers focus on the transformation of raw data into transformed data that is ready for analysis. This new role on the data team changes the responsibilities of data engineers and data analysts.

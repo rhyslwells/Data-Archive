@@ -2,7 +2,7 @@
 aliases:
 - GQL
 category: DE
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 GQL is an emerging ISO standard for querying graph databases.

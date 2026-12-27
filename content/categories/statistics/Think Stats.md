@@ -2,11 +2,13 @@
 aliases:
   - think_stats
 category: STATISTICS
-date modified: 27-03-2026
+updated: 2026-03-27
 tags:
   - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Pointer to the Think Stats book"
+type: reference
 ---
 Inbox/pdf_books/Statistics/thinkstats2.pdf

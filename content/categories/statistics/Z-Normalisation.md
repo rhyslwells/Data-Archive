@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - preprocessing
 - transformation
@@ -9,6 +9,8 @@ hub:
   - "[[Preprocessing]]"
   - "[[Normalisation]]"
 status: draft
+description: "Scaling features to z-scores before modelling"
+type: method
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Preprocess/Outliers/outliers_z_score.py
 

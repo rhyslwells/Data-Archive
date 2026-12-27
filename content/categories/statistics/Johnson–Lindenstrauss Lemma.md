@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - math
 hub:
   - "[[Mathematics]]"
 status: draft
+description: "Projecting high-dimensional points into fewer dimensions while keeping distances"
+type: concept
 ---
 ## Johnson–Lindenstrauss lemma
  

@@ -1,7 +1,7 @@
 ---
 aliases: []
 category:
-date modified: 3-04-2026
+updated: 2026-04-03
 tags: [energy, system_operation]
 ---
 The [[Balancing Mechanism]] operates continuously in real time after Gate Closure.

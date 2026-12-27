@@ -2,12 +2,14 @@
 aliases:
 - RMSE
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Regression metric: the square root of the mean squared error"
+type: concept
 ---
 - Definition: RMSE is the square root of MSE, providing an error metric in the same units as the target variable.
    - Interpretation: Lower RMSE values indicate better model performance, and it also emphasizes larger errors due to the squaring process. Easier to interpret ([[Interpretability]]), as it is back on the same scale as the input.

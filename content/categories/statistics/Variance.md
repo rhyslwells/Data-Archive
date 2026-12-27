@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
@@ -11,6 +11,8 @@ related:
   - "[[Distributions]]"
   - "[[Variance in ML]]"
 status: draft
+description: "The average squared deviation from the mean"
+type: concept
 ---
 Variance in a dataset is a statistical measure that represents the degree of spread or dispersion of the data points around the mean (average) of the dataset. 
 

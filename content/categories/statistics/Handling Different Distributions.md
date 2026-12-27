@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - management
 - statistics
@@ -10,6 +10,8 @@ hub:
   - "[[Data Cleansing]]"
   - "[[Preprocessing]]"
 status: draft
+description: "Keeping models accurate when data comes from different distributions"
+type: method
 ---
 Handling different [[Distributions]] is needed for developing robust, fair, and accurate machine learning models that can adapt to a wide range of data environments.
 

@@ -1,7 +1,7 @@
 ---
 aliases: []
 category:
-date modified: 19-10-2025
+updated: 2025-10-19
 tags: [data_engineering, data_management, data_pipeline, pandas]
 ---
 All data operations in Databricks are performed through **Spark DataFrames**, which provide distributed data structures for large-scale analytics.

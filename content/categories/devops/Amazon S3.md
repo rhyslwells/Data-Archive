@@ -2,7 +2,7 @@
 aliases:
 - S3
 category: DEVOPS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - cloud
 - storage

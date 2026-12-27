@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DEVOPS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 PMML is an XML-based standard developed by the Data Mining Group (DMG) that allows applications to describe and share predictive models across different platforms and tools.

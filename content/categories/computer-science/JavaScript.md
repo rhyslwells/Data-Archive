@@ -1,7 +1,7 @@
 ---
 aliases: [null]
 category: CS
-date modified: 11-02-2026
+updated: 2026-02-11
 tags: [javascript, programming, runtime, web]
 ---
 JavaScript is a high-level, interpreted programming language primarily used to implement dynamic behaviour in software systems, most notably in web applications. It enables executable logic to run within a host environment, such as a web browser or a server runtime like Node.js.

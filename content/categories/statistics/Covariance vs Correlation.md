@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "How covariance and correlation differ"
+type: comparison
 ---
 [[Covariance]] provides a basic measure of how two variables move together, while correlation offers a more [[Interpretability|interpretable]] and standardized way to understand their relationship.
 

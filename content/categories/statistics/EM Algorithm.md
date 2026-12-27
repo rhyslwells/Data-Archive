@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Estimating parameters by maximum likelihood when data is missing"
+type: method
 ---
 For when you have [[Missing Data]]
 

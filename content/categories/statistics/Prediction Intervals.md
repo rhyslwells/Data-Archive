@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
@@ -10,6 +10,8 @@ related:
   - "[[Probability]]"
   - "[[Prediction Intervals vs Confidence Interval]]"
 status: draft
+description: "The likely range of a future observation"
+type: concept
 ---
 Prediction intervals estimate the range within which a future observation from the same distribution is likely to fall, with a specified confidence level.
 

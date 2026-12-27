@@ -1,7 +1,7 @@
 ---
 aliases: [BM]
 category: INDUSTRY
-date modified: 3-04-2026
+updated: 2026-04-03
 tags: [balancing, energy, energy_markets, market_design, optimisation, power_markets, power_systems]
 ---
 The **Balancing Mechanism (BM)** is a real-time process operated by [[National Grid ESO|NESO]] to maintain system balance:

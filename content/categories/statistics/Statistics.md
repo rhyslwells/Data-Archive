@@ -1,10 +1,12 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - portal
 - statistics
+description: "Hub for statistics notes"
+type: grouping
 ---
 Statisticians want to understand the world. The world is made of probabilities, we model probabilities with functions, and we model functions with parameters.
 

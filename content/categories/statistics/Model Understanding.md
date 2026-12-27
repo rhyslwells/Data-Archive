@@ -1,13 +1,15 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-03-2026
+updated: 2026-03-27
 tags:
   - modeling
   - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Understanding models through their predictions and residuals"
+type: method
 ---
 ## Model understanding through predictions ([[Model Evaluation by Prediction Difference]])
  

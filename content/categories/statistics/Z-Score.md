@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
@@ -11,6 +11,8 @@ related:
   - "[[Z-Test]]"
   - "[[Z-Normalisation]]"
 status: draft
+description: "How many standard deviations a value is from the mean"
+type: concept
 ---
 Z-scores standardize a value relative to a distribution by measuring how many standard deviations it is from the mean. This is useful for [[Outliers|Outliers]] and [[Normalisation]].
 

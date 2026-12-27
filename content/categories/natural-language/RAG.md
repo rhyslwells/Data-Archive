@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: LANG
-date modified: 27-09-2025
+updated: 2025-09-27
 resources: https://www.youtube.com/watch?v=T-D1OfcDW1M
 tags:
 - language_models

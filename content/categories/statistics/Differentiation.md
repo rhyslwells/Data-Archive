@@ -2,12 +2,14 @@
 aliases:
   - Differentation
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - math
 hub:
   - "[[Mathematics]]"
 status: draft
+description: "Forward mode automatic differentiation"
+type: method
 ---
 # Forward Mode Automatic Differentiation
 

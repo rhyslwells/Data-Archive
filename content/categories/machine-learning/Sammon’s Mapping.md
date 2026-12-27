@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: ML
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 maps a high-dimensional space to a space of lower dimensionality 

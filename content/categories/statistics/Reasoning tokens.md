@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - GenAI
 - math
@@ -9,6 +9,8 @@ hub:
   - "[[Mathematics]]"
   - "[[Language Models]]"
 status: draft
+description: "Tokens that carry step-by-step reasoning in language models"
+type: concept
 ---
 Transformers rely on pattern recognition and language-based reasoning.
 

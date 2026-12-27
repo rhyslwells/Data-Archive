@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 Out-of-sample rolling forecast evaluation (also called *walk-forward validation*) is a way of testing time series models by simulating real-world forecasting conditions. At each step, the model is trained only on the data available up to that point, then asked to predict future values. These forecasts are then compared against the actual observed outcomes.  

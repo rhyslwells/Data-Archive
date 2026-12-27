@@ -1,7 +1,7 @@
 ---
 aliases: [MLOPs]
 category: ML
-date modified: 19-10-2025
+updated: 2025-10-19
 tags: [automation, ml, ml_process, MLOps, model_explainability, process]
 ---
 MLOps is a set of practices and tools designed to streamline the entire lifecycle of machine learning models—from development to deployment and ongoing maintenance. It integrates [[DevOps]] principles to ensure models are reliable, scalable, and efficient in production.

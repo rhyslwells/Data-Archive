@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
   - analysis
   - statistics
@@ -10,6 +10,8 @@ hub:
 related:
   - "[[Covariance vs Correlation]]"
 status: draft
+description: "How two variables change together"
+type: concept
 ---
 In statistics, covariance is a measure of the degree to which two random variables change together. It indicates the direction of the linear relationship between the variables. Specifically, covariance can be defined as follows:
 

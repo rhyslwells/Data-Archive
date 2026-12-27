@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "A box plot extended to show the data distribution"
+type: method
 ---
 An extension of a [[Boxplot]] showing the data distribution. Useful when comparing distributions and skewness.
 

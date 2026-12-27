@@ -2,7 +2,7 @@
 aliases:
   - MAE
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
   - math
   - statistics
@@ -10,6 +10,8 @@ hub:
   - "[[Mathematics]]"
   - "[[Statistics]]"
 status: draft
+description: "Regression metric: the average absolute prediction error"
+type: concept
 ---
 Definition: MAE measures the average absolute differences between predicted and actual values.
 

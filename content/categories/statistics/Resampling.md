@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Repeatedly drawing samples from existing data"
+type: method
 ---
 **Resampling** refers to the process of repeatedly drawing samples from an existing dataset (or population) to estimate the variability of a statistic or to generate new sample [[distributions]].
 

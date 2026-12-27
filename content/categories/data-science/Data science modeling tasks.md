@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DS
-date modified: 27-03-2026
+updated: 2026-03-27
 tags: []
 ---
 Data science modeling tasks

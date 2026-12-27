@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DE
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 AWS Lambda is a serverless computing service provided by Amazon Web Services (AWS) that allows you to run code without provisioning or managing servers. 

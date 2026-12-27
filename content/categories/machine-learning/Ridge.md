@@ -2,7 +2,7 @@
 aliases:
 - L2
 category: ML
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 L2 Regularization, also known as Ridge Regularization, adds a penalty term proportional to the square of the weights to the [[Loss function]]. 

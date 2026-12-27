@@ -1,12 +1,14 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
 status: draft
+description: "Overview of tests for differences and relationships"
+type: concept
 ---
 Statistical tests are methods used to determine if there is a significant difference between groups or if a relationship exists between variables. Each test has its specific [[Statistical Assumptions]] and applications.
 ## Types of Statistical Tests

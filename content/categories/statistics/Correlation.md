@@ -1,13 +1,15 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - statistics
 hub:
   - "[[Statistics]]"
   - "[[DS & ML Portal]]"
 status: draft
+description: "The strength and direction of the relationship between two variables"
+type: concept
 ---
 Used in understanding relationships between variables in data analysis. 
 

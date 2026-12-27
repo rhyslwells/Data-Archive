@@ -2,7 +2,7 @@
 aliases:
   - Distribution
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
   - statistics
   - ML_Tools
@@ -14,6 +14,8 @@ related:
   - "[[Boxplot]]"
   - "[[Q-Q Plot]]"
 status: draft
+description: "Common discrete and continuous probability distributions"
+type: concept
 ---
 ### Discrete Distributions
 These distributions have probabilities concentrated on specific values.

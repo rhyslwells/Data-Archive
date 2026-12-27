@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DE
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 [[Querying|Query]] patterns for time series data often use SQL constructs:

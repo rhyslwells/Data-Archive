@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DEVOPS
-date modified: 22-10-2025
+updated: 2025-10-22
 tags:
   - data_integration
   - data_modeling

@@ -8,6 +8,8 @@ aliases: []
 category: STATISTICS
 tags:
   - statistics
+description: "Choosing and interpreting common statistical tests, with R examples"
+type: reference
 ---
 # Statistical Tests Reference Guide
 

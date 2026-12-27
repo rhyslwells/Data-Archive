@@ -2,7 +2,7 @@
 aliases:
 - SGD
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - math
 - optimisation
@@ -11,6 +11,8 @@ hub:
   - "[[Statistics]]"
   - "[[Mathematics]]"
 status: draft
+description: "Optimisation that updates parameters from one random sample at a time"
+type: method
 ---
 Stochastic Gradient Descent (SGD) is an optimization algorithm that updates [[Model Parameters]] using the gradient computed from a single randomly selected training example at each iteration, rather than the entire dataset, as in [[Gradient Descent]].
 

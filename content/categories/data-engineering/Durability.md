@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: DE
-date modified: 27-09-2025
+updated: 2025-09-27
 tags: []
 ---
 Once committed (completed), the results of a transaction are permanent and survive future system and media failures. 

@@ -1,7 +1,7 @@
 ---
 aliases: []
 category: STATISTICS
-date modified: 27-09-2025
+updated: 2025-09-27
 tags:
 - preprocessing
 hub:
@@ -9,6 +9,8 @@ hub:
   - "[[Data Transformation]]"
   - "[[Normalisation]]"
 status: draft
+description: "Rescaling features to mean 0 and standard deviation 1"
+type: method
 ---
 Standardisation is a [[Preprocessing|data preprocessing]] technique used to [[Data Transformation]]. Centers data with zero mean and unit [[Variance]], suitable for algorithms sensitive to variance.
 

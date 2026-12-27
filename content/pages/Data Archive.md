@@ -1,7 +1,7 @@
 ---
 aliases: []
 category:
-date modified: 1-08-2025
+updated: 2025-08-01
 tags: []
 ---
 # A Single Place for All My Data Knowledge

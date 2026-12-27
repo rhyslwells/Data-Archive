@@ -39,6 +39,7 @@ Why these limits: they keep the cost bounded, hubs give a two-hop reach into the
 - `/test <note>`: stress-test one idea note against its direct links. Critical, not generative. Doesn't rewrite the note.
 - `/connect <A> <B>`: find and explain how two notes relate through the graph. Read-only.
 - `/audit`: run the health report and summarise it. Read-only.
+- `/tidy <folder>`: proofread, rename, fix YAML and add hub links for one folder. Asks before renames, hub assignments and factual corrections.
 - `/ground <source>`: build a data-understanding note from a dataset, document or note. Output is a `data` note.
 - `/prioritise <direction>`: score the ideas in a direction on impact, feasibility, data availability and novelty. Writes scores to the idea notes only, when asked.
 - `/outcome <idea>`: record what happened after an idea was built. Output is a `build` note, and a proposed Log line for `Directions.md`.
