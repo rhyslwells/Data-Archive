@@ -4,6 +4,8 @@ category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - analysis
+description: "The types of analysis, from exploratory to prescriptive"
+type: concept
 ---
 Usually done with a [[Data Analyst]]. After processing, data is analyzed to extract meaningful insights and derive value from the data.
 ### Types of analysis:

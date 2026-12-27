@@ -1,11 +1,14 @@
 ---
-aliases: []
+aliases:
+  - Exploratory Data Analysis
 category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - analysis
 - exploration
 - transformation
+description: "Exploring a dataset to understand it before modelling"
+type: method
 ---
 EDA is an approach to analyzing datasets to summarize their main characteristics, often through visual and statistical methods. It helps with:
 * Understanding data structure and organization

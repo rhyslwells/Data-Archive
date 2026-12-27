@@ -5,6 +5,8 @@ updated: 2025-09-27
 tags:
 - database
 - visualization
+description: "Diagrams of database entities and their relationships"
+type: method
 ---
 ER Diagrams are a visual representation of the database structure.
 

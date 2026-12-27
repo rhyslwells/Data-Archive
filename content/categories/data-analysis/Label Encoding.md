@@ -1,10 +1,11 @@
 ---
-aliases:
-- null
+aliases: []
 category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - preprocessing
+description: "Turning categories into integers, and its pitfalls"
+type: method
 ---
 Label Encoding assigns an integer value to each unique category in a feature. For example, if you have three towns: `['West Windsor', 'Robbinsville', 'Princeton']`, Label Encoding would convert them into numerical values like this:
     - West Windsor → 0

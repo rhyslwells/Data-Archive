@@ -7,6 +7,8 @@ tags:
 - NLP
 - preprocessing
 - process
+description: "Steps to clean and encode text before classification"
+type: method
 ---
 [[Preprocessing]] in [[Text Classification]] is the set of steps applied to raw text before feeding it into a machine learning or deep learning model. The goal is to normalize text, remove noise, and convert it into a numerical representation suitable for algorithms.
 

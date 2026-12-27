@@ -4,6 +4,8 @@ category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - analysis
+description: "Discovering useful patterns in large datasets"
+type: concept
 ---
 Data mining is the process of discovering useful patterns, relationships, and knowledge from large datasets by applying statistical, machine learning, and database techniques.
 

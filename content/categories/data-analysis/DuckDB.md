@@ -1,11 +1,12 @@
 ---
-aliases:
-- null
+aliases: []
 category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - analysis
 - database
+description: "Analytical database that runs inside your application"
+type: tool
 ---
 DuckDB is an open-source analytical database management system designed for efficient data processing and analysis. It is optimized for running complex queries on large datasets and is particularly well-suited for data science and analytics tasks. Here are some key features and characteristics of DuckDB:
 
@@ -21,7 +22,7 @@ Perfect for:
 
 ### Key Features
 
-1. In-Memory Processing: DuckDB operates primarily in-memory, which allows for fast query execution and data manipulation.
+1. In-Process Execution: DuckDB can work in memory or persist to a database file, and can spill to disk when a query needs more than the available memory, which allows fast analysis of large datasets.
 
 2. [[Columnar Storage]]: it uses a columnar storage format, which is efficient for analytical queries that often involve aggregations and scans over large datasets.
 

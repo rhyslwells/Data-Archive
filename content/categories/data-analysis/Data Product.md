@@ -6,6 +6,8 @@ tags:
 - analysis
 - business
 - management
+description: "A product that achieves a goal through data"
+type: concept
 ---
 A data product is
 

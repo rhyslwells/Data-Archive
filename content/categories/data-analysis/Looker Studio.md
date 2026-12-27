@@ -1,12 +1,13 @@
 ---
-aliases:
-- null
+aliases: []
 category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - analysis
 - business
 - communication
+description: "Google's free dashboard and reporting tool"
+type: tool
 ---
 Looker Studio is [[Google]]'s version of [[PowerBI]], but it's free.
 ### Connectors to data

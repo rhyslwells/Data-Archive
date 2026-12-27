@@ -4,6 +4,8 @@ category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - visualization
+description: "Tool for building and sharing interactive dashboards"
+type: tool
 ---
 ## Next Steps
 - Load a [[PostgreSQL]] database and perform analytics as an example.

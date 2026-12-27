@@ -4,6 +4,8 @@ category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
   - analysis
+description: "Presenting data visually, with tools and plot types"
+type: concept
 ---
 Data visualization involves presenting data in a visual format, enabling stakeholders to quickly grasp insights and make informed decisions. Effective visualization tools include dashboards and reports.
 

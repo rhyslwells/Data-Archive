@@ -4,6 +4,8 @@ category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - analysis
+description: "The responsibilities of a data analyst"
+type: concept
 ---
 Summary:
 - Gathers and processes data to generate reports.

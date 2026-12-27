@@ -5,6 +5,8 @@ updated: 2025-09-27
 tags:
 - python
 - visualization
+description: "Python statistical plotting library"
+type: tool
 ---
 https://seaborn.pydata.org/tutorial.html
 

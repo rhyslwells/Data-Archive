@@ -1,12 +1,13 @@
 ---
-aliases:
-- null
+aliases: []
 category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - business
 - communication
 - visualization
+description: "Points to consider when designing a dashboard"
+type: method
 ---
 Dashboards
 - [[Data Visualisation]]: 

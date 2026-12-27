@@ -5,6 +5,8 @@ updated: 2025-09-27
 tags:
 - software
 - visualization
+description: "Microsoft's tool for business reporting and dashboards"
+type: tool
 ---
 [tutorial](https://www.youtube.com/watch?v=TmhQCQr_DCA)
 

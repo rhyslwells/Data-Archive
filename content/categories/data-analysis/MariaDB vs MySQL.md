@@ -6,6 +6,8 @@ tags:
 - analysis
 - SQL
 - storage
+description: "How MariaDB and MySQL differ and when to choose each"
+type: comparison
 ---
 ### Why Teams Pick One Over the Other
 

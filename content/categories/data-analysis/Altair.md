@@ -4,6 +4,8 @@ category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - visualization
+description: "Declarative Python library for interactive charts built on Vega-Lite"
+type: tool
 ---
 ## What Is Altair?
 

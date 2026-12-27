@@ -5,6 +5,8 @@ updated: 2025-09-27
 tags:
 - management
 - preprocessing
+description: "Ways to reduce data volume before modelling"
+type: method
 ---
 Reducing the volume of data through techniques:
 

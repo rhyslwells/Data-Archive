@@ -6,6 +6,8 @@ tags:
   - exploration
   - transformation
   - analysis
+description: "Using logarithms to reduce skew and stabilise variance"
+type: method
 ---
 A log transformation is a mathematical operation that applies the logarithm function to each value in a dataset. This transformation is commonly used in data analysis and machine learning to address issues such as skewness, reduce the impact of outliers, and stabilize variance across a dataset.
 ### Purpose of Log Transformation

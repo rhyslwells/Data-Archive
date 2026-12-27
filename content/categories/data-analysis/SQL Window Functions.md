@@ -1,12 +1,13 @@
 ---
-aliases:
-- null
+aliases: []
 category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - analysis
 - querying
 - SQL
+description: "SQL calculations across related rows without collapsing them"
+type: method
 ---
 SQL Window Functions are a feature in SQL that allow you to perform calculations across a set of table rows that are somehow related to the current row. 
 
@@ -23,7 +24,7 @@ Unlike regular aggregate functions, which return a single value for a group of r
 4. Ordering: You can specify the order of rows within each partition using the `ORDER BY` clause within the `OVER` clause.
 ### Example Use Case
 
-Suppose you have a table `sales` with columns `salesperson`, `region`, and `amount`. You can use window functions to calculate the total sales for each salesperson while still displaying individual sales records:
+Suppose you have a table `employees` with columns `id`, `name`, `department`, and `salary`. You can use window functions to rank employees or total salaries by department while still displaying individual records:
 
 Initial Table: `employees`
 
@@ -48,13 +49,13 @@ SELECT
     name, 
     department, 
     salary, 
-    ROW_NUMBER() OVER (PARTITION BY department ORDER BY salary DESC) AS rank
+    ROW_NUMBER() OVER (PARTITION BY department ORDER BY salary DESC) AS salary_rank
 FROM employees;
 ```
 
 Resulting Table:
 
-| id | name    | department | salary | rank |
+| id | name    | department | salary | salary_rank |
 |----|---------|------------|--------|------|
 | 2  | Bob     | Sales      | 60000  | 1    |
 | 1  | Alice   | Sales      | 50000  | 2    |

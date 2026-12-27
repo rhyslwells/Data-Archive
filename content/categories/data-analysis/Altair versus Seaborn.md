@@ -4,6 +4,8 @@ category: DATA_ANALYSIS
 updated: 2025-09-27
 tags:
 - visualization
+description: "Declarative Altair compared with Matplotlib-based Seaborn"
+type: comparison
 ---
 ## 1. Declarative vs. Procedural API
 
@@ -48,7 +50,7 @@ sns.scatterplot(data=df, x='height', y='weight', hue='gender')
 
 ## 3. Data Transformation and Pipelines
 
-* Altair can perform aggregations, binning, and joins *within* the chart specification using the `$transform` pipeline.
+* Altair can perform aggregations, binning, and joins *within* the chart specification using its `transform_*` methods.
 * Seaborn expects you to preprocess data (e.g. with Pandas) before plotting.
 
 ## 4. Ecosystem Integration
