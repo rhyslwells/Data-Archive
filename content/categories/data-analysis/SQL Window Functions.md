@@ -63,7 +63,7 @@ Resulting Table:
 | 5  | Eve     | IT         | 80000  | 1    |
 | 6  | Frank   | IT         | 75000  | 2    |
 
-#### 2. Using `SUM()` similar AVG
+#### 2. Using `SUM()` (similar to `AVG()`)
 
 The `SUM()` function calculates the total salary for each department, showing the same total for each employee in that department.
 
@@ -87,14 +87,3 @@ Resulting Table:
 | 4  | David   | HR         | 70000  | 125000                  |
 | 5  | Eve     | IT         | 80000  | 155000                  |
 | 6  | Frank   | IT         | 75000  | 155000                  |
-
-
-
-
-
-
-
-
-
-[[SQL Window functions]]
-   **Tags**:,

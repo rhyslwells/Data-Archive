@@ -8,10 +8,10 @@ tags:
 - business
 - communication
 ---
-Looker studio is [[Google]] version of [[PowerBI]], but its free.
+Looker Studio is [[Google]]'s version of [[PowerBI]], but it's free.
 ### Connectors to data
 
-Can connect to data sources i.e:
+Can connect to data sources, e.g.:
 - [[Google Sheets|Google Sheets]]
 - [[PostgreSQL]]
 

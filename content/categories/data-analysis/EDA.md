@@ -14,7 +14,7 @@ EDA is an approach to analyzing datasets to summarize their main characteristics
 * Choosing appropriate statistical techniques
 * Selecting and assessing variables
 * Addressing [[Data Quality]] issues
-* Identifying [[Outliers]] and [[storage/utils/file_getter/selected_files/Outliers|anomalies]]
+* Identifying [[Outliers]] and [[Outliers|anomalies]]
 * Formulating and testing hypotheses
 * Verifying assumptions prior to modelling
 
@@ -36,14 +36,14 @@ Techniques:
 * [[Distributions|Distribution]] shapes
 * Box plots: numeric vs categorical comparison
 
-[[Feature Importance]]Determine which variables matter most:
+[[Feature Importance]]: determine which variables matter most:
 * Check distributional shape and variance
 * Assess predictive separation (e.g. class imbalance in categorical predictors)
 * Compute correlation with the target variable
 ## Distributions and [[Data Transformation]]
 
 Understand the shape and scale of each variable:
-* Use [[Log transformation]] to reduce skewness and approximate normal distributions
+* Use [[Log Transformation]] to reduce skewness and approximate normal distributions
 * For imbalanced categorical features (e.g. 90% in one class), assess usefulness (see [[Imbalanced Datasets]])
 * Always interpret [[Distributions]] in domain context, not just statistical form
 
@@ -51,7 +51,7 @@ Understand the shape and scale of each variable:
 Explore dependencies and associations between variables:
 * Use scatter plots and correlation coefficients
 * Investigate how multiple features interact with the target variable
-* Be mindful of spurious correlations-use domain knowledge to guide interpretation
+* Be mindful of spurious correlations - use domain knowledge to guide interpretation
 ## Purpose-Driven Exploration
 
 EDA should be goal-oriented:
@@ -72,11 +72,11 @@ Always conclude with a clear summary:
 
 ## Continuous Development
 
-EDA is iterative-refine your insights as your understanding of the data deepens.
+EDA is iterative - refine your insights as your understanding of the data deepens.
 
 Use implementation tools in [[ML_Tools]], e.g.:
 * [[EDA_Pandas.py]]
 
 ## Counterexamples
 
-Anscombes quartet Example: ILO: Cautionary example about EDA: Dont pay attention to only descriptive stats without any graphics.
+Anscombe's quartet Example: ILO: Cautionary example about EDA: Don't pay attention to only descriptive stats without any graphics.

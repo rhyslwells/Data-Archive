@@ -12,4 +12,4 @@ Related:
 - [[Data Visualisation]]
 
 [[Distributions]]
-sns.displot
+`sns.displot`

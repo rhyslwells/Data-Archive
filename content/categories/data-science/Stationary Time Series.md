@@ -39,7 +39,7 @@ Non-stationary:
 Common [[Data Transformation]] to achieve stationarity include:
 - [[Differencing in Time Series]]
 * [[STL Decomposition]]
-* [[Log transformation]] (to stabilize variance)
+* [[Log Transformation]] (to stabilize variance)
 * Detrending or deseasonalising
 
 ### Tests for Stationarity

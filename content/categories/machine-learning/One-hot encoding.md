@@ -10,7 +10,7 @@ tags:
 Related terms:
 - Why do we need to drop one of the dummy columns? [[Dummy variable trap]]: 
 
-==Dummy variables & One-hot encoding are fundamentally different from [[Label encoding]]==
+==Dummy variables & One-hot encoding are fundamentally different from [[Label Encoding]]==
 
 [[Label encoding vs One-hot encoding]]
 

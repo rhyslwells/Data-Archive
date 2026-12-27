@@ -18,7 +18,7 @@ Uses:
 - Identifying [[Outliers]].
 - Understanding the spread and skewness of the data [[Distributions]].
 - Comparing distributions across different categories.
-- Need to remove then in order to do [[Data Cleansing]].
+- Need to remove them in order to do [[Data Cleansing]].
 
 Components:
 - **Minimum:** The smallest data point excluding outliers.

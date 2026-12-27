@@ -25,4 +25,4 @@ Related to:
 - [[Multivariate Analysis]]
 - [[Univariate Analysis]]
 
-Visuallisation:  [http://vita.had.co.nz/papers/model-vis.html](http://vita.had.co.nz/papers/model-vis.html "http://vita.had.co.nz/papers/model-vis.html").
+Visualisation: [http://vita.had.co.nz/papers/model-vis.html](http://vita.had.co.nz/papers/model-vis.html "http://vita.had.co.nz/papers/model-vis.html").

@@ -23,7 +23,7 @@ Perfect for:
 
 1. In-Memory Processing: DuckDB operates primarily in-memory, which allows for fast query execution and data manipulation.
 
-2. [[Columnar Storage]] It uses a columnar storage format, which is efficient for analytical queries that often involve aggregations and scans over large datasets.
+2. [[Columnar Storage]]: it uses a columnar storage format, which is efficient for analytical queries that often involve aggregations and scans over large datasets.
 
 3. SQL Support: DuckDB supports SQL as its query language, making it accessible to users familiar with SQL syntax.
 
@@ -31,7 +31,7 @@ Perfect for:
 
 5. Lightweight and Easy to Use: It can be embedded in applications and does not require a separate server, making it lightweight and easy to deploy.
 
-6. Compatibility: DuckDB can read from various data formats, including CSV, [[Parquet]]
+6. Compatibility: DuckDB can read from various data formats, including CSV and [[Parquet]].
 
 ### Use Cases
 - [[Data Analysis]]

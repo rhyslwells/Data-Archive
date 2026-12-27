@@ -41,10 +41,14 @@ Rules approved earlier are in `hub_rules` in `knowledge.json`: `tags` apply ever
 - Dry run: `python .claude/scripts/tidy.py hubs <folder>`. It adds `hub`, `related` (copied from "Related" or "See also" blocks) and `status: draft` where missing, and skips hubs themselves.
 - For tags with no rule, and notes with no hub, propose additions to `hub_rules` as a table. Also propose the folder default and overrides. Wait for approval, then edit `knowledge.json`. Do not ask again about rules already there.
 - Run the dry run again, check it, then add `--apply`. The script stops if any note body would change. Do not work around that: find out why.
-- If the user asked for `related` suggestions (before editing, step 5), propose 2 to 3 existing notes for each note still without `related`, and write them only once approved.
+- If the user asked for `related` suggestions (before editing, step 5), propose 2 to 3 existing notes for each note still without `related`. Write the approved ones to a plan file outside the vault, `{"categories/x/Note.md": ["Other Note"]}`, then run `python .claude/scripts/tidy.py related <plan.json>`, check it and add `--apply`.
 
 ## 5. Base
-Once renames and hubs are final, create or update `<Folder>.base` in `outputs.bases`, following `.claude/Canvas Preferences.md`, with views: all notes grouped by `hub`, one per main hub, and notes with no `related`.
+Once renames, hubs and related links are final:
+
+- Dry run: `python .claude/scripts/tidy.py base <folder>`. It writes `<Folder>.base` to `outputs.bases`, with all notes grouped by `hub`, a view for each main hub, and notes with no `related`.
+- If it says a different file exists, read that file and say what would be lost before adding `--apply`.
+- Do not edit other bases. If a change to the layout is wanted everywhere, change the script.
 
 ## 6. Check
 - Confirm that every note's YAML parses and that the base file is valid.

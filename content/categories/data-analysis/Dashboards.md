@@ -10,10 +10,10 @@ tags:
 ---
 Dashboards
 - [[Data Visualisation]]: 
-- Whos the audiance, and [[granularity]]
-- What [[Metric]] are key
+- Who's the audience, and [[granularity]]
+- What [[Metric|metrics]] are key
 - Add annotations
-- feedback from users
-- What actions are their from the insights
+- Feedback from users
+- What actions are there from the insights
 - business
 - communication

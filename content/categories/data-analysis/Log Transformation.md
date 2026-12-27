@@ -22,5 +22,5 @@ A log transformation is a mathematical operation that applies the logarithm func
 
 ### Considerations
 
-- Log transformation cannot be applied to zero or negative values, as the logarithm of these values is undefined. In such cases, a common approach is to add a small constant to all values before applying the transformation (e.g., ).
+- Log transformation cannot be applied to zero or negative values, as the logarithm of these values is undefined. In such cases, a common approach is to add a small constant to all values before applying the transformation (e.g., $\log(x + 1)$).
 - Always visualize the data before and after transformation to assess the effectiveness of the log transformation in achieving normality or reducing skewness.

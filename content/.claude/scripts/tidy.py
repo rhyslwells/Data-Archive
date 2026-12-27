@@ -5,6 +5,10 @@
       add hub, related and status to notes, using hub_rules in knowledge.json
   python .claude/scripts/tidy.py rename <plan.json> [--apply]
       plan: {"folder/Old name.md": "New Name"}. Renames with git mv and updates links.
+  python .claude/scripts/tidy.py related <plan.json> [--apply]
+      plan: {"folder/Note.md": ["Other note", ...]}. Adds approved related links.
+  python .claude/scripts/tidy.py base <folder> [--apply]
+      write <Folder>.base in outputs.bases from the hubs used in the folder
 """
 import json
 import re
@@ -48,6 +52,22 @@ def join(bom, nl, fm, body, had_front):
 
 def has_key(fm, key):
     return re.search(rf"^{key}[ \t]*:", fm, re.M) is not None
+
+
+def prop_lines(prop, values):
+    return [prop + ":"] + ["  - " + json.dumps(f"[[{v}]]", ensure_ascii=False) for v in values]
+
+
+def with_props(path, add):
+    """The note's text with lines appended to its frontmatter. The body may not change."""
+    bom, nl, fm, body = split(read(path))
+    had_front, fm = fm is not None, fm or ""
+    inner = fm.rstrip("\r\n") + nl if fm.strip() else ""
+    new = join(bom, nl, inner + nl.join(add), body, had_front)
+    new_body = split(new)[3]
+    if (new_body if had_front else new_body.removeprefix(nl)) != body:
+        sys.exit(f"STOP: the body of '{path.stem}' would change. Nothing was written.")
+    return new
 
 
 def related_links(g, body, me):
@@ -94,9 +114,8 @@ def cmd_hubs(folder, apply):
         key = path.stem.lower()
         if key not in g.notes or key in g.hubs:
             continue
-        text = read(path)
-        bom, nl, fm, body = split(text)
-        had_front, fm = fm is not None, fm or ""
+        _, _, fm, body = split(read(path))
+        fm = fm or ""
         tags = g.notes[key]["tags"]
         for t in tags:
             if t not in tag_rules and t not in ignored and t != cfg["hub_tag"]:
@@ -112,20 +131,14 @@ def cmd_hubs(folder, apply):
         add, summary = [], []
         for prop, values in (("hub", hubs), ("related", related_links(g, body, key))):
             if values and not has_key(fm, prop):
-                add.append(prop + ":")
-                add += ["  - " + json.dumps(f"[[{v}]]", ensure_ascii=False) for v in values]
+                add += prop_lines(prop, values)
                 summary.append(f"{prop}={', '.join(values)}")
         if not has_key(fm, "status"):
             add.append("status: draft")
             summary.append("status=draft")
         if not add:
             continue
-        inner = fm.rstrip("\r\n") + nl if fm.strip() else ""
-        new = join(bom, nl, inner + nl.join(add), body, had_front)
-        # this step may only touch frontmatter
-        new_body = split(new)[3]
-        if (new_body if had_front else new_body.removeprefix(nl)) != body:
-            sys.exit(f"STOP: the body of '{path.stem}' would change. Nothing was written.")
+        new = with_props(path, add)
         changes.append((path, new, summary))
 
     for path, new, summary in changes:
@@ -247,12 +260,108 @@ def cmd_rename(plan_path, apply):
     print("\nApplied.")
 
 
+def cmd_related(plan_path, apply):
+    g = graph.Graph(graph.load_config())
+    plan = json.loads(Path(plan_path).read_text(encoding="utf-8"))
+    changes, skipped, problems = [], [], []
+    for rel, wanted in plan.items():
+        path = ROOT / rel
+        if not path.is_file():
+            problems.append(f"no such note: {rel}")
+            continue
+        me, links = path.stem.lower(), []
+        for name in wanted:
+            k = g.aliases.get(name.lower(), name.lower())
+            if k not in g.notes:
+                problems.append(f"{path.stem}: '{name}' does not exist")
+            elif k in g.hubs:
+                problems.append(f"{path.stem}: '{name}' is a hub, which belongs in hub")
+            elif k != me and g.name(k) not in links:
+                links.append(g.name(k))
+        if has_key(split(read(path))[2] or "", "related"):
+            skipped.append(path.stem)
+        elif links:
+            changes.append((path, links))
+    if problems:
+        sys.exit("Nothing written. Fix the plan:\n  " + "\n  ".join(problems))
+    ready = [(path, links, with_props(path, prop_lines("related", links))) for path, links in changes]
+    for path, links, new in ready:
+        print(f"{path.stem}: {', '.join(links)}")
+        if apply:
+            write(path, new)
+    if skipped:
+        print(f"\nAlready have related, left alone: {', '.join(skipped)}")
+    print(f"\n{'Updated' if apply else 'Would update'} {len(ready)} note(s). Bodies unchanged.")
+
+
+def base_text(folder, hub_tag, hubs):
+    """YAML for a base over one folder. JSON strings are valid YAML, so they do the quoting."""
+    q = lambda s: json.dumps(s, ensure_ascii=False)
+    lines = ["filters:", "  and:",
+             "    - " + q(f'file.inFolder("{folder}")'),
+             "    - " + q(f'!file.hasTag("{hub_tag}")'),
+             "properties:"]
+    for prop, label in (("file.name", "Note"), ("note.description", "Description"), ("note.type", "Type"),
+                        ("note.hub", "Hub"), ("note.related", "Related"), ("note.status", "Status")):
+        lines += [f"  {prop}:", f"    displayName: {label}"]
+    lines.append("views:")
+
+    def view(name, columns, where=None, group=False):
+        lines.extend(["  - type: table", f"    name: {q(name)}"])
+        if where:
+            lines.extend(["    filters:", "      and:", "        - " + q(where)])
+        if group:
+            lines.extend(["    groupBy:", "      property: hub", "      direction: ASC"])
+        lines.append("    order:")
+        lines.extend(f"      - {c}" for c in columns)
+        lines.extend(["    sort:", "      - property: file.name", "        direction: ASC"])
+
+    base = ["file.name", "description", "type"]
+    view("By hub", base + ["hub", "related", "tags", "status"], group=True)
+    for hub in hubs:
+        view(hub.removesuffix(" Portal"), base + ["related", "tags", "status"], f'note.hub.contains(link("{hub}"))')
+    view("No related links", base + ["hub", "tags"], "note.related.isEmpty()")
+    return "\n".join(lines) + "\n"
+
+
+def cmd_base(folder, apply):
+    cfg = graph.load_config()
+    target = ROOT / folder
+    if not target.is_dir():
+        sys.exit(f"No folder '{folder}'")
+    counts = {}
+    for path in target.rglob("*.md"):
+        fm = split(read(path))[2] or ""
+        block = re.search(r"^hub[ \t]*:((?:\r?\n[ \t]+-[^\r\n]*)+)", fm, re.M)
+        for hub in re.findall(r"\[\[([^\]|#]+)", block.group(1) if block else ""):
+            counts[hub] = counts.get(hub, 0) + 1
+    if not counts:
+        sys.exit("No note in the folder has a hub. Run the hubs step first.")
+    # a view for each hub with more than one note, at most five
+    ranked = sorted(counts, key=lambda h: (-counts[h], h))
+    hubs = [h for h in ranked if counts[h] > 1][:5] or ranked[:1]
+    name = " ".join(w[:1].upper() + w[1:] for w in re.split(r"[-_ ]+", target.name))
+    out = ROOT / cfg.get("outputs", {}).get("bases", cfg.get("working_dir", ".")) / (name + ".base")
+    text = base_text(target.relative_to(ROOT).as_posix(), cfg["hub_tag"], hubs)
+    print(f"{out.relative_to(ROOT).as_posix()}: views for {', '.join(hubs)}")
+    if out.exists():
+        same = read(out).replace("\r\n", "\n") == text
+        print("Already up to date." if same else "A different file exists. --apply replaces it, including hand edits.")
+    if apply:
+        out.parent.mkdir(parents=True, exist_ok=True)
+        write(out, text)
+        print("Written.")
+    else:
+        print("\nDry run. Nothing changed.")
+
+
 def main(argv):
     args = [a for a in argv[1:] if a != "--apply"]
-    if len(args) != 2 or args[0] not in ("hubs", "rename"):
+    commands = {"hubs": cmd_hubs, "rename": cmd_rename, "related": cmd_related, "base": cmd_base}
+    if len(args) != 2 or args[0] not in commands:
         print(__doc__)
         return 1
-    {"hubs": cmd_hubs, "rename": cmd_rename}[args[0]](args[1], "--apply" in argv)
+    commands[args[0]](args[1], "--apply" in argv)
     return 0
 
 
