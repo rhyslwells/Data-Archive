@@ -36,9 +36,6 @@ Covariance is used in:
 - the calculation of [[Correlation]] coefficients 
 - and multivariate statistics, such as in [[Gaussian Mixture Models]] where it helps describe the shape and orientation of the data distribution.
 
-Related:
-- [[Covariance vs Correlation]]
-
 [[Covariance]]
 Covariation is the tendency for the values of two or more variables to vary together in a  
 related way

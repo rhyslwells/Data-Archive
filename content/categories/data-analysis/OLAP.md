@@ -18,9 +18,6 @@ status: draft
 ---
 Online Analytical Processing is a category of database technology. OLAP systems allow organizations to gain insights by examining data across various dimensions, such as time, product, and region.
 
-Related:
-- [[Excel pivot table]]
-- [[Querying]]
 ## Key Features of OLAP & Operations
 
 - Query Performance

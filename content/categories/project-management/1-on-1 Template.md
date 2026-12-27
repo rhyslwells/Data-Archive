@@ -27,6 +27,3 @@ status: draft
 - Updates (uni-directional - no action needed)
     - [Your name] _add updates with no action needed_
     - [Other person's name] _add updates with no action needed_
-
-Related:
-- [[1-to-1's with a Line Manager]]

@@ -17,10 +17,6 @@ status: draft
 ---
 In pandas, the `melt` function is used to ==transform ([[Data Transformation]]) a DataFrame from a wide format to a long format==. This is especially useful for data analysis and visualization tasks where long-format data is preferred or required. The wide format typically has multiple columns for different variables, whereas the long format has a single column for variable names and a single column for values. 
 
-Related:
-- [[Database Techniques]]
-- [[Turning a flat file into a database]]
-
 In [[DE_Tools]] see:
 - https://github.com/rhyslwells/DE_Tools/blob/main/Explorations/Transformation/reshaping.ipynb
 ### Key Reasons to Use `melt`:

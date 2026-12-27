@@ -18,7 +18,3 @@ Course:
 - https://www.youtube.com/watch?v=a6ioNtv2H-E&ab_channel=CodinginPublic
 
 See: https://github.com/hakimel/reveal.js/tree/master?tab=readme-ov-file
-
-Related:
-- [[nbconvert Slideshows|nbconvert slideshows]]
-

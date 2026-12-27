@@ -56,6 +56,3 @@ How do we pick the dev set?
 
 1. **Model Tuning with Diverse Data:**
     - The model tuning process uses the dev set, which contains data from both distributions. This helps in finding hyperparameters that work well across different data characteristics.
-
-## Related Topics
-- [[Preprocessing]]

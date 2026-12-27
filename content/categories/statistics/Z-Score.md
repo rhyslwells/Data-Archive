@@ -36,11 +36,6 @@ Use Cases:
 - Detecting anomalies.
 - Ranking or scoring values.
 
-Related terms:
-- [[Z-Test]]
-- [[Z-Normalisation]]
-- [[Z-Score]]
-
 ### **2. Modified Z-Score**
 
 - **Formula:**  

@@ -15,8 +15,5 @@ status: draft
 ---
 https://seaborn.pydata.org/tutorial.html
 
-Related:
-- [[Data Visualisation]]
-
 [[Distributions]]
 `sns.displot`

@@ -10,6 +10,9 @@ hub:
 status: draft
 description: "Instability in regression caused by highly correlated predictors"
 type: concept
+related:
+  - "[[Addressing Multicollinearity]]"
+  - "[[Impact of multicollinearity on model parameters]]"
 ---
 When two or more regressors are in [[Correlation]]
 
@@ -18,10 +21,6 @@ Multicollinearity refers to the ==instability== of a model due to ==highly corre
 It occurs when two or more independent variables in a regression model are highly correlated, which can make it difficult to determine the individual effect of each variable on the dependent variable.
 
 Multicollinearity affects regression models primarily because it leads to instability in the estimated coefficients of the independent variables.
-
-Also see:
-- [[Addressing Multicollinearity]]
-- [[Impact of multicollinearity on model parameters]]
 
 Related:
 - Multicollinearity hurts your hypothesis test

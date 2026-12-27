@@ -14,9 +14,6 @@ status: draft
 ---
 The difference between [[Multiprocessing]] and multithreading lies primarily in how [[Concurrency]] is achieved, the resources used, and Python-specific constraints like the Global Interpreter Lock (GIL).
 
-Related:
-- [[Global Interpreter Lock]]
-
 | Term                | Description                                                                     |
 | ------------------- | ------------------------------------------------------------------------------- |
 | [[Multiprocessing]] | Uses multiple processes, each with its own Python interpreter and memory space. |

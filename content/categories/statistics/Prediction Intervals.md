@@ -35,7 +35,3 @@ $$\bar{x} \pm t_{\alpha/2, n-1} \cdot s \cdot \sqrt{1 + \frac{1}{n}}$$
 **Use Cases**:
 - Forecasting where a new measurement is likely to fall.
 - Risk assessment and operational thresholds.
-
-Related:
-- [[Probability]]
-- [[Prediction Intervals vs Confidence Interval]]

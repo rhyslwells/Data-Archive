@@ -28,10 +28,6 @@ EDA is an approach to analyzing datasets to summarize their main characteristics
 * Formulating and testing hypotheses
 * Verifying assumptions prior to modelling
 
-Related to:
-- [[Data Mining - CRISP]]
-- [[Data Understanding]]
-
 ## Understanding Variable Behaviour
 
 [[Univariate vs Multivariate|univariate vs multivariate]] Analysis

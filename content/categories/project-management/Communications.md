@@ -3,6 +3,8 @@ aliases: []
 category: PM
 tags:
   - communication
+  - frameworks
+  - professional_development
 description: "Using formal communication frameworks as a deliberate reference"
 type: reference
 hub:
@@ -15,16 +17,6 @@ related:
   - "[[STAR Job Interview Method]]"
 status: draft
 ---
-#communication #frameworks #professional_development
-
-
-Related:
-* [[Minto Pyramid Principle]]
-* [[Locus of Control]]
-* [[Being a Facilitator]]
-* [[Tell Me About Yourself Question]]
-* [[STAR Job Interview Method]]
-
 Different communication paradigms tend to be applied implicitly in day-to-day work. In practice, most people draw on multiple structures without explicitly naming them. The value of a formal framework is not that it replaces instinct, but that it provides a ==reference model== that can be deliberately applied when clarity, persuasion, or executive alignment is required.
 
 Frameworks such as the [[Minto Pyramid Principle]] are particularly useful in professional settings where:

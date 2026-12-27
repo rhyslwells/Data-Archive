@@ -12,6 +12,3 @@ related:
   - "[[Java vs JavaScript]]"
 status: draft
 ---
-
-Related:
-- [[Java vs JavaScript]]

@@ -16,9 +16,6 @@ status: draft
 ---
 ER Diagrams are a visual representation of the database structure.
 
-Related:
-- [[Why Use ER Diagrams]]
-- [[Mermaid]]
 #### Example
 
 Entities are tables in the database. Here, we have:

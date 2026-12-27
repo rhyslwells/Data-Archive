@@ -49,6 +49,3 @@ Example:
 If small business owners "hire" a service to handle taxes (functional), feel relief (emotional), and look organised to their accountant or lender (social), a fractional CFO service could offer that — if positioned correctly.
 
 ![[Pasted image 20250427074650.png]]
-
-Related:
-- [[Project Management Portal]]

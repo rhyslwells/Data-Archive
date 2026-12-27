@@ -9,6 +9,8 @@ hub:
 status: draft
 description: "Using sample data to weigh a null against an alternative hypothesis"
 type: method
+related:
+  - "[[Testing]]"
 ---
 Used to draw inferences about population parameters based on sample data. The process involves the formulation of two competing hypotheses: the null hypothesis ($H_0$) and the alternative hypothesis ($H_1$). 
 
@@ -49,5 +51,3 @@ Multiple testing increases the likelihood of encountering false positives (Type 
 ### Related Topics
 - Bayesian statistics and its approach to hypothesis testing
 - The role of confidence intervals in statistical [[inference]]
-- [[Statistics]]
-- [[Testing]]

@@ -38,9 +38,11 @@ Do the steps in this order. Proofreading and renaming come before hubs and the b
 ## 4. Hubs
 Rules approved earlier are in `hub_rules` in `knowledge.json`: `tags` apply everywhere, and `folders` holds each folder's `default`, `ignored_tags` and `overrides`.
 
-- Dry run: `python .claude/scripts/tidy.py hubs <folder>`. It adds `hub`, `related` (copied from "Related" or "See also" blocks) and `status: draft` where missing, and skips hubs themselves.
+- Tidied means related links are in the YAML, not listed in the text. Links in running text are fine where they are.
+- Dry run: `python .claude/scripts/tidy.py hubs <folder>`. It adds `hub`, `related` and `status: draft` where missing, and moves lists under "Related", "See also" or "Also see" into `related` (or `hub`), taking them out of the text. A hub note only has its list moved.
+- An entry stays in the text if it says more than the link or names a note that does not exist. Report those. Leave lists under other headings, such as "Links".
 - For tags with no rule, and notes with no hub, propose additions to `hub_rules` as a table. Also propose the folder default and overrides. Wait for approval, then edit `knowledge.json`. Do not ask again about rules already there.
-- Run the dry run again, check it, then add `--apply`. The script stops if any note body would change. Do not work around that: find out why.
+- Run the dry run again, check it, then add `--apply`. The script stops if it would change any other text or lose a link. Do not work around that: find out why.
 - If the user asked for `related` suggestions (before editing, step 5), propose 2 to 3 existing notes for each note still without `related`. Write the approved ones to a plan file outside the vault, `{"categories/x/Note.md": ["Other Note"]}`, then run `python .claude/scripts/tidy.py related <plan.json>`, check it and add `--apply`.
 
 ## 5. Base

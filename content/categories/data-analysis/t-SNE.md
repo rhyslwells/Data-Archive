@@ -16,8 +16,6 @@ t-SNE (t-distributed Stochastic Neighbor Embedding) is a [[Dimensionality Reduct
 
 Example: https://dash.gallery/dash-tsne/
 
-Related:
-- [[UMAP]]
 ### Key Characteristics of t-SNE:
 - Non-linear Mapping: It attempts to capture non-linear relationships in the data by embedding it in a lower-dimensional space (usually 2D or 3D).
 - Local Similarities: t-SNE preserves the local structure of the data. This means that points that are close in the high-dimensional space remain close in the lower-dimensional space.

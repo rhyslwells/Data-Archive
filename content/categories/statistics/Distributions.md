@@ -42,9 +42,3 @@ Feature Distribution: Understanding the distribution of numerical/ categorical f
 
   - Observation: Analyze the spread and central tendency of data.
   - Decision: Determine appropriate statistical methods or transformations.
-
-### Related Notes
-
-- [[Violin Plot]]
-- [[Boxplot]]
-- [[Q-Q Plot]]

@@ -2,7 +2,8 @@
 """Edit steps for /tidy. Dry run unless --apply is given. Stdlib only.
 
   python .claude/scripts/tidy.py hubs <folder> [--apply]
-      add hub, related and status to notes, using hub_rules in knowledge.json
+      add hub, related and status to notes, using hub_rules in knowledge.json, and move
+      "Related" and "See also" lists of links out of the text into related (or hub)
   python .claude/scripts/tidy.py rename <plan.json> [--apply]
       plan: {"folder/Old name.md": "New Name"}. Renames with git mv and updates links.
   python .claude/scripts/tidy.py related <plan.json> [--apply]
@@ -23,8 +24,9 @@ ROOT = graph.ROOT
 FRONT = re.compile(r"---\r?\n(.*?)(?:\r?\n)?---[ \t]*(?=\r?\n|$)", re.S)
 HEAD = re.compile(
     r"^\s*(?:#{1,6}\s*|[-*>]\s+)?[*_=]*(?:related(?: to| terms| notes| concepts| topics| ideas| links| resources)?"
-    r"|see also)[*_=]*\s*(?::[*_=]*(.*)|$)", re.I)
+    r"|see also|also see)[*_=]*\s*(?::[*_=]*(.*)|$)", re.I)
 ITEM = re.compile(r"^\s*(?:[-*+]\s+|\d+\.\s+)?\[\[")
+LIST = re.compile(r"^\s*(?:[-*+]|\d+\.)\s")
 LINK = re.compile(r"\[\[([^\]\[|#\n]+?)\s*((?:#[^\]|\n]*)?)((?:\\?\|[^\]\n]*)?)\]\]")
 
 
@@ -70,30 +72,120 @@ def with_props(path, add):
     return new
 
 
-def related_links(g, body, me):
-    """Existing, non-hub notes listed in a Related or See also block."""
-    found, lines, fence = [], body.splitlines(), False
+def resolve(g, raw):
+    """The key of the note a link target points at, or None if there is no such note."""
+    k = raw.strip().rstrip("\\").split("/")[-1].lower()
+    k = g.aliases.get(k, k)
+    return k if k in g.notes else None
+
+
+def indent(line):
+    return len(line) - len(line.lstrip(" \t"))
+
+
+def related_blocks(lines):
+    """(heading line number, text after it, link entry line numbers, has worded entries) per block."""
+    blocks, fence = [], False
     for i, line in enumerate(lines):
         if line.lstrip().startswith("```"):
             fence = not fence
-        m = not fence and HEAD.match(line)
+        m = not fence and HEAD.match(line.rstrip("\r\n"))
         if not m:
             continue
-        chunk = [m.group(1) or ""]
-        started = "[[" in chunk[0]
-        for nxt in lines[i + 1:]:
-            if ITEM.match(nxt):
-                chunk.append(nxt)
-                started = True
-            elif nxt.strip() or started:
+        inline, items, worded, above = (m.group(1) or "").strip(), [], False, None
+        for j in range(i + 1, len(lines)):
+            text = lines[j]
+            child = above is not None and indent(text) > above
+            if ITEM.match(text) and not child:
+                items.append(j)
+            elif ITEM.match(text) or LIST.match(text):
+                worded = True  # says something of its own, so it stays and the list carries on
+                above = above if child else indent(text)
+            elif text.strip() or items or worded or "[[" in inline:
                 break
-        for part in chunk:
-            for raw in re.findall(r"\[\[([^\]|#]+)", part):
-                k = raw.strip().rstrip("\\").split("/")[-1].lower()
-                k = g.aliases.get(k, k)
-                if k in g.notes and k != me and k not in g.hubs and k not in found:
-                    found.append(k)
-    return [g.name(k) for k in found]
+        blocks.append((i, inline, items, worded))
+    return blocks
+
+
+def block_links(g, texts, me):
+    """Keys of the existing notes linked from these pieces of text, in order, without the note itself."""
+    keys = [resolve(g, m.group(1)) for text in texts for m in LINK.finditer(text)]
+    return list(dict.fromkeys(k for k in keys if k and k != me))
+
+
+def movable(g, text):
+    """True if a line holds only links to notes that exist, so YAML can say all that it says."""
+    rest = re.sub(r"^\s*(?:[-*+]|\d+\.)\s+", "", text)
+    found = [resolve(g, m.group(1)) for m in LINK.finditer(rest)]
+    other = re.sub(r"\band\b|[,;·|*_\s]", "", LINK.sub("", rest))
+    return bool(found) and None not in found and not other and "![[" not in rest
+
+
+def movable_lines(g, lines):
+    """Line numbers to take out of the text: link entries, and a heading with nothing left under it."""
+    drop = set()
+    for head, inline, items, worded in related_blocks(lines):
+        # an entry with indented lines below it is their heading, so it stays
+        gone = [i for i in items
+                if movable(g, lines[i]) and not (i + 1 < len(lines) and lines[i + 1].strip()
+                                                 and indent(lines[i + 1]) > indent(lines[i]))]
+        drop.update(gone)
+        if (items or inline) and not worded and len(gone) == len(items) and (not inline or movable(g, inline)):
+            drop.add(head)
+    return drop
+
+
+def without_lines(lines, drop):
+    """The body without those lines, leaving no doubled or trailing blank lines behind."""
+    out, gap = [], False
+    for i, line in enumerate(lines):
+        if i in drop:
+            gap = True
+            continue
+        if gap and not line.strip() and out and not out[-1].strip():
+            continue
+        out.append(line)
+        gap = gap and not line.strip()
+    if gap:  # the removal reached the end of the note, so a rule above it now divides nothing
+        while len(out) > 1 and (not out[-1].strip() or (out[-1].strip() == "---" and not out[-2].strip())):
+            out.pop()
+    return "".join(out)
+
+
+def listed(fm, prop):
+    """Note names linked from a frontmatter property."""
+    m = re.search(rf"^{prop}[ \t]*:[^\r\n]*(?:\r?\n[ \t]*-[^\r\n]*)*", fm, re.M)
+    return re.findall(r"\[\[([^\]|#]+)", m.group(0)) if m else []
+
+
+def add_entries(fm, prop, values, nl):
+    """The frontmatter with links appended to a list it already has."""
+    m = re.search(rf"^({prop}[ \t]*:)([^\r\n]*)((?:\r?\n[ \t]*-[^\r\n]*)*)", fm, re.M)
+    if m.group(2).strip() not in ("", "[]"):
+        sys.exit(f"STOP: '{prop}' is not a list. Add {', '.join(values)} by hand. Nothing was written.")
+    indent = re.search(r"\n([ \t]*)-", m.group(3))
+    indent = indent.group(1) if indent else "  "
+    more = "".join(nl + indent + "- " + json.dumps(f"[[{v}]]", ensure_ascii=False) for v in values)
+    return fm[:m.start()] + m.group(1) + m.group(3) + more + fm[m.end():]
+
+
+def move_lines(g, path, text, merge):
+    """The note's text with its movable link lines gone from the body and merge added to its lists."""
+    bom, nl, fm, body = split(text)
+    for prop, values in merge.items():
+        fm = add_entries(fm, prop, values, nl)
+    lines = body.splitlines(keepends=True)
+    drop = movable_lines(g, lines)  # found again here: new frontmatter can shift the line numbers
+    new_body = without_lines(lines, drop)
+    # nothing but blank lines, a closing rule and the chosen lines may go, and no link may be lost
+    kept = [line for i, line in enumerate(lines) if i not in drop and line.strip()]
+    after = [line for line in new_body.splitlines(keepends=True) if line.strip()]
+    safe = after == kept[:len(after)] and all(line.strip() == "---" for line in kept[len(after):])
+    in_yaml = {resolve(g, name) for name in listed(fm, "related") + listed(fm, "hub")}
+    lost = set(block_links(g, [lines[i] for i in drop], path.stem.lower())) - in_yaml
+    if not safe or lost:
+        sys.exit(f"STOP: moving the links of '{path.stem}' would lose text. Nothing was written.")
+    return join(bom, nl, fm, new_body, True)
 
 
 def cmd_hubs(folder, apply):
@@ -109,36 +201,64 @@ def cmd_hubs(folder, apply):
     ignored = {t.lower() for t in local.get("ignored_tags", [])}
     overrides = {n.lower(): h for n, h in local.get("overrides", {}).items()}
 
-    changes, unruled, no_hub = [], {}, []
+    changes, unruled, no_hub, moved_notes = [], {}, [], 0
     for path in sorted(base.rglob("*.md")):
         key = path.stem.lower()
-        if key not in g.notes or key in g.hubs:
+        if key not in g.notes:
             continue
+        is_hub = key in g.hubs
         _, _, fm, body = split(read(path))
         fm = fm or ""
-        tags = g.notes[key]["tags"]
-        for t in tags:
-            if t not in tag_rules and t not in ignored and t != cfg["hub_tag"]:
-                unruled.setdefault(t, []).append(path.stem)
-        hubs = list(overrides.get(key, []))
-        if key not in overrides:
-            hubs = [h for t in tags for h in tag_rules.get(t, [])]
-        hubs += [g.name(h) for h in sorted((g.out[key] | g.inc[key]) & g.hubs)]
-        hubs = list(dict.fromkeys(hubs or default))
-        if not hubs and not has_key(fm, "hub"):
-            no_hub.append(path.stem)
+        lines = body.splitlines(keepends=True)
+        drop = movable_lines(g, lines)
 
-        add, summary = [], []
-        for prop, values in (("hub", hubs), ("related", related_links(g, body, key))):
+        if is_hub:
+            # a hub gets no hub or status: only the links leaving its text are recorded
+            if not drop:
+                continue
+            gone = [g.name(k) for k in block_links(g, [lines[i] for i in sorted(drop)], key)]
+            props = [("related", gone, gone)]
+        else:
+            tags = g.notes[key]["tags"]
+            for t in tags:
+                if t not in tag_rules and t not in ignored and t != cfg["hub_tag"]:
+                    unruled.setdefault(t, []).append(path.stem)
+            hubs = list(overrides.get(key, []))
+            if key not in overrides:
+                hubs = [h for t in tags for h in tag_rules.get(t, [])]
+            hubs += [g.name(h) for h in sorted((g.out[key] | g.inc[key]) & g.hubs)]
+            hubs = list(dict.fromkeys(hubs or default))
+            if not hubs and not has_key(fm, "hub"):
+                no_hub.append(path.stem)
+            texts = [t for _, inline, items, _ in related_blocks(lines) for t in [inline] + [lines[i] for i in items]]
+            under = block_links(g, texts, key)
+            related = [g.name(k) for k in under if k not in g.hubs]
+            props = [("hub", hubs, [g.name(k) for k in under if k in g.hubs]), ("related", related, related)]
+
+        add, merge, summary = [], {}, []
+        for prop, values, wanted in props:
             if values and not has_key(fm, prop):
                 add += prop_lines(prop, values)
                 summary.append(f"{prop}={', '.join(values)}")
-        if not has_key(fm, "status"):
+            elif has_key(fm, prop):
+                # every link listed under the heading belongs in the property, even one that stays
+                have = {resolve(g, name) for name in listed(fm, prop)}
+                missing = [v for v in wanted if resolve(g, v) not in have]
+                if missing:
+                    merge[prop] = missing
+                    summary.append(f"{prop}+={', '.join(missing)}")
+        if not is_hub and not has_key(fm, "status"):
             add.append("status: draft")
             summary.append("status=draft")
-        if not add:
+        if not add and not merge and not drop:
             continue
-        new = with_props(path, add)
+        new = with_props(path, add) if add else read(path)
+        if drop or merge:
+            new = move_lines(g, path, new, merge)
+        if drop:
+            taken = [lines[i].strip() for i in sorted(drop) if lines[i].strip()]
+            summary.append("out of the text: " + " / ".join(taken))
+            moved_notes += 1
         changes.append((path, new, summary))
 
     for path, new, summary in changes:
@@ -151,7 +271,8 @@ def cmd_hubs(folder, apply):
             print(f"  {t} ({len(names)}): {', '.join(names[:5])}")
     if no_hub:
         print(f"\nNo hub for {len(no_hub)} note(s): {', '.join(no_hub)}")
-    print(f"\n{'Updated' if apply else 'Would update'} {len(changes)} note(s). Bodies unchanged.")
+    print(f"\n{'Updated' if apply else 'Would update'} {len(changes)} note(s). "
+          + (f"Link lists moved out of the text of {moved_notes}." if moved_notes else "Bodies unchanged."))
 
 
 def add_alias(path, alias):

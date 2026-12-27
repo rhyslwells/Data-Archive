@@ -22,10 +22,6 @@ A higher variance indicates that the data points are more spread out from the me
 
 Variance is calculated as the average of the squared differences between each data point and the mean.
 
-See also:
-[[Boxplot]]
-[[Distributions]]
-
 **Variance**:
 - Measures how much a single variable deviates from its mean.
 - For variable $X$, variance is: 
@@ -33,6 +29,3 @@ $$
 \text{Var}(X) = \frac{1}{n}\sum_{i=1}^n (x_i - \mu_X)^2
 $$
 - Variance determines the **spread** of data along a particular dimension.
-
-Related:
-- [[Variance in ML]]

@@ -54,10 +54,6 @@ Flexibility can be monetised through:
 * Capacity market
 * Balancing Mechanism
 * Distribution-level flexibility
-## Related
-
-- [[FlexGO]]
-- [[Flexitricity]]
 
 ### Flexible Energy as a Digital System Transformation
 

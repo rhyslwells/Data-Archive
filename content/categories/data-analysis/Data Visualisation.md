@@ -30,7 +30,6 @@ Types of plots:
 - [[Heatmap]]
 
 Related to:
-- [[Multivariate Analysis]]
 - [[Univariate Analysis]]
 
 Visualisation: [http://vita.had.co.nz/papers/model-vis.html](http://vita.had.co.nz/papers/model-vis.html "http://vita.had.co.nz/papers/model-vis.html").

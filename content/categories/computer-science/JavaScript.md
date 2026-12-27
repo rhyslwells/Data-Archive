@@ -83,7 +83,3 @@ In backend systems:
 ## Conceptual Summary
 
 JavaScript is a general-purpose scripting language designed to execute within a runtime environment to control behaviour, respond to events, manipulate state, and coordinate asynchronous operations. It is foundational to modern web development and increasingly common in full-stack and server-side systems.
-
-## Related
-
-[[React]]

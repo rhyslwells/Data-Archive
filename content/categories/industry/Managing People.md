@@ -14,9 +14,6 @@ related:
   - "[[Managing Data Science Teams]]"
 status: draft
 ---
-Related:
-- [[Coaching & Mentoring]]
-
 Hiring:
 - What is the business justification of this hire, and the impact they need to make.
 
@@ -55,9 +52,6 @@ BlueSky thinking
 - ideas should move to prototyping, is there a process for this: [[Process for Prototyping]]: problem statement and assessment
 - Ensure prototype are linked to business problems
 - Remember to [[Showcase Value]] you are demonstrating
-
-Related:
-- [[Managing Data Science Teams]]
 
 ### Other ideas
 

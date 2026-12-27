@@ -78,10 +78,5 @@ Questions can be classified by their **function**, **depth**, or **structure**.
 | **Precise**    | Minimizes ambiguity while leaving room for elaboration           |
 | **Sequenced**  | Ordered to build thought step-by-step ([[Chain of thought]])        |
 
-### Related Concepts
-- [[Chain of thought]]
-- [[Design Thinking Questions]]
-- [[Prompts]]
-
 ### Questions:
 - [ ] How do LLMs generate or refine questions using [[Prompts]] or [[Chain of thought]] approaches?

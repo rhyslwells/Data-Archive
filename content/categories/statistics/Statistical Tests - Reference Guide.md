@@ -706,6 +706,3 @@ P-value tells you IF an effect exists; effect size tells you HOW BIG it is.
 6. **Find clusters:** Hierarchical clustering, dendrogram
 7. **Check associations:** Chi-square for categorical relationships
 8. **Report:** Include both p-values AND effect sizes; visualize results
-
-Related:
-- [[categories/statistics/Statistical Tests|Statistical Tests]]

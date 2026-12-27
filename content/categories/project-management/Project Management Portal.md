@@ -6,6 +6,8 @@ tags:
 - portal
 description: "Hub for project management notes"
 type: grouping
+related:
+  - "[[Project Management]]"
 ---
 How to manage clients and get jobs done:
 - [[Communication Techniques]]
@@ -14,6 +16,3 @@ How to manage clients and get jobs done:
 - [[Communication with Stakeholders]]
 - [[Good Enough Principle in Data Projects]]
 - [[Managing People]]
-
-Related:
- - [[Project Management]]

@@ -34,8 +34,3 @@ Methods used:
   * Association rule mining (finding "if–then" patterns, e.g., market basket analysis)
   * Anomaly detection (finding unusual patterns)
   * Regression (predicting numerical values)
-
-### Related:
-- [[Data Mining - CRISP]]
-
-

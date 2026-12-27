@@ -29,11 +29,6 @@ status: draft
 * Perform initial **data understanding** before engaging SMEs.
 * Prepare predictive examples (e.g., top levels of a [[Decision Tree]]) to guide discussion.
 
-**Related Notes:**
-* [[Communication with Stakeholders]]
-* [[Data Understanding]]
-* [[Decision Tree]]
-
 Strategies for organising the work: Before asking SME: [[EDA]]
 - Take column names and transpose:
 - Then add columns for 

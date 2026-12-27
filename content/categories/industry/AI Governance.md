@@ -34,7 +34,6 @@ AI governance refers to the frameworks, policies, and standards that ensure the 
 * Ongoing challenge: Can bureaucracy keep pace with the speed of AI advancement?
 
 #### Related
-* [[Data Governance]]
 * [[Model Explainability]]
 * [[Data Ethics]]
 
