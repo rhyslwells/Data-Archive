@@ -18,9 +18,9 @@ Tell me about a time you failed: PHD
 
 Situation: the context we are in.
 
-Task: what i was doing
+Task: what I was doing
 
-Action: what i did to complete the task
+Action: what I did to complete the task
 
 Result: benefits delivered and learnings
 

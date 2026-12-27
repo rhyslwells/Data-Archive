@@ -11,7 +11,7 @@ tags:
 At its core, the JTBD framework asks:
 > *“What job is the customer hiring a product or service to do?”*
 
-Focusing instead on progress the customer seeks to make in a specific situation. A "Job" can have three dimensions:
+It focuses instead on the progress the customer seeks to make in a specific situation. A "Job" can have three dimensions:
 
 | Dimension    | Meaning | Example |
 |:-------------|:--------|:--------|

@@ -19,9 +19,10 @@ Examples:
 In [[DE_Tools]] see:
 - Explorations\Other\Nbconvert
 
+```bash
 jupyter nbconvert main.ipynb --to slides --post serve
-
 jupyter nbconvert presentation.ipynb --to slides --no-prompt --TagRemovePreprocessor.remove_input_tags={\"to_remove\"} --SlidesExporter.reveal_theme=sky
+```
 
 Use tags to remove cells.
 

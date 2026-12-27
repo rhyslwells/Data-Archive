@@ -5,8 +5,8 @@ updated: 2026-03-11
 tags: []
 ---
 Minto Pyramid Principle
-Barbra minto communications 
-Makenzie
+Barbara Minto communications 
+McKinsey
 
 encapsulation of points.  
 

@@ -13,8 +13,8 @@ Change management is a structured approach to transitioning individuals, teams, 
 
 Effective change management helps
 - minimize resistance, 
-- improves engagement, 
-- and increases the likelihood of successful outcomes.
+- improve engagement, 
+- and increase the likelihood of successful outcomes.
 
 The process typically includes:
 
@@ -37,6 +37,6 @@ Why change fails:
 - Resistance is why change fails, due to loss aversion, uncertainty, unexpected change when not bought in.  
 
 How we can accomplish change:
-- Story telling will help.  
+- Storytelling will help.  
 - Introduce a hook i.e. can we reduce the processing time for tasks by X amount.
 - Put ourselves in a better position for tomorrow.

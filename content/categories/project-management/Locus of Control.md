@@ -37,6 +37,8 @@ Building an internal locus:
 * Measure progress objectively.
 
 ---
+### External Locus of Control
+
 Belief that outcomes are largely determined by external circumstances, timing, or other actors.
 
 Advantages:

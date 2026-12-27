@@ -5,7 +5,7 @@ updated: 2025-09-27
 tags:
 - process
 ---
-## Structure of a goof [[Git]] Commit Message
+## Structure of a good [[Git]] Commit Message
 
 1. **Subject Line**
    - Keep it short (50 characters or less).
@@ -67,7 +67,7 @@ tags:
    ```
    Fix bug
    ```
-   *This doesn’t explain the *what* or *why*, making it unclear to someone reviewing the code.*
+   *This doesn’t explain the what or why, making it unclear to someone reviewing the code.*
 
 3. **Too General**  
    ```

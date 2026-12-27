@@ -12,11 +12,11 @@ type: process
 Clearly articulate the problem you're trying to solve and the outcomes you expect.
 
 ## Follow up questions
-What assumption can we make based on the problem?
+What assumptions can we make based on the problem?
 
 # What kind of questions are good to ask?
 
-**Business Context:**
+**1. Business Context:**
 
 - What are the desired outcomes and how would success be measured?
 - What are the limitations and feasibility of using machine learning in this context?

@@ -29,7 +29,7 @@ Tips for Using Communication Bridges
 - Purpose: Emphasizes shifts, trends, or significant moments in the discussion.
 - How to Use: Use phrases that highlight changes, such as:
   - "Here's the before, and here's the after..."
-  - "We’re shifting from X to Y..."`
+  - "We’re shifting from X to Y..."
   - "We are at a tipping point..."
 - Effect: Grabs attention by making the change clear.
 

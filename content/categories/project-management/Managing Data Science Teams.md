@@ -7,9 +7,9 @@ tags: []
 Data wrangling is the biggest job
 
 How to justify the costs of a new data scientist:
-- Whats the trajectory of the end goal of hte business case.
+- What's the trajectory of the end goal of the business case?
 - Not ROI approach
-- Mapping person to the road map and what is need to deliver.
+- Mapping person to the road map and what is needed to deliver.
 
 Deliverables:
 - Problem framing document:

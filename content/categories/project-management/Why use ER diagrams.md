@@ -5,7 +5,7 @@ updated: 2025-09-27
 tags:
 - documentation
 ---
-Cleaning a dataset before creating an [[ER Diagrams]] is crucial for ensuring accuracy and reliability in your database design
+Cleaning a dataset before creating an [[ER Diagrams|ER diagram]] is crucial for ensuring accuracy and reliability in your database design
 
 1. [[Data Quality]]: Cleaning the dataset helps identify and rectify errors, inconsistencies, and missing values. This ensures that the data accurately represents the real-world entities and relationships you intend to model.
 

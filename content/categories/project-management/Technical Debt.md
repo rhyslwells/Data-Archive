@@ -7,7 +7,7 @@ tags:
 - documentation
 - software
 ---
-Technical debt refers to the concept in software development where developers take shortcuts or make suboptimal decisions to spped up the delivery of a project. 
+Technical debt refers to the concept in software development where developers take shortcuts or make suboptimal decisions to speed up the delivery of a project. 
 
 These shortcuts can lead to increased complexity and potential issues in the codebase, which may require additional effort to address in the future.
 

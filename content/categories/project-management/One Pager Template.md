@@ -31,7 +31,7 @@ Sign offs
 
 # Problem
 
-_What is the problem being solved? What are the pain points? What is the current solution and why is not good enough?_
+_What is the problem being solved? What are the pain points? What is the current solution and why is it not good enough?_
 
 # High level goal
 
