@@ -12,7 +12,7 @@ tags:
 Open-source [[Deep Learning]] framework with dynamic computational graphs, emphasizing flexibility and research. Similar to [[Tensorflow]].
 
 Framework pieces:
-- torch: a general purpose array library similar to [[Numpy]] that can do computations on GPU when the tensor type is cast to (torch.cuda.TensorFloat)
+- torch: a general purpose array library similar to [[NumPy]] that can do computations on GPU when the tensor type is cast to (torch.cuda.TensorFloat)
 - torch.autograd: a package for building a computational graph and automatically obtaining gradients
 - torch.nn: a [[Neural network|Neural Network]] library with common layers and [[Loss function]]
 - torch.optim: an optimization package with common optimization algorithms like [[Stochastic Gradient Descent]]

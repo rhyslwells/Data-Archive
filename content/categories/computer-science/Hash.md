@@ -1,10 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: CS
 updated: 2025-09-27
 tags:
 - data_structure
+description: "A fixed-length fingerprint of data, and its uses"
+type: concept
+hub:
+  - "[[Computer Science]]"
+status: draft
+related:
+  - "[[Checksum]]"
+  - "[[Cryptography]]"
+  - "[[Data Integrity]]"
 ---
 A hash is a fixed-size string of characters that is generated from input data of any size using a hash function. 
 
@@ -31,7 +39,7 @@ Hashes are used to ensure [[Data Integrity]] by providing a unique representatio
 For example, if we take the string "Hello, World!" and apply a hash function like SHA-256, it will produce a unique hash value:
 
 - Input: "Hello, World!"
-- Hash (SHA-256): `a591a6d40bf420404a011733cfb7b190d62c65bf0bcda190f4b6c3f0f3c3b8a`
+- Hash (SHA-256): `dffd6021bb2bd5b0af676290809ec3a53191dd81c7f70a4b28688a362182986f`
 
 If the input data changes even slightly (e.g., "Hello, World"), the hash will be completely different, making it easy to detect any alterations.
 

@@ -4,6 +4,15 @@ category: CS
 updated: 2025-09-27
 tags:
 - software
+description: "How processes and threads differ"
+type: comparison
+hub:
+  - "[[Computer Science]]"
+status: draft
+related:
+  - "[[Multiprocessing vs Multithreading]]"
+  - "[[Concurrency]]"
+  - "[[Heap Memory]]"
 ---
 The distinction between a process and a thread is foundational in [[Computer Science]] and systems programming. 
 

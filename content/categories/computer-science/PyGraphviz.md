@@ -1,10 +1,17 @@
 ---
-aliases:
-- null
+aliases: []
 category: CS
 updated: 2025-09-27
 tags:
 - graph
+description: "Python interface to Graphviz"
+type: tool
+hub:
+  - "[[Computer Science]]"
+status: draft
+related:
+  - "[[pyan3]]"
+  - "[[Graph Theory]]"
 ---
 PyGraphviz
 Interface: Thin wrapper around the C Graphviz API.
@@ -26,6 +33,7 @@ Slightly more complex installation due to C bindings.
 
 Example with NetworkX:
 
-python
+```python
 from networkx.drawing.nx_agraph import graphviz_layout
 pos = graphviz_layout(G, prog="dot")
+```

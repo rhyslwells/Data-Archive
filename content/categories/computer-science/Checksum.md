@@ -1,11 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: CS
 updated: 2025-09-27
 tags:
 - algorithm
 - security
+description: "A value computed from data to check it has not changed"
+type: method
+hub:
+  - "[[Computer Science]]"
+status: draft
+related:
+  - "[[Hash]]"
+  - "[[Data Integrity]]"
 ---
 A checksum is a value calculated from a data set that is used to verify the integrity of that data. It acts as a fingerprint for the data, allowing systems to detect errors or alterations that may occur during storage, processing, or transmission.
 
@@ -38,16 +45,16 @@ Checksums are commonly used in various applications, such as:
      - ! = 33
 
    - Sum of ASCII values:
-     $$ 72 + 101 + 108 + 108 + 111 + 44 + 32 + 87 + 111 + 114 + 108 + 100 + 33 =  1,  2,  0 $$
+     $$ 72 + 101 + 108 + 108 + 111 + 44 + 32 + 87 + 111 + 114 + 108 + 100 + 33 = 1129 $$
 
    - Let's say we take the modulo 256 of the sum to get the checksum:
-     $$ 1,  2,  0 \mod 256 =  1,  2,  0 $$
+     $$ 1129 \mod 256 = 105 $$
 
-3. **Sending Data**: The original data "Hello, World!" is sent along with the checksum value of 1, 2, 0.
+3. **Sending Data**: The original data "Hello, World!" is sent along with the checksum value of 105.
 
 4. **Receiving Data**: Upon receiving the data, the receiver calculates the checksum again using the same method.
 
-5. **Verification**: If the calculated checksum matches the received checksum (1, 2, 0), the data is considered intact. If it does not match, it indicates that the data may have been corrupted during transmission.
+5. **Verification**: If the calculated checksum matches the received checksum (105), the data is considered intact. If it does not match, it indicates that the data may have been corrupted during transmission.
 
 This is a basic example, and in practice, checksums can be computed using more complex [[Algorithms]] (like CRC32, MD5, or SHA-1) to provide better error detection and [[Data Security]]. 
 

@@ -5,6 +5,15 @@ updated: 2025-09-27
 tags:
 - algorithm
 - modeling
+description: "Overview of common supervised and unsupervised algorithms"
+type: reference
+hub:
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[Supervised Learning]]"
+  - "[[Unsupervised Learning]]"
+  - "[[Algorithms]]"
 ---
 Machine learning [[Algorithms]] are used to automate tasks, extract insights, and make more informed decisions.
 

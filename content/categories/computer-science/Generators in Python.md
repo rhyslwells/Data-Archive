@@ -5,6 +5,14 @@ updated: 2025-09-27
 tags:
 - data_structure
 - python
+description: "Yielding values lazily to process large data with little memory"
+type: concept
+hub:
+  - "[[Computer Science]]"
+status: draft
+related:
+  - "[[Python]]"
+  - "[[Data Streaming]]"
 ---
 #### Why use generators for processing large data? 
 

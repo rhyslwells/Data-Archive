@@ -4,6 +4,16 @@ category: CS
 updated: 2025-09-27
 tags:
 - system
+description: "Handling many tasks at once by interleaving them"
+type: concept
+hub:
+  - "[[Computer Science]]"
+  - "[[Database Techniques]]"
+status: draft
+related:
+  - "[[Multiprocessing vs Multithreading]]"
+  - "[[Processes vs Threads]]"
+  - "[[Multithreading]]"
 ---
 > Concurrency is about *dealing with many things at once*, not necessarily *doing* them at the same time.
 

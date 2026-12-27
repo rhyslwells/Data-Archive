@@ -1,11 +1,19 @@
 ---
-aliases:
-- null
+aliases: []
 category: CS
 updated: 2025-09-27
 tags:
 - graph
 - python
+description: "Python object-graph mapper for Neo4j"
+type: tool
+hub:
+  - "[[Database Techniques]]"
+status: draft
+related:
+  - "[[neo4j]]"
+  - "[[Knowledge Graph]]"
+  - "[[Text2Cypher]]"
 ---
 **Neomodel** is a Python library that provides an Object-Graph Mapping (OGM) layer for [[neo4j]], a [[GraphRAG|graph database]]. It allows you to interact with a Neo4j graph database using Python objects, making it easier to work with the data stored in a graph structure without manually writing raw Cypher [[Querying]]. Neomodel simplifies the process of creating and manipulating nodes and relationships in a graph while providing an object-oriented approach.
 
@@ -39,7 +47,7 @@ Here’s an example of how you can define models, create nodes, and query the da
    # Define another node class, e.g., for a Company
    class Company(StructuredNode):
        name = StringProperty()
-       employees = RelationshipTo('Person', 'EMPLOYED_BY')
+       employees = RelationshipTo('Person', 'EMPLOYS')
    ```
 
 2. **Create and Save Nodes**:
@@ -73,7 +81,7 @@ Here’s an example of how you can define models, create nodes, and query the da
 
 ### Key Concepts:
 - **StructuredNode**: This is the base class for defining nodes (entities) in your graph. You define properties using attributes (e.g., `StringProperty`, `IntegerProperty`).
-- **Relationships**: You can define relationships between nodes using `RelationshipTo` or `RelationshipFrom`, specifying the type of relationship (e.g., "FRIEND", "EMPLOYED_BY").
+- **Relationships**: You can define relationships between nodes using `RelationshipTo` or `RelationshipFrom`, specifying the type of relationship (e.g., "FRIEND", "EMPLOYS").
 - **Saving and Querying**: Nodes can be saved using the `.save()` method, and you can query nodes using `filter()`, `nodes`, or Cypher queries.
 
 ### Advantages:

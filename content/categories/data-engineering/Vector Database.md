@@ -20,7 +20,7 @@ Related to:
 To query vectors, users typically specify a target vector and a similarity metric. The database then retrieves vectors that are closest to the target, based on the chosen metric. 
 
 ### Use Cases
-1. Long-term Memory for [[LLM]]: Vector databases can store vast amounts of contextual information, enhancing the memory and retrieval capabilities of large language models (LLMs). Implemented using [[Langchain]].
+1. Long-term Memory for [[LLM]]: Vector databases can store vast amounts of contextual information, enhancing the memory and retrieval capabilities of large language models (LLMs). Implemented using [[LangChain]].
 2. Rank and Recommendation system using nearest neighbours.
 3. [[Semantic search]]: Unlike traditional keyword-based search, semantic search understands the context and meaning, providing more relevant results. This is particularly useful in natural language processing (NLP) applications.
 4. [[Similarity Search]]: Beyond text, vector databases support similarity searches for multimedia data, enabling applications in image recognition, audio analysis, and video retrieval.

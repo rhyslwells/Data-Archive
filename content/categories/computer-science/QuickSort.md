@@ -1,10 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: CS
 updated: 2025-09-27
 tags:
 - algorithm
+description: "Recursive sorting by partitioning around a pivot"
+type: method
+hub:
+  - "[[Computer Science]]"
+status: draft
+related:
+  - "[[Recursive Algorithm]]"
+  - "[[Algorithms]]"
+  - "[[Big O Notation]]"
 ---
 ## [[Recursive Algorithm]]
 
@@ -14,7 +22,7 @@ Fast algorithm (compared to say Insertion Sort)
 
 1) Pick pivot value
 2) Divide remaining numbers into two parts
-3) ==sort sublists in some way== <- apply alog again
+3) ==sort sublists in some way== <- apply algo again
 4) merge
 
 Recursion stops when nothing to pick for pivot value.

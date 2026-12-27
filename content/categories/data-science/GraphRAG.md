@@ -8,7 +8,7 @@ tags:
 [[GraphRAG]] is a [[RAG]] framework that utilizes [[Knowledge Graph]]s to enhance information retrieval and processing. A significant aspect of this framework is the use of large language models (LLMs) for [[Named Entity Recognition]] (NER) within [[neo4j]].
 
 ### Related Terms
-- [[How to search within a graph]]
+- [[How to Search Within a Graph]]
 - **[[Text2Cypher]]**: This feature allows users to interact with the graph in a user-friendly manner, converting natural language queries into Cypher queries.
 - How to move datasets into a graph database.
 - Graphrag patterns.

@@ -4,6 +4,14 @@ category: CS
 updated: 2025-09-27
 tags:
 - math
+description: "Describing how an algorithm's cost grows with problem size"
+type: concept
+hub:
+  - "[[Mathematics]]"
+status: draft
+related:
+  - "[[Algorithms]]"
+  - "[[Heap Data Structure]]"
 ---
 Big-O Notation is an analysis of the algorithm using [Big – O asymptotic notation](https://www.geeksforgeeks.org/analysis-of-algorithms-set-3asymptotic-notations/).  
 

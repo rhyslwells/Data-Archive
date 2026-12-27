@@ -4,6 +4,15 @@ category: CS
 updated: 2025-09-27
 tags:
 - algorithm
+description: "The main families of algorithm design, with examples"
+type: concept
+hub:
+  - "[[Computer Science]]"
+status: draft
+related:
+  - "[[Big O Notation]]"
+  - "[[QuickSort]]"
+  - "[[Recursive Algorithm]]"
 ---
 ### [[Recursive Algorithm]]
 
@@ -26,7 +35,7 @@ Note: Subproblems do not generally overlap.
 Dynamic programming is used for optimization problems and involves storing past results to find new results efficiently.
 
 - [[Memoization]]: This technique "remembers" past results to avoid redundant calculations.
-- It is characterized by overlapping substructure and overlapping subproblems.
+- It is characterized by optimal substructure and overlapping subproblems.
 
 Examples: Fibonacci numbers, Towers of Hanoi, etc.
 
@@ -34,7 +43,7 @@ Examples: Fibonacci numbers, Towers of Hanoi, etc.
 
 A greedy algorithm builds up a solution piece by piece, always choosing the next piece that offers the most immediate benefit without regard for future consequences. The hope is that by choosing a local optimum at each step, a global optimum will be reached.
 
-Examples: Dijkstra's shortest path algorithm, Knapsack problem.
+Examples: Dijkstra's shortest path algorithm, fractional knapsack problem.
 
 ### Branch and Bound
 

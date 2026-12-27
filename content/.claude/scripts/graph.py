@@ -88,7 +88,7 @@ def scan(cfg):
             text = path.read_text(encoding="utf-8", errors="ignore")
             links = set()
             for raw in LINK.findall(text):
-                target = raw.strip().split("/")[-1].lower()
+                target = raw.strip().rstrip("\\").split("/")[-1].lower()  # [[a\\|b]] in tables
                 if target.endswith(MEDIA):
                     continue
                 links.add(target[:-3] if target.endswith(".md") else target)

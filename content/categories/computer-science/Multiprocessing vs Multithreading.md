@@ -4,6 +4,13 @@ category: CS
 updated: 2025-09-27
 tags:
 - programming
+description: "Choosing between processes and threads in Python"
+type: comparison
+hub:
+  - "[[Computer Science]]"
+related:
+  - "[[Global Interpreter Lock]]"
+status: draft
 ---
 The difference between [[Multiprocessing]] and multithreading lies primarily in how [[Concurrency]] is achieved, the resources used, and Python-specific constraints like the Global Interpreter Lock (GIL).
 

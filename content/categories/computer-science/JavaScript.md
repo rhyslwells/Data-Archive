@@ -1,8 +1,19 @@
 ---
-aliases: [null]
+aliases: []
 category: CS
 updated: 2026-02-11
-tags: [javascript, programming, runtime, web]
+tags:
+  - javascript
+  - programming
+  - runtime
+  - web
+description: "Scripting language for web and server runtimes"
+type: tool
+hub:
+  - "[[Computer Science]]"
+related:
+  - "[[React]]"
+status: draft
 ---
 JavaScript is a high-level, interpreted programming language primarily used to implement dynamic behaviour in software systems, most notably in web applications. It enables executable logic to run within a host environment, such as a web browser or a server runtime like Node.js.
 
@@ -12,7 +23,7 @@ At its core, JavaScript provides:
 * First-class functions
 * Prototype-based object orientation
 * An event-driven execution model
-* Asynchronous programming via [[callbacks]], promises, and $async/await$
+* Asynchronous programming via [[callbacks]], promises, and `async/await`
 
 ## Execution Environment
 
@@ -35,7 +46,7 @@ JavaScript typically runs on a single thread using an event loop model. Long-run
 
 ### 3. Prototype-Based Object Model
 
-Objects inherit directly from other objects rather than from classical class hierarchies (although $class$ syntax exists as syntactic abstraction).
+Objects inherit directly from other objects rather than from classical class hierarchies (although `class` syntax exists as syntactic abstraction).
 
 ### 4. Dynamic Typing
 

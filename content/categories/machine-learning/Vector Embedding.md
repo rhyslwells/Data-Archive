@@ -62,6 +62,6 @@ https://blog.esciencecenter.nl/king-man-woman-king-9a7fd2935a85
 
 ## Related Terms
 
-- [ ] [[How to search within a graph]]
+- [ ] [[How to Search Within a Graph]]
 - [[How would you decide between using TF-IDF and Word2Vec for text vectorization]]
 - [[embeddings for OOV words]]

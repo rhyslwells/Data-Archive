@@ -38,6 +38,75 @@
       "preprocessing": ["Preprocessing"]
     },
     "folders": {
+      "categories/computer-science": {
+        "default": [
+          "Computer Science"
+        ],
+        "ignored_tags": [
+          "python",
+          "algorithm",
+          "data_structure",
+          "programming",
+          "graph",
+          "system",
+          "software",
+          "NLP",
+          "security",
+          "field",
+          "optimisation",
+          "orchestration",
+          "memory_management",
+          "querying",
+          "javascript",
+          "runtime",
+          "web",
+          "GenAI",
+          "modeling",
+          "documentation"
+        ],
+        "overrides": {
+          "Big O Notation": [
+            "Mathematics"
+          ],
+          "Convex Optimisation": [
+            "Mathematics"
+          ],
+          "Directed Acyclic Graph (DAG)": [
+            "Mathematics",
+            "Data Engineering Portal"
+          ],
+          "BM25 (Best Match 25)": [
+            "NLP Portal"
+          ],
+          "Ranking Models": [
+            "NLP Portal"
+          ],
+          "Knowledge Graph": [
+            "Language Models"
+          ],
+          "LangChain": [
+            "Language Models"
+          ],
+          "How to Search Within a Graph": [
+            "Language Models"
+          ],
+          "neomodel": [
+            "Database Techniques"
+          ],
+          "Concurrency": [
+            "Computer Science"
+          ],
+          "Machine Learning Algorithms": [
+            "DS & ML Portal"
+          ],
+          "Monte Carlo Simulation": [
+            "Statistics"
+          ],
+          "Times Series Python Packages": [
+            "Time Series"
+          ]
+        }
+      },
       "categories/data-analysis": {
         "default": [
           "Data Analysis Portal"

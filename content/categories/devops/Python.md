@@ -11,6 +11,6 @@ dynamic language
 lower learning, support
 object orientated
 
-[[Immutable vs mutable]]
+[[Immutable vs Mutable]]
 
 

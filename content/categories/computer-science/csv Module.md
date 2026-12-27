@@ -4,6 +4,14 @@ category: CS
 updated: 2025-09-27
 tags:
 - python
+description: "Python's csv module compared with pandas.to_csv"
+type: comparison
+hub:
+  - "[[Computer Science]]"
+status: draft
+related:
+  - "[[Pandas]]"
+  - "[[Python]]"
 ---
 [[Python]]
 

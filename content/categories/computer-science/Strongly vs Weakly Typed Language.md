@@ -4,6 +4,13 @@ category: CS
 updated: 2025-09-27
 tags:
 - software
+description: "How strictly languages enforce types"
+type: comparison
+hub:
+  - "[[Computer Science]]"
+status: draft
+related:
+  - "[[Java vs JavaScript]]"
 ---
 A **strongly typed** programming language is one where ==types== are strictly enforced. This means that once a variable is assigned a type, it cannot be implicitly converted to another type without an explicit conversion. The goal is to ==minimize errors related to incorrect type handling,== as the compiler or interpreter will detect type mismatches early in the development process.
 
@@ -19,8 +26,8 @@ In [[Java]], which is a strongly typed language:
 int number = 5;
 String text = "Hello";
 
-// The following line will result in an error since you cannot add an integer to a string directly:
-text = text + number;  // Type mismatch error
+// The following line will result in an error since a String cannot be stored in an int:
+int total = text + number;  // Type mismatch error
 
 // You must explicitly convert the integer to a string to perform this operation:
 text = text + Integer.toString(number);  // Correct

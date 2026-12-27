@@ -1,11 +1,19 @@
 ---
-aliases:
-- null
+aliases: []
 category: CS
 updated: 2025-09-27
 tags:
 - graph
 - querying
+description: "Using graph traversal and embeddings to add context to search"
+type: method
+hub:
+  - "[[Language Models]]"
+status: draft
+related:
+  - "[[Knowledge Graph]]"
+  - "[[GraphRAG]]"
+  - "[[neomodel]]"
 ---
 ### Vector Search with Graph Context
 
@@ -20,7 +28,7 @@ Contextual Prompts:
 
 [[Text2Cypher]]
 
-[[How to search within a graph]]
+[[How to Search Within a Graph]]
 #### Node Embedding
 
 Useful in [[GraphRAG]] is understanding the relationships of nodes in a [[Knowledge Graph]] using node embeddings.

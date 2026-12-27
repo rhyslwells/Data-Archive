@@ -4,6 +4,14 @@ category: CS
 updated: 2025-09-27
 tags:
 - data_structure
+description: "Tree structure giving fast access to the smallest or largest item"
+type: concept
+hub:
+  - "[[Computer Science]]"
+status: draft
+related:
+  - "[[Algorithms]]"
+  - "[[Big O Notation]]"
 ---
 In [[Algorithms]], a heap is a specialized [[binary tree]]-based data structure that satisfies the heap property: 
 

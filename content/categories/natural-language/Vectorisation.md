@@ -8,7 +8,7 @@ tags:
 ---
 ### Vectorisation in [[Python]]
 
-Vectorisation refers to the practice of replacing explicit loops with array operations, typically using libraries like [[Numpy]]. This leads to faster and more efficient code execution.
+Vectorisation refers to the practice of replacing explicit loops with array operations, typically using libraries like [[NumPy]]. This leads to faster and more efficient code execution.
 
 #### Why is NumPy vectorisation faster than a `for` loop?
 
@@ -34,7 +34,7 @@ sum([x*y for x, y in zip(a, b)])
 ### Resources
 
 Related:
-- [[Numpy]]
+- [[NumPy]]
 - [[Pandas]]
 
 [Link](https://www.youtube.com/watch?v=uvTL1N02f04&list=PLkDaE6sCZn6FNC6YRfRQc_FbeQrF8BwGI&index=24)

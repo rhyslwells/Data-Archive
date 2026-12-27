@@ -1,13 +1,22 @@
 ---
 aliases:
-- null
+  - KG
 category: CS
 updated: 2025-09-27
 tags:
 - graph
 - NLP
+description: "Entities and relationships stored as a graph, used to ground language models"
+type: concept
+hub:
+  - "[[Language Models]]"
+status: draft
+related:
+  - "[[GraphRAG]]"
+  - "[[How to Search Within a Graph]]"
+  - "[[neomodel]]"
 ---
-Knowledge graphs (KGs) enable large language models (LLMs) to generate more accurate, trustworthy AI outputs. Neo4j is leader in this space and make use of KG through  such as [[Generative AI]] techniques like [[GraphRAG]]:
+Knowledge graphs (KGs) enable large language models (LLMs) to generate more accurate, trustworthy AI outputs. Neo4j is a leader in this space and makes use of KGs through [[Generative AI]] techniques such as [[GraphRAG]]:
  
  - Knowledge graphs are critical for managing complex data relationships and making strategic AI-driven decisions.  
  - The combination of KGs and LLMs improves AI accuracy, diversity of viewpoints, and [[explainability]].  
@@ -17,7 +26,7 @@ Knowledge graphs (KGs) enable large language models (LLMs) to generate more accu
 
 ![[Pasted image 20240921154214.png|600]]
 
-KGs act as a control for Large [[Language Models]] (LLMs) by enabling knowledge-based reasoning based on the connections in the data 
+KGs act as a control for Large [[Language Models]] (LLMs) by enabling knowledge-based reasoning based on the connections in the data.
  
 No significant limitations or concerns were highlighted, but the implementation of KGs may require technical expertise and resources.  
 

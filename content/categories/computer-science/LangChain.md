@@ -5,6 +5,15 @@ updated: 2025-09-27
 tags:
 - GenAI
 - python
+description: "Python framework for building applications on large language models"
+type: tool
+hub:
+  - "[[Language Models]]"
+status: draft
+related:
+  - "[[Agentic Solutions]]"
+  - "[[LLM Memory]]"
+  - "[[Prompts]]"
 ---
 LangChain is a [[Python]] framework designed to facilitate the development of applications powered by [[LLM]]s (Large [[Language Models]]). It enables developers to build end-to-end, composable workflows that involve LLM interaction, integration with data sources, memory, tools, and agentic decision-making.
 
