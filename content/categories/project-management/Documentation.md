@@ -7,6 +7,13 @@ tags:
 - documentation
 description: "Ways of transferring ideas, with documentation tools"
 type: concept
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Jupyter Book]]"
+  - "[[pdoc]]"
+  - "[[Communication Techniques]]"
 ---
 How you transfer ideas.
 

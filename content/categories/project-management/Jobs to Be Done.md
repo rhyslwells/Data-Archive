@@ -8,6 +8,13 @@ tags:
 - communication
 description: "Framing customer needs as the job a product is hired to do"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Problem Definition]]"
+  - "[[Communication with Stakeholders]]"
+  - "[[Innovation]]"
 ---
 ## Jobs to Be Done (JTBD) Framework
 

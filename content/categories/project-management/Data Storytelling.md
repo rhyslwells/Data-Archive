@@ -6,6 +6,12 @@ category: PM
 aliases: []
 description: "Using narrative and simple visuals to motivate action from data"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Communication with Stakeholders]]"
+  - "[[Minto Pyramid Principle]]"
 ---
 Plot to go on the quest.
 

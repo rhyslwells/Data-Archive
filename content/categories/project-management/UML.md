@@ -7,6 +7,13 @@ tags:
 - modeling
 description: "Unified Modeling Language and tools for drawing it"
 type: concept
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[ER Diagrams]]"
+  - "[[Conceptual Model]]"
+  - "[[Mermaid]]"
 ---
 Unified Modeling Language.
 

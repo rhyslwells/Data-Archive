@@ -5,6 +5,15 @@ tags:
   - communication
 description: "Using formal communication frameworks as a deliberate reference"
 type: reference
+hub:
+  - "[[Project Management Portal]]"
+related:
+  - "[[Minto Pyramid Principle]]"
+  - "[[Locus of Control]]"
+  - "[[Being a Facilitator]]"
+  - "[[Tell Me About Yourself Question]]"
+  - "[[STAR Job Interview Method]]"
+status: draft
 ---
 #communication #frameworks #professional_development
 

@@ -6,6 +6,12 @@ tags:
   - communication
 description: "Structuring communication with the conclusion first"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Communications]]"
+  - "[[Data Storytelling]]"
 ---
 Minto Pyramid Principle
 Barbara Minto communications 

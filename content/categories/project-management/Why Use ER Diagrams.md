@@ -6,6 +6,14 @@ tags:
 - documentation
 description: "Why to clean data before drawing an ER diagram"
 type: concept
+hub:
+  - "[[Project Management Portal]]"
+  - "[[Data Cleansing]]"
+status: draft
+related:
+  - "[[ER Diagrams]]"
+  - "[[Conceptual Model]]"
+  - "[[Data Quality]]"
 ---
 Cleaning a dataset before creating an [[ER Diagrams|ER diagram]] is crucial for ensuring accuracy and reliability in your database design
 

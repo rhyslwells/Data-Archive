@@ -7,6 +7,13 @@ tags:
   - communication
 description: "Keeping stakeholders informed, aligned and involved in a project"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[RACI]]"
+  - "[[Data Storytelling]]"
+  - "[[Problem Definition]]"
 ---
 Purpose
 * Ensure stakeholders understand the relevance and impact of the solution.

@@ -6,6 +6,13 @@ tags:
 - communication
 type: process
 description: "Questions for framing a machine learning problem"
+hub:
+  - "[[Project Management Portal]]"
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[Asking Questions]]"
+  - "[[One Pager Template]]"
 ---
 # What is involved:
 

@@ -6,6 +6,11 @@ tags:
 - documentation
 description: "Meeting template for decisions, actions, discussion topics and updates"
 type: reference
+hub:
+  - "[[Project Management Portal]]"
+related:
+  - "[[1-to-1's with a Line Manager]]"
+status: draft
 ---
 - Decisions
     - [Your name] _add decisions that need to be made_

@@ -6,6 +6,11 @@ tags:
 - deep_learning
 description: "Using reinforcement learning in adaptive learning systems"
 type: concept
+hub:
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[Reinforcement learning]]"
 ---
 Adaptive Learning Systems
 

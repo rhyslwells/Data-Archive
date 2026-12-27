@@ -6,6 +6,12 @@ tags:
 - documentation
 description: "The markup format for web pages, reports and prototypes"
 type: tool
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Reveal.js]]"
+  - "[[Jupyter Book]]"
 ---
 An HTML file is the foundational format for structuring content on the web. 
 

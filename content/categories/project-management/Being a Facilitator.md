@@ -7,6 +7,13 @@ tags:
   - management
 description: "Guiding a group from an ill-defined problem to a structured outcome"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Asking Questions]]"
+  - "[[Communication with Stakeholders]]"
+  - "[[Problem Definition]]"
 ---
 A facilitator enables a group to move from an ill-defined problem to a structured outcome. The role is not to supply the answers, but to design and guide the process so that the relevant actors can generate and commit to them.
 ### Facilitation Approach

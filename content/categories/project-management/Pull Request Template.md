@@ -6,6 +6,12 @@ tags:
 - documentation
 description: "Template for a pull request description"
 type: reference
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[How to Do Git Commit Messages Properly]]"
+  - "[[Git]]"
 ---
 ## Tl;dr
 

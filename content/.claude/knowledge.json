@@ -38,6 +38,51 @@
       "preprocessing": ["Preprocessing"]
     },
     "folders": {
+      "categories/project-management": {
+        "default": [
+          "Project Management Portal"
+        ],
+        "ignored_tags": [
+          "communication",
+          "documentation",
+          "business",
+          "management",
+          "career",
+          "process",
+          "GenAI",
+          "learning",
+          "NLP",
+          "visualization",
+          "deep_learning",
+          "change",
+          "innovation",
+          "ML_Tools",
+          "architecture",
+          "ml",
+          "software",
+          "modeling"
+        ],
+        "overrides": {
+          "Problem Definition": [
+            "Project Management Portal",
+            "DS & ML Portal"
+          ],
+          "Remaining Useful Life Models": [
+            "DS & ML Portal"
+          ],
+          "Education and Training": [
+            "DS & ML Portal"
+          ],
+          "Conceptual Model": [
+            "Project Management Portal",
+            "Data Engineering Portal"
+          ],
+          "Why Use ER Diagrams": [
+            "Project Management Portal",
+            "Data Cleansing"
+          ]
+        }
+      },
       "categories/statistics": {
         "default": ["Statistics"],
         "ignored_tags": ["analysis", "visualization", "test", "ML_Tools", "selection", "NLP", "code_snippet", "security", "data_management", "data_storage", "graph", "management", "process", "modeling", "term", "GenAI", "communication", "explainability", "optimisation", "transformation"],

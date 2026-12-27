@@ -6,6 +6,12 @@ tags:
   - management
 description: "Notes on justifying, planning and delivering data science work"
 type: concept
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Modern Data Team]]"
+  - "[[Problem Definition]]"
 ---
 Data wrangling is the biggest job
 

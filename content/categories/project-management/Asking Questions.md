@@ -10,6 +10,13 @@ tags:
 - NLP
 description: "What makes a good question, and the main types"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+related:
+  - "[[Chain of thought]]"
+  - "[[Design Thinking Questions]]"
+  - "[[Prompts]]"
+status: draft
 ---
 ### Why Ask Better Questions?
 

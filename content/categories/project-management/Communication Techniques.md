@@ -7,6 +7,13 @@ tags:
 - communication
 description: "Eight verbal bridges for clearer, more engaging speaking"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Communications]]"
+  - "[[Minto Pyramid Principle]]"
+  - "[[Data Storytelling]]"
 ---
 Using these structured communication bridges can enhance clarity and engagement, especially in spontaneous or high-stakes discussions or [[Project Management Portal]].
 

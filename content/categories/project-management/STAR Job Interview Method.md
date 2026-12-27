@@ -7,6 +7,12 @@ tags:
   - communication
 description: "Answering behavioural interview questions with situation, task, action and result"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Tell Me About Yourself Question]]"
+  - "[[Communications]]"
 ---
 ## STAR Job Interview Method
 

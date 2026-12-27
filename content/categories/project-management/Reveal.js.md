@@ -6,6 +6,11 @@ tags:
 - communication
 description: "HTML framework for making slide presentations"
 type: tool
+hub:
+  - "[[Project Management Portal]]"
+related:
+  - "[[nbconvert Slideshows]]"
+status: draft
 ---
 [[HTML|html]] presentation framework for making slides.
 

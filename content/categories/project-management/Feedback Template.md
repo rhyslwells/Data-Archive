@@ -6,6 +6,12 @@ tags:
 - documentation
 description: "Template for giving feedback, graded by how strongly it is meant"
 type: reference
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[1-to-1's with a Line Manager]]"
+  - "[[1-on-1 Template]]"
 ---
 - Praise: I really appreciate your work on this
     

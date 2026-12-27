@@ -6,6 +6,12 @@ tags:
 - documentation
 description: "Template for a one-page project proposal"
 type: reference
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Problem Definition]]"
+  - "[[Pull Request Template]]"
 ---
 # Proposal: [Project name]
 

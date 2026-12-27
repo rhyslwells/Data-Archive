@@ -7,6 +7,12 @@ tags:
 - documentation
 description: "Turning Jupyter notebooks into slideshows"
 type: tool
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Reveal.js]]"
+  - "[[Jupyter Book]]"
 ---
 This tool converts [[ipynb]] into a slideshow.
 

@@ -6,6 +6,14 @@ tags:
 - communication
 description: "A high-level model of business entities and their relationships"
 type: concept
+hub:
+  - "[[Project Management Portal]]"
+  - "[[Data Engineering Portal]]"
+status: draft
+related:
+  - "[[Why Use ER Diagrams]]"
+  - "[[ER Diagrams]]"
+  - "[[UML]]"
 ---
 Conceptual Model
    - Entities: Customer, Order, Book

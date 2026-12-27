@@ -6,6 +6,12 @@ tags:
 - process
 description: "Structure and examples of good Git commit messages"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Git]]"
+  - "[[Pull Request Template]]"
 ---
 ## Structure of a good [[Git]] Commit Message
 

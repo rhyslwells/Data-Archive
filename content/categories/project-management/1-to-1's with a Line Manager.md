@@ -8,6 +8,13 @@ tags:
 - communication
 description: "How to run useful one-to-one meetings with a line manager"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[1-on-1 Template]]"
+  - "[[Feedback Template]]"
+  - "[[Communication Techniques]]"
 ---
 Purpose: Regular 1-to-1s are key for alignment, feedback, support, and professional growth. To be effective, meetings should be structured, consistent, and focused on outcomes.
 #### Best Practices

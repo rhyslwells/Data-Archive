@@ -7,6 +7,12 @@ tags:
 - documentation
 description: "Root cause analysis using a fishbone diagram and the 5 Whys"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Problem Definition]]"
+  - "[[Documentation & Meetings]]"
 ---
 Fishbone diagram
 [[Documentation & Meetings]]

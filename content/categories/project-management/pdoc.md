@@ -8,6 +8,12 @@ tags:
   - architecture
 description: "Generating HTML documentation from Python docstrings"
 type: tool
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Documentation]]"
+  - "[[Jupyter Book]]"
 ---
 ## **pdoc Overview**
 

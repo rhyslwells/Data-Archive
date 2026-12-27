@@ -6,6 +6,12 @@ tags:
   - career
 description: "Whether outcomes are seen as driven by your actions or by outside forces"
 type: concept
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[1-to-1's with a Line Manager]]"
+  - "[[Communications]]"
 ---
 ## Internal vs External Locus of Control
 

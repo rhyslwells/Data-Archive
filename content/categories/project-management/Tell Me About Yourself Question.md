@@ -7,6 +7,12 @@ tags:
   - communication
 description: "A formula for answering the opening interview question"
 type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[STAR Job Interview Method]]"
+  - "[[Communications]]"
 ---
 ### Tell me about yourself question
 

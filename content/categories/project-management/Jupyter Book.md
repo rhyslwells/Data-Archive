@@ -7,6 +7,13 @@ tags:
 - documentation
 description: "Building books and documentation from notebooks and Markdown"
 type: tool
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[nbconvert Slideshows]]"
+  - "[[pdoc]]"
+  - "[[Documentation]]"
 ---
 Jupyter Book is an open-source tool that lets you build publication-quality [[Documentation]] or books from Jupyter notebooks (`.ipynb`), Markdown files, and other content.
 
