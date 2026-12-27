@@ -52,10 +52,11 @@ def frontmatter(text):
     return text[3:end] if end != -1 else ""
 
 
-def tags_of(fm):
+def list_of(fm, key):
+    """Values of a frontmatter list, written inline or as a block."""
     tags, lines = [], fm.splitlines()
     for i, line in enumerate(lines):
-        m = re.match(r"tags\s*:\s*(.*)$", line)
+        m = re.match(rf"{key}\s*:\s*(.*)$", line)
         if not m:
             continue
         rest = m.group(1).strip()
@@ -69,7 +70,7 @@ def tags_of(fm):
                 if not item:
                     break
                 tags.append(item.group(1).strip().strip("'\""))
-    return [t.lower() for t in tags]
+    return [t.lower() for t in tags if t]
 
 
 def scan(cfg):
@@ -95,7 +96,8 @@ def scan(cfg):
             fm = frontmatter(text)
             notes[key] = {
                 "name": path.stem,
-                "tags": tags_of(fm),
+                "tags": list_of(fm, "tags"),
+                "aliases": list_of(fm, "aliases"),
                 "links": links,
                 "type": field_of(fm, "type"),
                 "stage": field_of(fm, "stage"),
@@ -134,6 +136,10 @@ class Graph:
     def __init__(self, cfg):
         self.cfg = cfg
         self.notes, self.dupes = scan(cfg)
+        # a note name always wins over an alias
+        self.aliases = {a: k for k, n in self.notes.items() for a in n["aliases"] if a not in self.notes}
+        for k, n in self.notes.items():
+            n["links"] = {self.aliases.get(t, t) for t in n["links"]} - {k}
         self.out = {k: n["links"] & self.notes.keys() for k, n in self.notes.items()}
         self.inc = {k: set() for k in self.notes}
         for k, targets in self.out.items():
@@ -160,6 +166,7 @@ class Graph:
         key = arg.strip().split("/")[-1].lower()
         if key.endswith(".md"):
             key = key[:-3]
+        key = self.aliases.get(key, key)
         if key in self.notes:
             return key
         close = difflib.get_close_matches(key, self.notes.keys(), n=5, cutoff=0.6)

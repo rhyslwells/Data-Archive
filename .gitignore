@@ -18,3 +18,4 @@ content/.smart-env
 
 
 content/.history
+__pycache__/
