@@ -1,10 +1,17 @@
 ---
-aliases:
-- null
+aliases: []
 category: INDUSTRY
 updated: 2025-09-27
 tags:
 - modeling
+description: "Why agent-based modelling suits energy systems"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Agent-Based Modelling]]"
+  - "[[Energy]]"
 ---
 # Energy ABM
 

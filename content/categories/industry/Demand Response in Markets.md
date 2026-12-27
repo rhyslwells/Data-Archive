@@ -1,8 +1,17 @@
 ---
 aliases: []
-category:
+category: INDUSTRY
 updated: 2026-04-03
 tags: [energy, market_design]
+description: "The electricity markets that demand response takes part in"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Demand Response]]"
+  - "[[Balancing Mechanism]]"
+  - "[[Flexibility Markets]]"
 ---
 # Demand Response in Electricity Markets
 

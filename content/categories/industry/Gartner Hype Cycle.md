@@ -5,8 +5,16 @@ updated: 2025-09-27
 tags:
 - business
 - learning
+description: "Five phases of public attention and adoption of new technology"
+type: concept
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Conceptual Model]]"
+  - "[[Innovation]]"
 ---
-The Gartner Hype Cycle is a [[Conceptual Model]] represent the typical progression of new technologies and innovations through five key phases of public attention and adoption.
+The Gartner Hype Cycle is a [[Conceptual Model]] representing the typical progression of new technologies and innovations through five key phases of public attention and adoption.
 
 The phases are:
 

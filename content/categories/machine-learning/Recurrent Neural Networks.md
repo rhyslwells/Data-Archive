@@ -49,7 +49,7 @@ Solutions: [[LSTM]] and [[GRU]]: use gates: but are costly in computation.
 
 ### Other areas
 
-[[Use of RNNs in energy sector]]
+[[Use of RNNs in Energy Sector]]
 
 ### RNNS and [[Transformer|Transformers]]
 

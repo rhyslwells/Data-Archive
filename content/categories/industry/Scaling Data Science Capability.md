@@ -4,6 +4,14 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - business
+description: "Phases and tensions in scaling data science in an organisation"
+type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Managing Data Science Teams]]"
+  - "[[Modern Data Team]]"
 ---
 Phases of Scaling:
 1. Lab Setting – Experimental, low-risk environment for vision development.

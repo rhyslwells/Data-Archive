@@ -5,6 +5,16 @@ updated: 2026-03-11
 tags:
   - energy
   - ml
+description: "Forecasting, optimisation and responsible AI in flexible energy"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[Demand Response Forecasting]]"
+  - "[[Use of RNNs in Energy Sector]]"
+  - "[[Data in Energy Flexibility]]"
 ---
 # ML in Flexible [[Energy]] Systems
 ### Forecasting and Optimisation in Flexible Energy Systems

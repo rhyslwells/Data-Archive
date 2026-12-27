@@ -7,6 +7,6 @@ tags:
 - role
 ---
 Data Scientist
-  - Utilizes [[business intelligence]] (BI) tools to analyze data.
+  - Utilizes [[Business Intelligence|business intelligence]] (BI) tools to analyze data.
   - Works with data lakes to extract insights.
   - Develops and deploys production Machine Learning (ML) models for predictions.

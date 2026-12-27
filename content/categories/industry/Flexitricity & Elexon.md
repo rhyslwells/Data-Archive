@@ -1,16 +1,26 @@
 ---
 aliases: []
-category:
+category: INDUSTRY
 updated: 2026-04-03
-tags: []
+tags:
+  - energy
+description: "How Flexitricity and Elexon relate in the electricity market"
+type: comparison
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Elexon]]"
+  - "[[Flexitricity]]"
+  - "[[Balancing Mechanism]]"
 ---
-The relationship between **E[[Elexon|lexon*]]* and **[[Flexitricity]]** is that of **market administrator** and **market participant**. While they are separate entities, they collaborate closely to enable smaller, flexible energy assets (like batteries and EVs) to participate in the UK's wholesale electricity market.
+The relationship between **[[Elexon]]** and **[[Flexitricity]]** is that of **market administrator** and **market participant**. While they are separate entities, they collaborate closely to enable smaller, flexible energy assets (like batteries and EVs) to participate in the UK's wholesale electricity market.
 
-It's a "B2B" regulatory relationship where [[Flexitricity]] uses Elexon’s digital infrastructure to settle trades and influence grid-wide policy.
+It's a "B2B" relationship under the Balancing and Settlement Code, where [[Flexitricity]] uses Elexon’s digital infrastructure to settle trades and influence grid-wide policy.
 
-### 1. The Core Relationship: Regulator & Operator
+### 1. The Core Relationship: Administrator & Participant
 
-- **Elexon** is the non-profit body that manages the **Balancing and Settlement Code (BSC)**. They are the "referees" of the electricity market, ensuring that everyone who says they will produce or consume electricity actually does so, and settling the financial difference if they don't.
+- **Elexon** is the non-profit body that manages the **Balancing and Settlement Code (BSC)**. They are the "referees" of the electricity market, ensuring that everyone who says they will produce or consume electricity actually does so, and settling the financial difference if they don't. Ofgem, not Elexon, is the regulator.
     
 - **Flexitricity** is a commercial **aggregator** (a "Virtual Lead Party" or VLP). They use AI-driven platforms to bundle together small energy assets—like industrial refrigerators or home batteries—and trade that collective "flexibility" as if it were a single large power station.
 ### 2. Key Collaboration Areas

@@ -31,7 +31,7 @@ Related:
 - Roll Up: Aggregating data to a higher level (e.g., from daily to monthly sales).
 - Pivoting: Rotating the data to view it from a different perspective (e.g., switching rows and columns).
 ### Use Cases of OLAP
-- [[business intelligence]] (BI): OLAP tools are integral to BI solutions, allowing for the analysis of financial data, sales performance, and other key metrics.
+- [[Business Intelligence|business intelligence]] (BI): OLAP tools are integral to BI solutions, allowing for the analysis of financial data, sales performance, and other key metrics.
 - Data Warehousing: OLAP is commonly used with data warehouses, where large volumes of historical data are stored for reporting and analysis.
 ### Visualization Tools
 To interact with the OLAP cube, users typically utilize tools such as:

@@ -101,7 +101,7 @@ To do:
 - Digital transformation aims to provide {{innovation to business processes}} and save time, do more, and save money.
 - To digitally transform your department, you'll need to approach the process in a {{structured and strategic way}}.
 - Digital transformation should not only address today’s inefficiencies but also prepare digital assets and infrastructure for {{future automation, analytics, and growth}}.
-### [[Business observability]]
+### [[Business Observability]]
 - Business observability refers to the ability to gain insights into the internal state and performance of a business through {{continuous monitoring and analysis of data}}.
 - Key components of business observability include {{data collection}}, {{monitoring, analysis, and feedback loops}}. Effective business observability helps organizations {{detect issues early}} and optimize operations.
 ## ML

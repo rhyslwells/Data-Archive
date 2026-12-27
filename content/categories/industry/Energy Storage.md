@@ -5,6 +5,15 @@ updated: 2025-09-27
 tags:
   - energy
   - flexibility_markets
+description: "Technologies that capture electricity and release it later"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Ancillary Services]]"
+  - "[[Flexibility Markets]]"
+  - "[[Virtual Power Plant]]"
 ---
 Energy storage refers to **technologies that capture electricity when it is available and release it later** when needed. Storage plays a critical role in modern grids by:
 

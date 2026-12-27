@@ -8,7 +8,7 @@ tags:
 ---
 Events can be stored in a [[Data Lake]] and analysed to find patterns/predictions.  
 
-[[Event Driven Microservices]] allow for [[Business observability]]
+[[Event Driven Microservices]] allow for [[Business Observability]]
 
 [[Monolith Architecture]]
 

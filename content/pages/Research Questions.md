@@ -80,7 +80,7 @@ FROM ""
 WHERE contains(tags, "question") AND category = "CAREER"
 ```
 
-### INDUSTRY: [[Industries of interest]]
+### INDUSTRY: [[Industries of Interest]]
 
 ```dataview
 TABLE

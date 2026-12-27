@@ -1,28 +1,37 @@
 ---
 aliases:
   - DNO
-category:
+category: INDUSTRY
 updated: 2026-04-03
-tags: []
+tags:
+  - energy
+description: "Companies that deliver electricity to properties"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Flexibility Markets]]"
+  - "[[Energy Grid]]"
 ---
 # Distribution Network Operators
 
  look after electricity supply.
 
-between suppliers and transmission sytem operators.
+between suppliers and transmission system operators.
 
-suppliers : britsh gas ect, SSE
+suppliers : British Gas etc., SSE
 
 DNOs : get the electricity to property
 
 DNOs are couriers to consumers
 
-Ofgem provider regulation over DNO's
+Ofgem provides regulation over DNOs
 
 connection faults, security of supplies,
 
-DSOs: distibuted systme operators
+DSOs: distributed system operators
 
 Flexible assets :
 
-Active network managment
+Active network management

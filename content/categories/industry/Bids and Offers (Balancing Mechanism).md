@@ -1,8 +1,17 @@
 ---
 aliases: []
-category:
+category: INDUSTRY
 updated: 2026-04-03
 tags: [energy, market_mechanics]
+description: "Prices participants submit to change generation or demand"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Balancing Mechanism]]"
+  - "[[Balancing Mechanism Units]]"
+  - "[[Imbalance Pricing]]"
 ---
 Participants submit prices for adjusting generation or demand.
 

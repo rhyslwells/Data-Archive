@@ -4,6 +4,15 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - career
+description: "Industries to look into, given background and interests"
+type: reference
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Energy]]"
+  - "[[Telecommunications]]"
+  - "[[Education and Training]]"
 ---
 Industries to investigate related to my background & interests:
 - [[Energy]]

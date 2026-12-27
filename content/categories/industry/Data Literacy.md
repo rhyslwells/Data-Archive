@@ -4,6 +4,14 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - business
+description: "The ability to read, work with, analyse and argue with data"
+type: concept
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Change Management]]"
+  - "[[Data AI Education at Work]]"
 ---
 Part of [[Change Management]]
 

@@ -1,8 +1,17 @@
 ---
-aliases: []
-category:
+aliases:
+  - DSR
+category: INDUSTRY
 updated: 2026-04-03
 tags: [energy, terminology]
+description: "Mechanisms that encourage consumers to change their electricity use"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Demand Response]]"
+  - "[[Demand Side Flexibility]]"
 ---
 # Demand Side Response (DSR)
 

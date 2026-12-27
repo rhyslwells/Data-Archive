@@ -6,6 +6,15 @@ updated: 2025-09-27
 tags:
 - career
 - field
+description: "Role that moves data from source to a form ready for analysis"
+type: concept
+hub:
+  - "[[Data Engineering Portal]]"
+status: draft
+related:
+  - "[[Data Pipeline]]"
+  - "[[Data Roles]]"
+  - "[[Analytics Engineer]]"
 ---
 The primary responsibility of a data engineer is to take data from its source and make it available for analysis. They focus on
 - automating the data collection, 

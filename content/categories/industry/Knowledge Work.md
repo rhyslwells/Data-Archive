@@ -4,6 +4,14 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - career
+description: "Work that relies on information and thinking rather than manual labour"
+type: concept
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Thinking Systems]]"
+  - "[[Scientific Method]]"
 ---
 Knowledge work refers to tasks that primarily involve handling or using information and require cognitive skills rather than manual labor. It is characterized by problem-solving, critical thinking, and the application of specialized knowledge.
 ## Key Characteristics

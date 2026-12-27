@@ -4,6 +4,15 @@ category: INDUSTRY
 updated: 2026-03-11
 tags:
   - energy
+description: "Data infrastructure and governance needed for flexible energy systems"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Energy Flexibility]]"
+  - "[[Flexibility Markets]]"
+  - "[[Anomaly Detection]]"
 ---
 ### Data Infrastructure and Governance in Flexible Energy
 

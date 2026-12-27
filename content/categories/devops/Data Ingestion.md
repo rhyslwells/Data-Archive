@@ -17,7 +17,7 @@ Challenges
 - [[Latency]]: Minimizing the delay between data generation and processing, especially in real-time scenarios.
 
 Use Cases:
-- Data ingestion is used in various applications, including: [[business intelligence]], [[Machine Learning]]
+- Data ingestion is used in various applications, including: [[Business Intelligence|business intelligence]], [[Machine Learning]]
 
 Related to:
 - [[Data Engineering Tools]]

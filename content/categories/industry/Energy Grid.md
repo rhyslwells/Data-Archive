@@ -4,6 +4,15 @@ category: INDUSTRY
 updated: 2026-03-11
 tags:
   - energy
+description: "How the electricity grid generates, moves and balances power"
+type: reference
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Distribution Network Operators]]"
+  - "[[National Grid ESO]]"
+  - "[[Smart Grids]]"
 ---
 ### 1. **Purpose**
 
@@ -27,7 +36,7 @@ Electricity is produced in **power plants** of different types:
 **B. Transmission Network**
 High-voltage lines that transport electricity **over long distances** from generators to distribution networks.
 
-* Usually 110–400 kV in the UK
+* Usually 275 and 400 kV in Great Britain, plus 132 kV in Scotland (Northern Ireland uses 275 and 110 kV)
 * Designed to minimise losses over distance
 * Includes substations for voltage transformation
 
@@ -73,8 +82,8 @@ Because supply and demand must be instantaneously matched:
 
 **Grid frequency** (50 Hz in the UK) acts as a key indicator:
 
-* Too high → demand > supply → generators reduce output
-* Too low → supply > demand → generators increase output
+* Too high → supply > demand → generators reduce output
+* Too low → demand > supply → generators increase output
 
 ### 5. **Challenges in Modern Grids**
 
@@ -107,4 +116,4 @@ Because supply and demand must be instantaneously matched:
 - [How the UK Grid Works](https://www.youtube.com/watch?v=jkYmqaBV-3M)
 - Reactive Power
 - Renewables (are intermittent)
-- DNO: Distribution Network Operator i.e SSE, EDF, Scottish Power
+- DNO: Distribution Network Operator e.g. SSE, UK Power Networks, Scottish Power

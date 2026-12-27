@@ -3,6 +3,15 @@ aliases: [BM]
 category: INDUSTRY
 updated: 2026-04-03
 tags: [balancing, energy, energy_markets, market_design, optimisation, power_markets, power_systems]
+description: "Real-time process NESO uses to keep the electricity system in balance"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Balancing Mechanism Units]]"
+  - "[[Bids and Offers (Balancing Mechanism)]]"
+  - "[[Imbalance Pricing]]"
 ---
 The **Balancing Mechanism (BM)** is a real-time process operated by [[National Grid ESO|NESO]] to maintain system balance:
 

@@ -4,6 +4,15 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - business
+description: "Getting business knowledge from subject matter experts"
+type: method
+hub:
+  - "[[Project Management Portal]]"
+related:
+  - "[[Communication with Stakeholders]]"
+  - "[[Data Understanding]]"
+  - "[[Decision Tree]]"
+status: draft
 ---
 **Purpose:**
 * Understand business processes and workflows.

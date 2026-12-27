@@ -4,10 +4,19 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - energy
+description: "Grids that use technology and analytics to handle variable supply"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Energy Grid]]"
+  - "[[Demand Response]]"
+  - "[[Reinforcement learning]]"
 ---
 ## Smart Grids
 
-Want adaptive grid that can handle the volatility of energy coming on or off. This occurs more often due to the variety of sources i.e wind.
+Want adaptive grid that can handle the volatility of energy coming on or off. This occurs more often due to the variety of sources e.g. wind.
 
 Help with carbon commitment  
 

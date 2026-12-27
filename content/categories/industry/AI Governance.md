@@ -5,6 +5,13 @@ updated: 2025-09-27
 tags:
 - GenAI
 - governance
+description: "Frameworks, policies and standards for responsible AI"
+type: concept
+hub:
+  - "[[Data Principles]]"
+related:
+  - "[[Data Governance]]"
+status: draft
 ---
 AI governance refers to the frameworks, policies, and standards that ensure the responsible development and use of artificial intelligence.
 

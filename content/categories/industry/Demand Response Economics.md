@@ -1,8 +1,16 @@
 ---
 aliases: []
-category:
+category: INDUSTRY
 updated: 2026-04-03
 tags: [economics, energy]
+description: "How demand response adds price responsiveness to electricity demand"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Demand Response]]"
+  - "[[Demand Response Types]]"
 ---
 # Demand Response Economics
 
@@ -11,7 +19,7 @@ DR introduces price responsiveness into electricity demand.
 If demand is $D(P)$, elasticity is:
 
 $$
-\epsilon = \frac{\partial D}{\partial P}
+\epsilon = \frac{\partial D}{\partial P} \cdot \frac{P}{D}
 $$
 
 ## Effects

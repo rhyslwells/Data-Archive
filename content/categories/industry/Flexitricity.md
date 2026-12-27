@@ -7,6 +7,15 @@ tags:
   - demand_response
   - energy
   - flexibility_markets
+description: "Demand response aggregator and route to market for flexible assets"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Virtual Power Plant]]"
+  - "[[FlexGO]]"
+  - "[[Flexitricity & Elexon]]"
 ---
 They provide [[Demand Response]]
 
@@ -74,7 +83,7 @@ These services provide **reserve and response capability** to the system operato
 
 #### B. [[Balancing Mechanism]]
 
-Flexitricity enables behind-the-meter assets, including gas CHP and batteries, to participate in BM trading. Flexitricity gives a opening the BM to smaller players.
+Flexitricity enables behind-the-meter assets, including gas CHP and batteries, to participate in BM trading. Flexitricity gives smaller players an opening into the BM.
 
 ### 6. Market Innovation
 
@@ -143,7 +152,6 @@ Flexitricity’s value proposition is optimisation of flexible assets and simpli
 
  Note: **Flexitricity** (Aggregator / Route-to-Market Model)
 
-This note should describe the *market intermediary structure*, not the product.
 
 ## Core Function
 
@@ -169,7 +177,6 @@ It:
 
 Flexitricity is the structural intermediary between businesses and the grid.
 
-This note should not focus heavily on Flex Go mechanics.
 
 [[Flexitricity]]
 Flexitricity essentially acts as the control layer that aggregates heterogeneous, distributed data points (assets) into a single, reliable power resource.

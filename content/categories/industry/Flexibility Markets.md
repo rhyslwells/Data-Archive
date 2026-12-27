@@ -5,10 +5,19 @@ updated: 2026-04-03
 tags:
   - energy
   - flexibility_markets
+description: "Markets where network operators buy flexibility from asset owners"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Distribution Network Operators]]"
+  - "[[Energy Flexibility]]"
+  - "[[Virtual Power Plant]]"
 ---
 Generation is moving to local networks.
 
-Transition from [[Distribution Network Operators|DNO]]'s to DSO's. 
+Transition from [[Distribution Network Operators|DNO]]s to DSOs. 
 
 local flexibility
 
@@ -18,7 +27,7 @@ Batteries can shift the consumption away from peak times.
 
 Data and markets are needed
 
-markets are needed for asset owners can sell flexiblity to DSOs.
+markets are needed so asset owners can sell flexibility to DSOs.
 
 ![[Pasted image 20260321173935.png]]
 

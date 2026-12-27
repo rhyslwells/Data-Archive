@@ -6,6 +6,16 @@ tags:
 - business
 - communication
 - documentation
+description: "Documentation tools, meeting templates and meeting types"
+type: reference
+hub:
+  - "[[Data Principles]]"
+  - "[[Devops Portal]]"
+status: draft
+related:
+  - "[[Documentation]]"
+  - "[[One Pager Template]]"
+  - "[[pdoc]]"
 ---
 ## Tools  
 - [[pdoc]] – Auto-generate Python API documentation  

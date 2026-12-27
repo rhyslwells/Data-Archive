@@ -1,8 +1,17 @@
 ---
 aliases: []
-category:
+category: INDUSTRY
 updated: 2026-04-03
 tags: [energy, system_operation]
+description: "Timing, decision factors and dispatch actions in the Balancing Mechanism"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Balancing Mechanism]]"
+  - "[[National Grid ESO]]"
+  - "[[Imbalance Pricing]]"
 ---
 The [[Balancing Mechanism]] operates continuously in real time after Gate Closure.
 
@@ -10,7 +19,7 @@ The [[Balancing Mechanism]] operates continuously in real time after Gate Closur
 
 - **Settlement Period (SP)**: 30 minutes
 - Dispatch instructions: ~1-minute resolution
-- Pricing granularity: 5-minute [[imbalance pricing]] blocks
+- Pricing granularity: [[imbalance pricing]] per half-hourly Settlement Period
 
 ## Decision Factors
 

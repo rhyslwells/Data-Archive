@@ -2,11 +2,19 @@
 aliases: []
 category: INDUSTRY
 updated: 2026-03-11
-tags: []
+tags:
+  - energy
+description: "Customer-facing revenue-sharing product for flexible assets"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Flexitricity]]"
+  - "[[Energy Flexibility]]"
 ---
 # Note: **Flex Go** (Commercial Offering)
 
-This note should describe the **customer-facing product**, not the market theory.
 
 ## Core Proposition
 

@@ -4,6 +4,15 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - business
+description: "How organisations can build data and AI skills in their staff"
+type: reference
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Data Literacy]]"
+  - "[[Change Management]]"
+  - "[[AI Governance]]"
 ---
 ### Introduction
 

@@ -4,6 +4,15 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - business
+description: "Monitoring data to understand how a business is performing"
+type: concept
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[Model Observability]]"
+  - "[[Data Visualisation]]"
+  - "[[Business Intelligence]]"
 ---
 Business [[Model Observability|observability]] refers to the ability to gain insights into the internal state and performance of a business through the continuous monitoring and analysis of data. 
 

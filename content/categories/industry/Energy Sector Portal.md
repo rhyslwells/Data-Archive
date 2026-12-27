@@ -1,9 +1,11 @@
 ---
 aliases: []
-category:
+category: INDUSTRY
 updated: 2026-03-30
 tags:
   - portal
+description: "Entry point for energy sector notes"
+type: grouping
 ---
 Terms:
 - Market facilitator

@@ -7,10 +7,20 @@ tags:
 - deep_learning
 - energy
 - time_series
+description: "Interpretable alternatives to RNNs for energy data problems"
+type: reference
+hub:
+  - "[[Energy Sector Portal]]"
+  - "[[Deep Learning]]"
+status: draft
+related:
+  - "[[Recurrent Neural Networks]]"
+  - "[[LSTM]]"
+  - "[[Time Series Forecasting]]"
 ---
 For energy data problems, many interpretable machine learning algorithms can be applied in place of or alongside RNNs. These models offer transparency, making it easier to understand the relationships between features and predictions, which is critical in areas like energy management, where interpretability can be as important as accuracy.
 
-For each of the energy data questions that RNNs might solve, interpretable alternatives [[Machine Learning Algorithms]]: such as linear regression, decision trees, random forests, and ARIMA models can be employed. These models provide transparency by revealing which features (e.g., weather, demand) influence predictions the most, making them suitable for stakeholders who need clear explanations of the decisions made by the model.
+For each of the energy data questions that RNNs might solve, interpretable alternative [[Machine Learning Algorithms]], such as linear regression, decision trees, random forests, and ARIMA models can be employed. These models provide transparency by revealing which features (e.g., weather, demand) influence predictions the most, making them suitable for stakeholders who need clear explanations of the decisions made by the model.
 
 ### [[Energy Demand Forecasting]]
    - Algorithms:
@@ -43,7 +53,7 @@ For each of the energy data questions that RNNs might solve, interpretable alter
      - Isolation Forests: Specifically designed for anomaly detection and provides interpretable results by isolating outliers.
      - k-Nearest Neighbors (k-NN): Can flag anomalies by comparing new consumption data to known normal consumption patterns, with simple explanations of "closeness" to typical patterns.
      - Logistic Regression: Can be used to classify energy consumption data into "normal" and "anomalous" categories based on clear feature contributions.
-     - One-Class SVM: A linear model that can classify whether energy usage deviates from typical patterns.
+     - One-Class SVM: Classifies whether energy usage deviates from typical patterns. It usually uses a non-linear kernel, which makes it harder to interpret.
 
    - Why: These interpretable algorithms can identify unusual patterns in energy data, providing clear reasons (e.g., thresholds exceeded) for flagging certain periods as anomalous.
 

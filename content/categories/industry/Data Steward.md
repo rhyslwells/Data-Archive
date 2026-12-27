@@ -1,10 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: INDUSTRY
 updated: 2025-09-27
 tags:
 - business
+description: "Role responsible for the quality and governance of data assets"
+type: concept
+hub:
+  - "[[Data Engineering Portal]]"
+status: draft
+related:
+  - "[[Data Governance]]"
+  - "[[Data Quality]]"
+  - "[[Data Roles]]"
 ---
 A Data Steward is responsible for ensuring the quality, integrity, and governance of an organization's data assets. They act as a bridge between business users, IT teams, and data governance policies, ensuring that data is well-defined, accurate, and used appropriately.
 

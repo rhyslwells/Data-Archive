@@ -23,7 +23,7 @@ tags:
    - High Performance: Optimized for fast [[Querying|query]] performance, particularly for complex analytical queries. It uses advanced optimizations like automatic clustering and caching.
 
 1. Use Cases:
-   - [[Data Warehouse]]: Ideal for enterprise data warehousing, [[business intelligence]], and analytics.
+   - [[Data Warehouse]]: Ideal for enterprise data warehousing, [[Business Intelligence|business intelligence]], and analytics.
    - [[Data Lake]]: Can function as a data lake with support for semi-structured data.
    
 Related:

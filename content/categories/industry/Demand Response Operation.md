@@ -1,8 +1,17 @@
 ---
 aliases: []
-category:
+category: INDUSTRY
 updated: 2026-04-03
 tags: [energy, renewables, system_operation]
+description: "How demand response is used to manage variability and system stress"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Demand Response]]"
+  - "[[Energy Storage]]"
+  - "[[Smart Grids]]"
 ---
 # Demand Response Operation
 

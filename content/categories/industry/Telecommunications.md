@@ -4,6 +4,14 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - career
+description: "Uses of reinforcement learning in telecommunications"
+type: concept
+hub:
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[Reinforcement learning]]"
+  - "[[Industries of Interest]]"
 ---
 Network Optimization
 
@@ -13,7 +21,7 @@ Network Optimization
     - **Quality of Service (QoS)**: RL can be used to allocate bandwidth dynamically based on current demand and service-level agreements (SLAs), improving user experience by maintaining high QoS standards.
     - **Fault Detection and Recovery**: RL systems can learn to identify and respond to network anomalies or failures, automatically rerouting traffic or reallocating resources to maintain service continuity.
 
-###### 8.2 Dynamic Resource Allocation
+###### Dynamic Resource Allocation
 
 - **Overview**: Dynamic resource allocation in telecommunications involves adjusting network resources (like bandwidth and processing power) in real-time based on user demand and network conditions.
 - **Applications**:

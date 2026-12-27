@@ -4,6 +4,14 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - business
+description: "Preparing a whole business to adapt to disruption"
+type: concept
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Data Security]]"
+  - "[[Change Management]]"
 ---
 Core Principles:
  - Operational Resilience involves preparation, foundational planning, and adaptability to **future disruptions** (economic, regulatory, climate, supply chain, energy).

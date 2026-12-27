@@ -1,8 +1,18 @@
 ---
-aliases: []
-category:
+aliases:
+  - DSF
+category: INDUSTRY
 updated: 2026-04-03
 tags: [energy, power_systems]
+description: "The ability of electricity demand to adjust to system needs"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Demand Response]]"
+  - "[[Energy Flexibility]]"
+  - "[[Flexibility Markets]]"
 ---
 # Demand Side Flexibility
 

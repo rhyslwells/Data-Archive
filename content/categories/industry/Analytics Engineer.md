@@ -2,7 +2,17 @@
 aliases: []
 category: INDUSTRY
 updated: 2025-09-27
-tags: []
+tags:
+  - career
+description: "Role that turns raw data into data ready for analysis"
+type: concept
+hub:
+  - "[[Data Engineering Portal]]"
+status: draft
+related:
+  - "[[dbt]]"
+  - "[[Data Engineer]]"
+  - "[[Data Analyst]]"
 ---
 - Analytics engineers focus on the transformation of raw data into transformed data that is ready for analysis. This new role on the data team changes the responsibilities of data engineers and data analysts.
 - Data engineers can focus on larger data architecture and the EL in ELT.

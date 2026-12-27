@@ -4,6 +4,14 @@ category: INDUSTRY
 updated: 2026-03-11
 tags:
   - energy
+description: "An asset's ability to shift, adjust or export power on signal"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+related:
+  - "[[FlexGO]]"
+  - "[[Flexitricity]]"
+status: draft
 ---
 ## **Energy Flexibility** (System-Level Concept)
 

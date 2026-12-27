@@ -1,8 +1,16 @@
 ---
 aliases: []
-category:
+category: INDUSTRY
 updated: 2026-04-03
 tags: [energy, market_settlement]
+description: "How Elexon settles imbalances and sets the system price"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Elexon]]"
+  - "[[Imbalance Pricing]]"
 ---
 [[Elexon]] manages the **Balancing and Settlement Code (BSC)** and is responsible for settlement of imbalances.
 ## Role

@@ -1,27 +1,38 @@
 ---
 aliases: []
-category:
+category: INDUSTRY
 updated: 2026-03-30
-tags: []
+tags:
+  - energy
+  - trading
+description: "Forward, futures and day-ahead trading of electricity"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Imbalance Pricing]]"
+  - "[[Elexon]]"
+  - "[[Energy Suppliers]]"
 ---
 https://www.youtube.com/@modoenergy/videos
 
 Forward and future markets
 
-how make money,
+how to make money,
 
 energy contracts are set today, with delivery in the future
 
-contracts reduce risk, knowing it will get delivered, and their will be a buyer, solves exposure to volatility of spot market price.
+contracts reduce risk, knowing it will get delivered, and there will be a buyer, solves exposure to volatility of spot market price.
 
-forward trades: agreement to deliver, less standardise contracts, agreed price at date, then locked in. More flexible,. Example deliver 10MW ,247 for a period (baseload). Other decomposing of this
+forward trades: agreement to deliver, less standardised contracts, agreed price at date, then locked in. More flexible. Example deliver 10MW, 24/7 for a period (baseload). Other decomposing of this
 
 future trades: agree to deliver electricity in the future, traded on an exchange, standardised ,
 # [[Energy Trading]]
 
-daya head trading: forecasts "Adding shape"
+day-ahead trading: forecasts "Adding shape"
 
-daya ahead and intra day
+day ahead and intra day
 
 demand forecast.
 

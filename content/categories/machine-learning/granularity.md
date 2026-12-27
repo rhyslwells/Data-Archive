@@ -12,7 +12,7 @@ Definition of Grain in [[Dimensional Modelling]]
 
 Importance of Grain Declaration:
    - The grain must be established before selecting [[Dimensions]] and [[Facts]] because all dimensions and facts must align with the grain.
-   - This alignment ensures consistency across the data model, which is critical for the performance and usability of [[business intelligence]] applications.
+   - This alignment ensures consistency across the data model, which is critical for the performance and usability of [[Business Intelligence|business intelligence]] applications.
 
 Balancing Granularity:
    - In the transformation layer, you need to decide the level of aggregation. For instance, you might aggregate hourly data into daily data to save storage space.

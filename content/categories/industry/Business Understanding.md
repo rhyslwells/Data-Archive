@@ -4,6 +4,14 @@ category: INDUSTRY
 updated: 2025-09-27
 tags:
 - business
+description: "Framing business objectives as a data or modelling problem"
+type: method
+hub:
+  - "[[Project Management Portal]]"
+status: draft
+related:
+  - "[[Data Mining]]"
+  - "[[Working with SMEs]]"
 ---
 Purpose
 

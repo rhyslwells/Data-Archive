@@ -4,6 +4,14 @@ category: INDUSTRY
 updated: 2026-03-27
 tags:
   - trading
+description: "Financial instruments used to hedge weather risk"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Energy Trading]]"
+  - "[[Energy Storage]]"
 ---
 These are derivatives on top of weather.
 

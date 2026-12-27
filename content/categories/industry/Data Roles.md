@@ -1,10 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: INDUSTRY
 updated: 2025-09-27
 tags:
 - business
+description: "The roles in a data team and what each is responsible for"
+type: reference
+hub:
+  - "[[Data Engineering Portal]]"
+status: draft
+related:
+  - "[[Data Engineer]]"
+  - "[[Data Steward]]"
+  - "[[ML Engineer]]"
 ---
 A data team is a specialized group within an organization responsible for managing, analyzing, and leveraging data to drive business decisions and strategies. 
 

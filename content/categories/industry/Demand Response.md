@@ -3,6 +3,15 @@ aliases: [DR]
 category: INDUSTRY
 updated: 2026-04-03
 tags: [demand_response, energy, flexibility, market_design]
+description: "Controlled changes to electricity consumption in response to prices or instructions"
+type: concept
+hub:
+  - "[[Energy Sector Portal]]"
+status: draft
+related:
+  - "[[Demand Side Response]]"
+  - "[[Demand Side Flexibility]]"
+  - "[[Virtual Power Plant]]"
 ---
 # Demand Response (DR)
 

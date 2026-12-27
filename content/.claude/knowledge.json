@@ -35,9 +35,100 @@
     "tags": {
       "statistics": ["Statistics"],
       "math": ["Mathematics"],
-      "preprocessing": ["Preprocessing"]
+      "preprocessing": ["Preprocessing"],
+      "energy": ["Energy Sector Portal"]
     },
     "folders": {
+      "categories/industry": {
+        "default": [
+          "Project Management Portal"
+        ],
+        "ignored_tags": [
+          "business",
+          "career",
+          "trading",
+          "market_design",
+          "flexibility_markets",
+          "ml",
+          "governance",
+          "renewables",
+          "system_operation",
+          "power_systems",
+          "market_mechanics",
+          "demand_response",
+          "documentation",
+          "GenAI",
+          "market_dynamics",
+          "market_participants",
+          "balancing",
+          "energy_markets",
+          "optimisation",
+          "power_markets",
+          "field",
+          "measurement",
+          "economics",
+          "flexibility",
+          "terminology",
+          "communication",
+          "market_settlement",
+          "modeling",
+          "balancing_mechanism",
+          "learning",
+          "management",
+          "anomaly_detection",
+          "deep_learning",
+          "time_series"
+        ],
+        "overrides": {
+          "ML in Flexible Energy Systems": [
+            "Energy Sector Portal",
+            "DS & ML Portal"
+          ],
+          "Use of RNNs in Energy Sector": [
+            "Energy Sector Portal",
+            "Deep Learning"
+          ],
+          "AI Engineer": [
+            "DS & ML Portal"
+          ],
+          "ML Engineer": [
+            "DS & ML Portal"
+          ],
+          "Telecommunications": [
+            "DS & ML Portal"
+          ],
+          "Analytics Engineer": [
+            "Data Engineering Portal"
+          ],
+          "Data Roles": [
+            "Data Engineering Portal"
+          ],
+          "Data Steward": [
+            "Data Engineering Portal"
+          ],
+          "AI Governance": [
+            "Data Principles"
+          ],
+          "Business Intelligence": [
+            "Data Analysis Portal"
+          ],
+          "Business Observability": [
+            "Data Analysis Portal"
+          ],
+          "Reporting": [
+            "Data Analysis Portal"
+          ],
+          "Facts": [
+            "Database Techniques"
+          ],
+          "Energy ABM": [
+            "Energy Sector Portal"
+          ],
+          "Weather Derivatives": [
+            "Energy Sector Portal"
+          ]
+        }
+      },
       "categories/OTHER": {
         "default": [
           "DS & ML Portal"
