@@ -8,6 +8,12 @@ tags:
 - communication
 description: "Making processed data available to downstream users and systems"
 type: concept
+hub:
+  - "[[Data Lifecycle Management]]"
+status: draft
+related:
+  - "[[Data Product]]"
+  - "[[Dashboards]]"
 ---
 Data distribution refers to the process of making processed and analyzed data available for downstream applications and systems. 
 

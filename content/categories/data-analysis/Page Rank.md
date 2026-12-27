@@ -7,6 +7,11 @@ tags:
 - visualization
 description: "Ranking nodes in a graph by their incoming links"
 type: method
+hub:
+  - "[[Mathematics]]"
+status: draft
+related:
+  - "[[Graph Theory]]"
 ---
 PageRank is an algorithm originally developed by Larry Page and Sergey Brin (founders of Google) to rank web pages in [[Search]] engine results. It measures the relative importance of each node (e.g., webpage) in a directed graph based on the structure of incoming links.
 ### Intuition

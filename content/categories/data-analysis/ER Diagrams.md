@@ -7,6 +7,12 @@ tags:
 - visualization
 description: "Diagrams of database entities and their relationships"
 type: method
+hub:
+  - "[[Database Techniques]]"
+related:
+  - "[[Why Use ER Diagrams]]"
+  - "[[Mermaid]]"
+status: draft
 ---
 ER Diagrams are a visual representation of the database structure.
 

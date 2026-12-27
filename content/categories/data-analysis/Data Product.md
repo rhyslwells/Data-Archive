@@ -8,6 +8,13 @@ tags:
 - management
 description: "A product that achieves a goal through data"
 type: concept
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[Data Warehouse]]"
+  - "[[Dashboards]]"
+  - "[[Data Distribution]]"
 ---
 A data product is
 

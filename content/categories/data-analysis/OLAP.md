@@ -9,6 +9,12 @@ tags:
   - tool
 description: "Analysing data across several dimensions"
 type: concept
+hub:
+  - "[[Database Techniques]]"
+related:
+  - "[[Excel pivot table]]"
+  - "[[Querying]]"
+status: draft
 ---
 Online Analytical Processing is a category of database technology. OLAP systems allow organizations to gain insights by examining data across various dimensions, such as time, product, and region.
 

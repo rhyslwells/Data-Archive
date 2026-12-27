@@ -8,6 +8,13 @@ tags:
   - ML_Tools
 description: "Colour grid of values, often used to show feature correlations"
 type: method
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[Correlation]]"
+  - "[[Multicollinearity]]"
+  - "[[Data Visualisation]]"
 ---
 A **heatmap** is a two-dimensional graphical representation of data where individual values are represented by colors. It is particularly useful for visualizing numerical data organized in a table-like format. 
 

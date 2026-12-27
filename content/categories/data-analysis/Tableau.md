@@ -6,6 +6,13 @@ tags:
 - visualization
 description: "Tool for building and sharing interactive dashboards"
 type: tool
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[PowerBI]]"
+  - "[[Looker Studio]]"
+  - "[[Data Visualisation]]"
 ---
 ## Next Steps
 - Load a [[PostgreSQL]] database and perform analytics as an example.

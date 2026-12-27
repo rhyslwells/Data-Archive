@@ -9,6 +9,13 @@ tags:
 - transformation
 description: "Exploring a dataset to understand it before modelling"
 type: method
+hub:
+  - "[[Data Transformation]]"
+  - "[[Preprocessing]]"
+related:
+  - "[[Data Mining - CRISP]]"
+  - "[[Data Understanding]]"
+status: draft
 ---
 EDA is an approach to analyzing datasets to summarize their main characteristics, often through visual and statistical methods. It helps with:
 * Understanding data structure and organization

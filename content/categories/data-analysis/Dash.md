@@ -8,6 +8,13 @@ tags:
 - visualization
 description: "Python framework for interactive dashboards and web apps"
 type: tool
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[Plotly]]"
+  - "[[Streamlit vs Dash]]"
+  - "[[Dashboarding]]"
 ---
 Dash is an open-source framework for building interactive web applications using Python. 
 

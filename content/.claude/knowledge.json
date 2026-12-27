@@ -38,6 +38,71 @@
       "preprocessing": ["Preprocessing"]
     },
     "folders": {
+      "categories/data-analysis": {
+        "default": [
+          "Data Analysis Portal"
+        ],
+        "ignored_tags": [
+          "analysis",
+          "visualization",
+          "business",
+          "python",
+          "communication",
+          "database",
+          "transformation",
+          "cleaning",
+          "frontend",
+          "management",
+          "exploration",
+          "SQL",
+          "storage",
+          "code_snippet",
+          "ML_Tools",
+          "tool",
+          "graph",
+          "software",
+          "NLP",
+          "process",
+          "querying"
+        ],
+        "overrides": {
+          "ER Diagrams": [
+            "Database Techniques"
+          ],
+          "MariaDB vs MySQL": [
+            "Database Techniques"
+          ],
+          "SQL Window Functions": [
+            "Database Techniques"
+          ],
+          "OLAP": [
+            "Database Techniques"
+          ],
+          "Parquet": [
+            "Data Engineering Portal"
+          ],
+          "Preprocessing Text Classification": [
+            "Preprocessing",
+            "NLP Portal"
+          ],
+          "Log Transformation": [
+            "Data Transformation",
+            "Preprocessing"
+          ],
+          "t-SNE": [
+            "DS & ML Portal"
+          ],
+          "Linear Discriminant Analysis": [
+            "DS & ML Portal"
+          ],
+          "Page Rank": [
+            "Mathematics"
+          ],
+          "Multivariate Analysis": [
+            "Statistics"
+          ]
+        }
+      },
       "categories/project-management": {
         "default": [
           "Project Management Portal"

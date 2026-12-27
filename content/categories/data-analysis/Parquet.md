@@ -6,6 +6,13 @@ tags:
 - storage
 description: "Columnar file format for large datasets"
 type: tool
+hub:
+  - "[[Data Engineering Portal]]"
+status: draft
+related:
+  - "[[Columnar Storage]]"
+  - "[[DuckDB]]"
+  - "[[Apache Spark]]"
 ---
 A **Parquet file** is a **columnar storage file format** specifically designed for storing large amounts of data efficiently. It is commonly used in [[Big Data]] ecosystems due to its optimised performance for both storage and querying.
 

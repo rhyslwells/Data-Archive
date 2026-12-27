@@ -8,6 +8,12 @@ tags:
 - SQL
 description: "SQL calculations across related rows without collapsing them"
 type: method
+hub:
+  - "[[Database Techniques]]"
+status: draft
+related:
+  - "[[Querying]]"
+  - "[[Groupby]]"
 ---
 SQL Window Functions are a feature in SQL that allow you to perform calculations across a set of table rows that are somehow related to the current row. 
 

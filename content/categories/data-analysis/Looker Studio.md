@@ -8,6 +8,13 @@ tags:
 - communication
 description: "Google's free dashboard and reporting tool"
 type: tool
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[PowerBI]]"
+  - "[[Tableau]]"
+  - "[[Dashboards]]"
 ---
 Looker Studio is [[Google]]'s version of [[PowerBI]], but it's free.
 ### Connectors to data

@@ -7,6 +7,11 @@ tags:
 - visualization
 description: "Python statistical plotting library"
 type: tool
+hub:
+  - "[[Data Analysis Portal]]"
+related:
+  - "[[Data Visualisation]]"
+status: draft
 ---
 https://seaborn.pydata.org/tutorial.html
 

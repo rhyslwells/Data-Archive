@@ -7,6 +7,13 @@ tags:
 - frontend
 description: "Links to dashboarding tools"
 type: concept
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[Dash]]"
+  - "[[Streamlit]]"
+  - "[[Dashboards]]"
 ---
 [[Dash]]
 [[Streamlit 1]]

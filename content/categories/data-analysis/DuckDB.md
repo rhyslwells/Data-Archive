@@ -7,6 +7,14 @@ tags:
 - database
 description: "Analytical database that runs inside your application"
 type: tool
+hub:
+  - "[[Data Transformation]]"
+  - "[[Time Series]]"
+status: draft
+related:
+  - "[[DuckDB in python]]"
+  - "[[DuckDB vs SQLite]]"
+  - "[[Parquet]]"
 ---
 DuckDB is an open-source analytical database management system designed for efficient data processing and analysis. It is optimized for running complex queries on large datasets and is particularly well-suited for data science and analytics tasks. Here are some key features and characteristics of DuckDB:
 

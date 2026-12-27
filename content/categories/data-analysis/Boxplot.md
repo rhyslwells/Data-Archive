@@ -8,6 +8,12 @@ tags:
 - visualization
 type: term
 description: "Plot of a distribution's five-number summary and outliers"
+hub:
+  - "[[Statistics]]"
+  - "[[Data Cleansing]]"
+related:
+  - "[[Data Visualisation]]"
+status: draft
 ---
 A boxplot, also known as a whisker plot, is a standardized way of displaying the distribution of data based on a five-number summary: minimum, first quartile (Q1), median, third quartile (Q3), and maximum. It can also highlight outliers in the dataset.
 

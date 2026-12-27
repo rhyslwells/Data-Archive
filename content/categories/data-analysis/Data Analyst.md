@@ -6,6 +6,15 @@ tags:
 - analysis
 description: "The responsibilities of a data analyst"
 type: concept
+hub:
+  - "[[Data Analysis Portal]]"
+  - "[[Data Cleansing]]"
+  - "[[Statistics]]"
+status: draft
+related:
+  - "[[Data Analysis]]"
+  - "[[EDA]]"
+  - "[[Data Visualisation]]"
 ---
 Summary:
 - Gathers and processes data to generate reports.

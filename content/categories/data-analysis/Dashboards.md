@@ -8,6 +8,13 @@ tags:
 - visualization
 description: "Points to consider when designing a dashboard"
 type: method
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[Data Visualisation]]"
+  - "[[Data Storytelling]]"
+  - "[[Dashboarding]]"
 ---
 Dashboards
 - [[Data Visualisation]]: 

@@ -6,6 +6,15 @@ tags:
 - analysis
 description: "The types of analysis, from exploratory to prescriptive"
 type: concept
+hub:
+  - "[[Data Lifecycle Management]]"
+  - "[[DS & ML Portal]]"
+  - "[[Statistics]]"
+status: draft
+related:
+  - "[[EDA]]"
+  - "[[Data Analyst]]"
+  - "[[Data Visualisation]]"
 ---
 Usually done with a [[Data Analyst]]. After processing, data is analyzed to extract meaningful insights and derive value from the data.
 ### Types of analysis:

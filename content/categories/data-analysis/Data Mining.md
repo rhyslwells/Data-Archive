@@ -6,6 +6,11 @@ tags:
 - analysis
 description: "Discovering useful patterns in large datasets"
 type: concept
+hub:
+  - "[[Data Analysis Portal]]"
+related:
+  - "[[Data Mining - CRISP]]"
+status: draft
 ---
 Data mining is the process of discovering useful patterns, relationships, and knowledge from large datasets by applying statistical, machine learning, and database techniques.
 

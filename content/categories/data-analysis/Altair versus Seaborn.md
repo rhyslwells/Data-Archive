@@ -6,6 +6,12 @@ tags:
 - visualization
 description: "Declarative Altair compared with Matplotlib-based Seaborn"
 type: comparison
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[Altair]]"
+  - "[[Seaborn]]"
 ---
 ## 1. Declarative vs. Procedural API
 

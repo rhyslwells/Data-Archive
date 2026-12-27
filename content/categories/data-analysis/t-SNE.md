@@ -6,6 +6,11 @@ tags:
 - visualization
 description: "Non-linear dimensionality reduction for visualising data"
 type: method
+hub:
+  - "[[DS & ML Portal]]"
+related:
+  - "[[UMAP]]"
+status: draft
 ---
 t-SNE (t-distributed Stochastic Neighbor Embedding) is a [[Dimensionality Reduction]] technique used primarily for visualizing high-dimensional data. Unlike methods such as [[Principal Component Analysis|PCA]] (Principal Component Analysis), which are linear, t-SNE is a non-linear method that excels at preserving the local structure of the data. 
 

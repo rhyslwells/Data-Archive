@@ -6,6 +6,12 @@ tags:
   - analysis
 description: "Presenting data visually, with tools and plot types"
 type: concept
+hub:
+  - "[[Data Analysis Portal]]"
+  - "[[Data Lifecycle Management]]"
+related:
+  - "[[Multivariate Analysis]]"
+status: draft
 ---
 Data visualization involves presenting data in a visual format, enabling stakeholders to quickly grasp insights and make informed decisions. Effective visualization tools include dashboards and reports.
 

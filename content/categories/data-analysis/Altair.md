@@ -6,6 +6,14 @@ tags:
 - visualization
 description: "Declarative Python library for interactive charts built on Vega-Lite"
 type: tool
+hub:
+  - "[[Preprocessing]]"
+  - "[[Time Series]]"
+status: draft
+related:
+  - "[[Altair versus Seaborn]]"
+  - "[[Seaborn]]"
+  - "[[Plotly]]"
 ---
 ## What Is Altair?
 

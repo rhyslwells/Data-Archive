@@ -8,6 +8,12 @@ tags:
 - storage
 description: "How MariaDB and MySQL differ and when to choose each"
 type: comparison
+hub:
+  - "[[Database Techniques]]"
+status: draft
+related:
+  - "[[MySql]]"
+  - "[[PostgreSQL]]"
 ---
 ### Why Teams Pick One Over the Other
 

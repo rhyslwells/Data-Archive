@@ -7,6 +7,12 @@ tags:
 - preprocessing
 description: "Ways to reduce data volume before modelling"
 type: method
+hub:
+  - "[[Preprocessing]]"
+status: draft
+related:
+  - "[[Dimensionality Reduction]]"
+  - "[[Resampling]]"
 ---
 Reducing the volume of data through techniques:
 
