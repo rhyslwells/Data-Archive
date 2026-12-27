@@ -1,11 +1,20 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - preprocessing
+description: "Encoding categorical variables for a house price regression"
+type: method
+hub:
+  - "[[Preprocessing]]"
+status: draft
+related:
+  - "[[One-hot encoding]]"
+  - "[[Label Encoding]]"
 ---
-Explorations\Preprocess\One_hot_encoding\One_hot_encoding.py
+https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Preprocess/One_hot_encoding/One_hot_encoding.py
 
 This script demonstrates how to preprocess categorical variables and apply linear regression for house price prediction. Key steps include:
 

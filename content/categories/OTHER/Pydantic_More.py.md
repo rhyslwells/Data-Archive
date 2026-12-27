@@ -1,9 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - python
+description: "Further Pydantic features such as nested models and validators"
+type: method
+hub:
+  - "[[Devops Portal]]"
+status: draft
+related:
+  - "[[Pydantic]]"
+  - "[[Pydantic.py]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Utilities/Pydantic_More.py
 ### Key Features Demonstrated in the Script:

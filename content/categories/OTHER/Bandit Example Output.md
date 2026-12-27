@@ -4,9 +4,16 @@ category: OTHER
 updated: 2025-09-27
 tags:
 - test
+description: "Sample output from the Bandit security scanner for Python"
+type: reference
+hub:
+  - "[[Devops Portal]]"
+status: draft
+related:
+  - "[[Bandit_Example_Fixed.py]]"
 ---
 ## Complicated example output of bandit
-Running bandit on [[ML_Tools]] file [[Bandit_Example_Nonfixed.py]] gives. Fixing this gives [[Bandit_Example_Fixed.py]]
+Running bandit on the [[ML_Tools]] file [[Bandit_Example_Nonfixed.py]] gives the output below. Fixing the issues gives [[Bandit_Example_Fixed.py]].
 
 ```
 [main]  INFO    profile include tests: None
@@ -94,7 +101,7 @@ Run metrics:
 Files skipped (0):
 ```
 ## Simple example of bandit output
-When i run bandit on the following code.
+When I run bandit on the following code.
 
 ```python
 import subprocess
@@ -106,7 +113,7 @@ subprocess.call(f"echo {user_input}", shell=True)
 it gives:
 
 ```
-main]  INFO    profile include tests: None
+[main]  INFO    profile include tests: None
 [main]  INFO    profile exclude tests: None
 [main]  INFO    cli include tests: None
 [main]  INFO    cli exclude tests: None
@@ -114,7 +121,7 @@ main]  INFO    profile include tests: None
 Run started:2025-01-11 16:56:32.096644
 
 Test results:
->> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess motettetted with the subprocess module.
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
    Severity: Low   Confidence: High
    CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
    More Info: https://bandit.readthedocs.io/en/1.8.0/blacklists/blacklist_imports.html#b404-import-subprocess

@@ -1,9 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - time_series
+description: "Script for exponential smoothing forecasts"
+type: method
+hub:
+  - "[[Time Series]]"
+status: draft
+related:
+  - "[[Exponential Smoothing]]"
+  - "[[Forecasting_AutoArima.py]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Build/TimeSeries/Forecasting_Exponential_Smoothing.py
 

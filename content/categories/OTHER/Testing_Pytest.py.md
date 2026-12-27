@@ -1,9 +1,19 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - test
+description: "Fixtures, parametrisation and mocking with pytest"
+type: method
+hub:
+  - "[[Devops Portal]]"
+status: draft
+related:
+  - "[[Pytest]]"
+  - "[[Testing]]"
+  - "[[Testing_unittest.py]]"
 ---
 The `pytest` example script demonstrates several key features of the [[Pytest]] testing framework:
 

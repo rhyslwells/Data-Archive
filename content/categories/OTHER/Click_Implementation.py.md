@@ -1,9 +1,17 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - python
+description: "Command line tool built with Click to view and update a JSON file"
+type: method
+hub:
+  - "[[Devops Portal]]"
+status: draft
+related:
+  - "[[Click]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Utilities/Click_Implementation.py
 

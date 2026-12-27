@@ -1,9 +1,19 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - ml
+description: "Script measuring cross entropy loss across a multiclass test set"
+type: method
+hub:
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[Cross Entropy]]"
+  - "[[Cross_Entropy_Single.py]]"
+  - "[[Loss function]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Selection/Model_Evaluation/Classification/Cross_Entropy.py
 ### Generalized Script Description:
@@ -48,5 +58,5 @@ This approach provides insight into the model's performance by analyzing the spr
         - How the model performs when focusing on numerical proximity (MSE).
         
 - **Insights Gained**:
-    - If cross entropy is low but MSE is high, it might indicate that the model predicts probabilities close to the correct class but has poor numerical calibration for other classes.
+    - The two usually move together, but cross entropy penalises confident mistakes far more heavily than MSE does.
     - If both are high, the model is likely underperforming across the board.

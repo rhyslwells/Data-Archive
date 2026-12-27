@@ -1,9 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - NLP
+description: "Using Word2Vec or GloVe embeddings to show word similarity"
+type: method
+hub:
+  - "[[NLP Portal]]"
+status: draft
+related:
+  - "[[Word2vec]]"
+  - "[[Vector_Embedding.py]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Build/NLP/Word2Vec.py
 
@@ -18,7 +27,7 @@ The script can benefit from **Word2Vec embeddings** by replacing the randomly in
 ### Further Enhancements
 
 1. **Train Your Word2Vec**:
-    - Train embeddings on a custom corpus using `gensim.models.[[Word2Vec]]` to reflect domain-specific semantics.
+    - Train embeddings on a custom corpus using `gensim.models.Word2Vec` to reflect domain-specific semantics.
     
 1. **Hybrid Embeddings**:
     - Combine Word2Vec with other models (e.g., [[BERT]] or Sentence [[Transformer|Transformers]]) for tasks requiring contextual understanding.

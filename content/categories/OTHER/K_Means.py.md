@@ -1,9 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - ml
+description: "Script clustering data with K-means and choosing the number of clusters"
+type: method
+hub:
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[K-means]]"
+  - "[[Clustering]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Build/Clustering/KMeans/K_Means.py
 ## Key Concepts Used in the Script

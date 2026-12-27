@@ -1,9 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - ml
+description: "Principal component analysis of the Iris dataset"
+type: method
+hub:
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[Principal Component Analysis]]"
+  - "[[Dimensionality Reduction]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Preprocess/PCA/PCA_Analysis.ipynb
 

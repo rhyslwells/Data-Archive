@@ -1,17 +1,25 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - ml
+description: "Classifying Iris flowers with a support vector machine"
+type: method
+hub:
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[Support Vector Machines]]"
 ---
-https://github.com/rhyslwells/ML_Tools/blob/main\Explorations/Build/Classifiers/SVM/SVM_Example.py
+https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Build/Classifiers/SVM/SVM_Example.py
 
 ## **Overview**
 
 - **Objective**: To classify Iris flowers using SVM and explore various hyperparameters like kernel type, regularization (C), and gamma.
 - **Dataset**: The Iris dataset contains information about sepal and petal dimensions for three flower species.
-- To explore the effect of **soft boundaries** in SVMs, you can adjust the regularization parameter CCC. A smaller CCC allows a **softer boundary** (more margin violations), prioritizing generalization. A larger CCC enforces a **harder boundary** with fewer margin violations, but may lead to overfitting. Here's an extended version of the script to include this exploration:
+- To explore the effect of **soft boundaries** in SVMs, you can adjust the regularization parameter C. A smaller C allows a **softer boundary** (more margin violations), prioritizing generalization. A larger C enforces a **harder boundary** with fewer margin violations, but may lead to overfitting.
 
 ### **Steps in the Script**
 
@@ -43,7 +51,7 @@ https://github.com/rhyslwells/ML_Tools/blob/main\Explorations/Build/Classifiers/
     - Lower values of `C` allow a larger margin but can tolerate misclassified points.
     - Higher values of `C` prioritize correct classification over a larger margin.
 - **Gamma**:
-    - Controls the influence of individual data points. A high value means data points closer to the hyperplane have more influence.
+    - Controls the influence of individual data points. A high value limits each point's influence to its close neighbourhood, giving a more complex boundary; a low value spreads it further, giving a smoother one.
 - **Kernel**:
     - Different kernels (e.g., `linear`, `rbf`) are tested to find the best mapping of data into higher dimensions for better separation.
 

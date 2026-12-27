@@ -1,9 +1,17 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - statistics
+description: "Testing which distribution fits a column using the Kolmogorov-Smirnov test"
+type: method
+hub:
+  - "[[Statistics]]"
+status: draft
+related:
+  - "[[Distributions]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Preprocess/Distribution_Analysis.py
 

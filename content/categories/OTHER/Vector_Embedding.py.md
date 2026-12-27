@@ -1,9 +1,19 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - NLP
+description: "Learning and plotting word embeddings and their similarity"
+type: method
+hub:
+  - "[[NLP Portal]]"
+status: draft
+related:
+  - "[[Vector Embedding]]"
+  - "[[Cosine Similarity]]"
+  - "[[Word2vec]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Build/NLP/Vector_Embedding.py
 

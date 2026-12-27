@@ -1,9 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - ml
+description: "Worked example of cross entropy loss for one data point"
+type: method
+hub:
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[Cross Entropy]]"
+  - "[[Cross_Entropy.py]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Selection/Model_Evaluation/Classification/Cross_Entropy_Single.py
 ## Example

@@ -1,9 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - statistics
+description: "Factor analysis of the Iris dataset and how to read the output"
+type: method
+hub:
+  - "[[Statistics]]"
+status: draft
+related:
+  - "[[Factor Analysis]]"
+  - "[[PCA_Analysis.ipynb]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Preprocess/Factor_Analysis.py
 ### **1. Factor Loadings Table**
@@ -34,6 +43,9 @@ The explained variance values indicate how much of the dataset's total variance 
 - **Factor 1 (0.9988)**: This factor explains ~99.88% of the variance among the features.
 - **Factor 2 (0.9039)**: This factor explains ~90.39% of the variance among the features.
 
+> [!warning]
+> These figures total more than 100%, so they cannot be shares of the variance. Check how the script calculates them before relying on this section or the conclusions drawn from it.
+
 #### Combined Variance:
 The two factors together capture a large portion of the total variance in the dataset. This suggests that most of the information in the dataset can be reduced to two latent factors, simplifying its structure while retaining the core relationships.
 
@@ -42,11 +54,6 @@ The two factors together capture a large portion of the total variance in the da
 1. **Dimensionality Reduction**: The dataset with four features can effectively be reduced to two latent factors while retaining most of its variance.
 2. **Factor 1 Dominates**: Factor 1 has strong contributions from `petal length`, `petal width`, and `sepal length`. This factor likely represents size-related characteristics.
 3. **Factor 2 is Subtle**: Factor 2 shows weaker relationships with the features, potentially capturing noise or orthogonal variance.
-
-### Next Steps:
-
-1. Would you like to visualize the factors to understand how the data clusters in the new latent space?
-2. Should we explore the relationships between the factors and target classes (e.g., species in the Iris dataset)?
 
 ### Breakdown of Extensions:
 

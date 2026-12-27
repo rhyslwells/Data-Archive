@@ -1,9 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - ml
+description: "Comparing classifiers with ROC curves and AUROC"
+type: method
+hub:
+  - "[[DS & ML Portal]]"
+status: draft
+related:
+  - "[[ROC (Receiver Operating Characteristic)]]"
+  - "[[AUC]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Selection/ROC_Curve.py
 ## **Overview**
@@ -61,7 +70,6 @@ This script illustrates the process of building, evaluating, and visualizing cla
 - **Random Forest: AUROC = 0.922**
     - An AUROC score of **0.922** indicates excellent model performance.
     - The Random Forest classifier has a high ability to distinguish between positive and negative classes, with a much higher TPR than FPR across thresholds.
-- 
 - **Naive Bayes: AUROC = 0.993**
     - An AUROC score of **0.993** suggests near-perfect model performance.
     - The Naive Bayes classifier has an extremely high discriminative power, with TPR approaching 1 and FPR close to 0 for most thresholds.

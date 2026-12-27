@@ -38,6 +38,96 @@
       "preprocessing": ["Preprocessing"]
     },
     "folders": {
+      "categories/OTHER": {
+        "default": [
+          "DS & ML Portal"
+        ],
+        "ignored_tags": [
+          "code_snippet",
+          "ml",
+          "python",
+          "time_series",
+          "NLP",
+          "test",
+          "analysis",
+          "learning",
+          "security",
+          "optimisation",
+          "data",
+          "deep_learning"
+        ],
+        "overrides": {
+          "Bag_of_Words.py": [
+            "NLP Portal"
+          ],
+          "Vector_Embedding.py": [
+            "NLP Portal"
+          ],
+          "Word2Vec.py": [
+            "NLP Portal"
+          ],
+          "Forecasting_AutoArima.py": [
+            "Time Series"
+          ],
+          "Forecasting_Baseline.py": [
+            "Time Series"
+          ],
+          "Forecasting_Exponential_Smoothing.py": [
+            "Time Series"
+          ],
+          "TS_Anomaly_Detection.py": [
+            "Time Series"
+          ],
+          "Momentum.py": [
+            "Deep Learning"
+          ],
+          "transfer_learning.py": [
+            "Deep Learning"
+          ],
+          "Bandit Example Output": [
+            "Devops Portal"
+          ],
+          "Bandit_Example_Fixed.py": [
+            "Devops Portal"
+          ],
+          "Click_Implementation.py": [
+            "Devops Portal"
+          ],
+          "Debugging.py": [
+            "Devops Portal"
+          ],
+          "FastAPI_Example.py": [
+            "Devops Portal"
+          ],
+          "Pydantic.py": [
+            "Devops Portal"
+          ],
+          "Pydantic_More.py": [
+            "Devops Portal"
+          ],
+          "Testing_Pytest.py": [
+            "Devops Portal"
+          ],
+          "Testing_unittest.py": [
+            "Devops Portal"
+          ],
+          "Pandas_Common.py": [
+            "Data Analysis Portal"
+          ],
+          "Pandas_Stack.py": [
+            "Data Analysis Portal"
+          ],
+          "Algebraic Chess Notation": [
+            "Data Analysis Portal"
+          ],
+          "PGN": [
+            "Data Analysis Portal"
+          ],
+          "Wikipedia_API.py": [
+            "Data Engineering Portal"
+          ]
+        }
+      },
       "categories/deep-learning": {
         "default": [
           "Deep Learning"

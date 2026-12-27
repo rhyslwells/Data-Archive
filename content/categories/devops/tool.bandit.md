@@ -61,7 +61,7 @@ import subprocess
 user_input = input("Enter your name: ")
 subprocess.call(f"echo {user_input}", shell=True)
 ```
-Then rerun [[Bandit example output]]
+Then rerun [[Bandit Example Output]]
 ## Example Script for Bandit Analysis
 
 In [[ML_Tools]] see: [[Bandit_Example_Nonfixed.py]]

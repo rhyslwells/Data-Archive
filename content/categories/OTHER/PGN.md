@@ -1,10 +1,18 @@
 ---
-aliases: []
+aliases:
+  - Portable Game Notation
 category: OTHER
 updated: 2025-11-14
 tags:
   - analysis
   - data
+description: "The plain text format for recording chess games"
+type: concept
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[Algebraic Chess Notation]]"
 ---
 A PGN file is a plain-text format used to record chess games. PGN stands for *Portable Game Notation*. It captures both the **metadata** of a game and the **move sequence**, making it a standard for storing, sharing, and analysing chess data.
 
@@ -21,7 +29,7 @@ A PGN file contains two main parts:
    * `[Result "1-0"]`
 
 2. **Movetext** (game record)
-   A sequence of moves in [[algebraic chess notation]].
+   A sequence of moves in [[Algebraic Chess Notation|algebraic chess notation]].
    Example:
    `1. e4 e5 2. Nf3 Nc6 3. Bb5 a6`
 

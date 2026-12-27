@@ -5,6 +5,13 @@ updated: 2025-11-15
 tags:
   - analysis
   - learning
+description: "How chess moves are written and read"
+type: concept
+hub:
+  - "[[Data Analysis Portal]]"
+status: draft
+related:
+  - "[[PGN]]"
 ---
 Algebraic notation is compact, but it follows strict rules that make it possible to know **which piece moved**, even when it doesn’t explicitly say so. Below is a clear explanation in simple steps.
 ## 1. Pawns have no letter
@@ -56,7 +63,7 @@ Example:
 means: bishop captures something on $f7$ and gives check.
 ## 6. Checks and checkmates
 
-`# means checkmate
+`#` means checkmate
 
 Example:
 **Qh5#** — queen on h5 delivers mate.
@@ -90,5 +97,3 @@ Black responds with $Be7$ to break the pin and prepare to castle.
 **1-0**
 The result indicates **White won the game**.
 The notation does **not** show *how* the win occurred; this is simply the final recorded result.
-
-If you'd like, I can annotate this in the style of an Obsidian note with arrows or highlight key strategic themes (e.g., centre control, development, pins).

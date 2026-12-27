@@ -1,9 +1,19 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - time_series
+description: "Script for automatic ARIMA forecasting"
+type: method
+hub:
+  - "[[Time Series]]"
+status: draft
+related:
+  - "[[ARIMA]]"
+  - "[[Forecasting_Baseline.py]]"
+  - "[[Time Series Forecasting]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Build/TimeSeries/Forecasting_AutoArima.py
 ## Tools and Resources

@@ -1,9 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - preprocessing
+description: "Using SMOTE resampling on an imbalanced classification problem"
+type: method
+hub:
+  - "[[Preprocessing]]"
+status: draft
+related:
+  - "[[Imbalanced Datasets]]"
+  - "[[SMOTE (Synthetic Minority Over-sampling Technique)]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Preprocess/Imbalanced_Datasets_SMOTE.py
 
@@ -48,7 +57,7 @@ This example highlights the effectiveness of resampling techniques, such as [[SM
 | **Macro Avg** | 0.52      | 0.76   | 0.49     | 1000    |
 | **Weighted Avg** | 0.99      | 0.82   | 0.89     | 1000    |
 
-- Minority class recall and F1-score should improve significantly, as SMOTE provides synthetic samples to balance the training set.
+- Minority class recall improves significantly (0.20 to 0.70), but F1-score falls (0.31 to 0.07) because precision drops to 0.04, so SMOTE's synthetic samples trade many false positives for fewer missed cases.
 - Accuracy might decrease slightly due to more emphasis on minority class performance.
 
 

@@ -1,9 +1,19 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - NLP
+description: "Script turning movie review text into bag-of-words features"
+type: method
+hub:
+  - "[[NLP Portal]]"
+status: draft
+related:
+  - "[[Bag of Words]]"
+  - "[[TF-IDF]]"
+  - "[[Tokenisation]]"
 ---
 ### Summary of What the Script Does:
 

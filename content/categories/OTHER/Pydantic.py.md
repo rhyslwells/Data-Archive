@@ -1,9 +1,18 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - python
+description: "Validating and parsing data with Pydantic models"
+type: method
+hub:
+  - "[[Devops Portal]]"
+status: draft
+related:
+  - "[[Pydantic]]"
+  - "[[Pydantic_More.py]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Utilities/Pydantic.py
 ### Explanation:

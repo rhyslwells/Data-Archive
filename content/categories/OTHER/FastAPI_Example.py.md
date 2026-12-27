@@ -1,9 +1,19 @@
 ---
-aliases:
-- null
+aliases: []
 category: OTHER
 updated: 2025-09-27
-tags: []
+tags:
+  - code_snippet
+  - python
+description: "Example FastAPI application and how to call its endpoints"
+type: method
+hub:
+  - "[[Devops Portal]]"
+status: draft
+related:
+  - "[[FastAPI]]"
+  - "[[API]]"
+  - "[[Pydantic]]"
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Deployment/FastAPI_Example.py
 ### Explanation of New Features
@@ -296,7 +306,6 @@ curl -X POST "http://127.0.0.1:8000/items/" -H "Content-Type: application/json" 
     - Returns counts of items created (`created_items_count`), updated (`updated_items_count`), and deleted (`deleted_items_count`).
 
 ---
-Here's the formatted content for use in `cmd`:
 
 ==TEST LATER==
 ### **Testing with `curl`**:
@@ -304,15 +313,13 @@ Here's the formatted content for use in `cmd`:
 1. **Create an item**:
     
     ```bash
-    curl -X POST "http://127.0.0.1:8000/items/" -H "Content-Type: application/json" -d '{"name": "Tablet", "price": 299.99, "description": "Portable tablet"}'
+    curl -X POST "http://127.0.0.1:8000/items/" -H "Content-Type: application/json" -d "{\"name\": \"Tablet\", \"price\": 299.99, \"description\": \"Portable tablet\"}"
     ```
     
 2. **Update an item**:
     
     ```bash
-    curl -X PUT "http://127.0.0.1:8000/items/1" \
-    -H "Content-Type: application/json" \
-    -d '{"name": "Tablet", "price": 250.00, "description": "Updated portable tablet"}'
+    curl -X PUT "http://127.0.0.1:8000/items/1" -H "Content-Type: application/json" -d "{\"name\": \"Tablet\", \"price\": 250.00, \"description\": \"Updated portable tablet\"}"
     ```
     
 3. **Delete an item**:
