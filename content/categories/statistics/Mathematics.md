@@ -6,10 +6,10 @@ tags:
 - math
 - portal
 ---
-[[Johnson–Lindenstrauss lemma]]
+[[Johnson–Lindenstrauss Lemma]]
 
 [[Big O Notation]]
 
 [[Directed Acyclic Graph (DAG)]]
 
-[[information theory]]
+[[Information Theory|information theory]]

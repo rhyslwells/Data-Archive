@@ -1,11 +1,13 @@
 ---
-aliases:
-- null
+aliases: []
 category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
 - visualization
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 A Q-Q (quantile-quantile) plot is a graphical tool used to compare the distribution of a dataset against a theoretical distribution (e.g., normal, logistic, exponential). It helps assess how well a given distribution fits the data.
 

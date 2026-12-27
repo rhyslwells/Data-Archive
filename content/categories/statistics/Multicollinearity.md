@@ -4,6 +4,10 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
+hub:
+  - "[[Statistics]]"
+  - "[[DS & ML Portal]]"
+status: draft
 ---
 When two or more regressors are in [[Correlation]]
 
@@ -19,7 +23,7 @@ Also see:
 
 Related:
 - Multicollinearity hurts your hypothesis test
-	- Correlation increases bias in the estimated parameters
+	- Correlation increases the variance of the estimated parameters (it does not bias them)
 	- Decreases power via exploded standard errors
 
 Results of Multicollinearity:

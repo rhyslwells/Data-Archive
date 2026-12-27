@@ -7,10 +7,14 @@ tags:
 - math
 - optimisation
 - statistics
+hub:
+  - "[[Statistics]]"
+  - "[[Mathematics]]"
+status: draft
 ---
-Stochastic Gradient Descent (SGD) is an optimization algorithm that updates [[Model Parameters]] using the gradient computed from a single randomly selected training example at each iteration, rather than the entire dataset, as in [[Gradient Descent]] .
+Stochastic Gradient Descent (SGD) is an optimization algorithm that updates [[Model Parameters]] using the gradient computed from a single randomly selected training example at each iteration, rather than the entire dataset, as in [[Gradient Descent]].
 
-#### Why do we use SGD
+#### Why do we use SGD?
 * It allows efficient optimization ([[Model Optimisation|Optimisation]]) when working with large datasets, as computing the gradient on the entire dataset is expensive.
 * Introduces randomness, which can help escape local minima.
 * Can run on a deployed system.

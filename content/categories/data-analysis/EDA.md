@@ -24,12 +24,12 @@ Related to:
 
 ## Understanding Variable Behaviour
 
-[[univariate vs multivariate]] Analysis
+[[Univariate vs Multivariate|univariate vs multivariate]] Analysis
 * Univariate: Focuses on single variable distributions, central tendency, and spread.
 * Multivariate: Explores interactions between variables and their collective behaviour.
 
 Techniques:
-* Descriptive statistics: mean, median, mode, percentiles, [[Standard deviation]]
+* Descriptive statistics: mean, median, mode, percentiles, [[Standard Deviation]]
 * [[Data Visualisation]]: histograms, box plots, bar charts
 * Pair plots: for relationships between multiple numerical variables
 * Correlation matrices: to assess linear relationships

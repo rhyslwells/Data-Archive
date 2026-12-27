@@ -4,6 +4,9 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 For when you have [[Missing Data]]
 
@@ -15,9 +18,9 @@ When it is not feasible to wait for more data.
 
 Lets you do [[Maximum Likelihood Estimation]] when data is missing.
 
-Goal: Create a educated guess at a parameter.
+Goal: Create an educated guess at a parameter.
 
-Condition expectations? 
+Conditional expectations? 
 [[Statistical Assumptions]]: independence 
 
 Steps to the cycles: will converge

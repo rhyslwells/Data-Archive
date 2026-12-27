@@ -3,8 +3,13 @@ aliases: []
 category: STATISTICS
 date modified: 27-09-2025
 tags:
-- communication
-- math
+  - communication
+  - math
+  - statistics
+hub:
+  - "[[Mathematics]]"
+  - "[[Statistics]]"
+status: draft
 ---
 Standard deviation is a statistical measure that quantifies the amount of variation or dispersion in a set of data values. It indicates how much individual data points deviate from the mean (average) of the dataset.
 

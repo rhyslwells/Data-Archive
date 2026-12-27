@@ -1,11 +1,13 @@
 ---
-aliases:
-- null
+aliases: []
 category: STATISTICS
 date modified: 27-09-2025
 tags:
 - process
 - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Preprocess/Outliers/outliers_IQR.py
 

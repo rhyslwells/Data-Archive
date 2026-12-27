@@ -49,7 +49,7 @@ Testing a [[Python]] program effectively involves multiple levels to ensure corr
 - Unit testing
 - Integration testing
 - System testing
-- [[Hypothesis testing]]
+- [[Hypothesis Testing]]
 - Test coverage
 - [[Types of Computational Bugs]]
 - [[Python]]: Use if `__name__ = __main__` (https://www.youtube.com/watch?v=KZpYtNtGxSU&ab_channel=VisuallyExplained)

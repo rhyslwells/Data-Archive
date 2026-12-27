@@ -4,8 +4,12 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
+hub:
+  - "[[Statistics]]"
+  - "[[DS & ML Portal]]"
+status: draft
 ---
-Use in understanding relationships between variables in data analysis. 
+Used in understanding relationships between variables in data analysis. 
 
 While it helps identify associations, it's important to remember that ==correlation does not imply causation.== 
 
@@ -53,5 +57,9 @@ However, it's important to ensure that the variable you choose to keep is the on
 To find the correlation between two features:
 
 ```python
-df[['var1', 'target']].groupby(['var1'], as_index=False).mean().sort_values(by='target', ascending=False)
+# Correlation between two features
+df['var1'].corr(df['var2'])
+
+# Correlation of every numeric feature with the target
+df.corr(numeric_only=True)['target'].sort_values(ascending=False)
 ```

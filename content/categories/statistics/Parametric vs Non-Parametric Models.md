@@ -4,6 +4,9 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 ### Parametric Models [[parametric]]
 
@@ -18,7 +21,7 @@ Characteristics:
   Examples: 
   - Linear [[Regression]], [[Logistic Regression]], neural networks (with a fixed architecture).
 
-### [[non-parametric]] Models [[non-parametric]] Models
+### [[Non-Parametric|non-parametric]] Models
 
 Definition: Models that do ==not assume a fixed form for the function== mapping inputs to outputs and can grow in complexity with more data.
 

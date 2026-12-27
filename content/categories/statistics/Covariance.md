@@ -5,6 +5,11 @@ date modified: 27-09-2025
 tags:
   - analysis
   - statistics
+hub:
+  - "[[Statistics]]"
+related:
+  - "[[Covariance vs Correlation]]"
+status: draft
 ---
 In statistics, covariance is a measure of the degree to which two random variables change together. It indicates the direction of the linear relationship between the variables. Specifically, covariance can be defined as follows:
 
@@ -26,8 +31,8 @@ where:
 - $n$ is the number of data points.
 
 Covariance is used in:
-- in the calculation of [[Correlation]] coefficients 
-- and in multivariate statistics, such as in [[Gaussian Mixture Models]] where it helps describe the shape and orientation of the data distribution.
+- the calculation of [[Correlation]] coefficients 
+- and multivariate statistics, such as in [[Gaussian Mixture Models]] where it helps describe the shape and orientation of the data distribution.
 
 Related:
 - [[Covariance vs Correlation]]

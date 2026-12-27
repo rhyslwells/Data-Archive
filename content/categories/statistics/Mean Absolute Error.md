@@ -1,9 +1,15 @@
 ---
-aliases: []
+aliases:
+  - MAE
 category: STATISTICS
 date modified: 27-09-2025
 tags:
-- math
+  - math
+  - statistics
+hub:
+  - "[[Mathematics]]"
+  - "[[Statistics]]"
+status: draft
 ---
 Definition: MAE measures the average absolute differences between predicted and actual values.
 

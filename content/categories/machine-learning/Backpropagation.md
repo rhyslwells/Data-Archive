@@ -36,7 +36,7 @@ Basic backpropagation procedure through a computation graph:
 
 Definition:  
 The "local derivative(s)" are the derivatives of the current node’s output with respect to each of its inputs or parameters.
-## Computation Graph Example (using [[Sympy]])
+## Computation Graph Example (using [[SymPy]])
 To manually calculate gradients through a computation graph, symbolic differentiation can be used.
 
 ```python

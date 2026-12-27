@@ -4,8 +4,11 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
-The T-test is a statistical method ==used to determine if there is a significant difference between the means of two groups, especially when the population [[Standard deviation]] is unknown.== It is particularly useful when dealing with small sample sizes.
+The T-test is a statistical method ==used to determine if there is a significant difference between the means of two groups, especially when the population [[Standard Deviation]] is unknown.== It is particularly useful when dealing with small sample sizes.
 
 ## Types of T-tests
 
@@ -42,7 +45,7 @@ where:
 - $s$ = sample standard deviation
 - $n$ = sample size
 
-This formulation condenses all the data into a single variable, allowing for [[Hypothesis testing]].
+This formulation condenses all the data into a single variable, allowing for [[Hypothesis Testing]].
 ## Importance of the T-test
 
 The T-test is a Uniformly Most Powerful Unbiased (UMPU) test, meaning it is optimal for detecting differences in means under the specified conditions.

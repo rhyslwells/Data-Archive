@@ -17,7 +17,7 @@ Different directions encode information in [[Vector Embedding]] space.
 
 MLP's are blocks of vectors, these are acted on my the context matrix 
 
-[[Johnson–Lindenstrauss lemma]]
+[[Johnson–Lindenstrauss Lemma]]
 
 Sparse Autoencoder - used in [[Interpretability]] of [[LLM]] responses
 

@@ -4,6 +4,9 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - math
+hub:
+  - "[[Mathematics]]"
+status: draft
 ---
 [[Mathematical Reasoning in Transformers]]
 ### Summary of Wolfram Alpha’s Approach:
@@ -15,7 +18,7 @@ tags:
 6. **Visualizes results** with graphs and interactive displays.
 7. **Accesses a curated knowledge base** for real-world [[Data Integration]].
 
-Example: Wolfram alpha
+Example: Wolfram Alpha
 
 Wolfram Alpha is designed specifically for symbolic computation and uses rule-based algorithms to perform exact and precise mathematical operations. Here's an overview of how Wolfram Alpha processes math problems:
 

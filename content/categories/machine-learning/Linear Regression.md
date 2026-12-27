@@ -24,7 +24,7 @@ The goal of linear regression is to find the values of coefficients $$b_0, b_1, 
 You ==evaluate== the performance of your model by comparing its predictions to the actual values in a separate test dataset. Common metrics for evaluating regression models are:
 -  Mean Squared Error (MSE)
 -  [[Root Mean Squared Error]] (RMSE)
--  [[R squared]].
+-  [[R Squared]].
 
 Related terms:
 - [[Ordinary Least Squares]]
@@ -38,6 +38,6 @@ When additional variables are introduced, it can impact the intercept ($b_0$) in
 
 ### [[Model Evaluation]]
 
-- [[R squared]]
+- [[R Squared]]
 - [[Adjusted R squared]] takes into account the number of variables.
 - [[f-regression]]

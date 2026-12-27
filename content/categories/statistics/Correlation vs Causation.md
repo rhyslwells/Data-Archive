@@ -1,13 +1,15 @@
 ---
-aliases:
-- null
+aliases: []
 category: STATISTICS
 date modified: 27-09-2025
 tags:
 - analysis
 - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
-What is the meaning of [[Correlation]] does not imply causation?
+What does "[[Correlation]] does not imply causation" mean?
 
 Correlation measures the statistical association between two variables, while causation implies a cause-and-effect relationship. 
 

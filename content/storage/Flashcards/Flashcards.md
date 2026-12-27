@@ -185,14 +185,14 @@ To do:
 - The Central Limit Theorem states that the distribution of the sum of a large number of independent random variables approaches a {{normal distribution}}.
 - Statistics is the science of collecting, analyzing, interpreting, presenting, and organizing data to understand the world, which is made of {{probabilities}}.
 
-### [[Hypothesis testing]]
+### [[Hypothesis Testing]]
 - In hypothesis testing, the {{null hypothesis}} ($H_0$) is tested against the alternative hypothesis ($H_1$). Accepting the null hypothesis means there is {{insufficient evidence}} to support the alternative hypothesis.
 - The T-test is an example of a statistical test used to compare the {{means of two groups}}.
 
 ### [[Covariance]]
 - Covariance measures the degree to which two random variables {{change together}}. A positive covariance indicates that as one variable increases, the other variable tends to {{also increase}}.
 
-### [[Standard deviation]]
+### [[Standard Deviation]]
 - Standard deviation quantifies the amount of {{variation or dispersion}} in a set of data values.
 - A small standard deviation indicates that data points are {{close to the mean}}.
 
@@ -213,7 +213,7 @@ To do:
 ### [[Statistical Assumptions]]
 - The assumption of normality posits that the data follows a {{normal distribution}}, which is crucial for many statistical tests.
 
-### [[Hypothesis testing]]
+### [[Hypothesis Testing]]
 - In hypothesis testing, the null hypothesis ($H_0$) states that there is {{no effect or no difference}}.
 
 ### [[Regression]]

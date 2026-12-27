@@ -4,6 +4,13 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
+hub:
+  - "[[Statistics]]"
+  - "[[Normalisation]]"
+related:
+  - "[[Z-Test]]"
+  - "[[Z-Normalisation]]"
+status: draft
 ---
 Z-scores standardize a value relative to a distribution by measuring how many standard deviations it is from the mean. This is useful for [[Outliers|Outliers]] and [[Normalisation]].
 

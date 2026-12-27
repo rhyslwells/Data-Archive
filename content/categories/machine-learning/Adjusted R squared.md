@@ -6,9 +6,9 @@ tags:
 - evaluation
 - statistics
 ---
-Adjusted R-squared is a [[Regression Metrics]]or assessing the quality of a regression model, ==especially when multiple predictors== are involved. It helps ensure that the model remains [[parsimonious]] while still providing a good fit to the data.
+Adjusted R-squared is a [[Regression Metrics]]or assessing the quality of a regression model, ==especially when multiple predictors== are involved. It helps ensure that the model remains [[Parsimonious|parsimonious]] while still providing a good fit to the data.
 
-When evaluating a regression model, if you notice a ==large difference== between [[R squared]] and adjusted R², it indicates that the additional predictors may not be improving the model's performance.
+When evaluating a regression model, if you notice a ==large difference== between [[R Squared]] and adjusted R², it indicates that the additional predictors may not be improving the model's performance.
 
 In such cases, it may be beneficial to drop those extra variables to simplify the model without sacrificing predictive power.
 

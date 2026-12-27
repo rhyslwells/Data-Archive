@@ -18,7 +18,7 @@ tags:
 Math on words: Turn words into coordinates.
 Statistics on words: Given context what is the probability of whats next.
 Vectors on words. [[Cosine Similarity]]
-How train: Use [[Markov chain]] for prediction of the next [[Tokenisation]]
+How train: Use [[Markov Chain]] for prediction of the next [[Tokenisation]]
 
 
 Tokeniser: map from token to number

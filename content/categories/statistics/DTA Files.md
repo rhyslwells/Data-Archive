@@ -1,11 +1,15 @@
 ---
-aliases: []
+aliases:
+  - dta
 category: STATISTICS
 date modified: 25-12-2025
 tags:
   - data_management
   - data_storage
   - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 
 A **`.dta` file** is the native data format used by **Stata**, whereas a **`.csv` file** is a plain-text, tool-agnostic format. They serve similar purposes (tabular data storage) but differ significantly in structure and capabilities.
@@ -102,5 +106,3 @@ A common pattern is:
 
 * **Authoritative data** stored as `.dta`
 * **Exchange and integration** done via `.csv`
-
-If you want, I can also compare `.dta` with `.parquet` or discuss best practices for converting `.dta` into analytics pipelines.

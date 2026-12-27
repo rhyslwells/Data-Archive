@@ -1,11 +1,13 @@
 ---
-aliases:
-- null
+aliases: []
 category: STATISTICS
 date modified: 27-09-2025
 tags:
 - analysis
 - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 Factor Analysis (FA) is a statistical method used for:
 - [[Dimensionality Reduction]],
@@ -24,8 +26,3 @@ In simpler terms, it helps reduce a large number of variables into fewer factors
     - Unique variance: Specific to each observed variable.
 
 In [[ML_Tools]] see: [[Factor_Analysis.py]]
-
-### Next Steps:
-
-1. Would you like to visualize the factors to understand how the data clusters in the new latent space?
-2. Should we explore the relationships between the factors and target classes (e.g., species in the Iris dataset)?

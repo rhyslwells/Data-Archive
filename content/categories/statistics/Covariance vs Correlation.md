@@ -1,19 +1,21 @@
 ---
-aliases:
-- null
+aliases: []
 category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
-[[Covariance]] provides a basic measure of how two variables move together, correlation offers a more [[Interpretability]] and standardized way to understand their relationship.
+[[Covariance]] provides a basic measure of how two variables move together, while correlation offers a more [[Interpretability|interpretable]] and standardized way to understand their relationship.
 
 Definition:
    - Covariance measures the degree to which two variables change together. It can take any value, which makes it difficult to interpret the strength of the relationship.
    - Correlation, on the other hand, is a standardized measure of the relationship between two variables, ranging from -1 to 1. This standardization allows for easier interpretation of the strength and direction of the relationship.
 
 Formula:
-   - Correlation is derived from covariance. The formula for the correlation coefficient $r$between two variables $X$ and $Y$ is:
+   - Correlation is derived from covariance. The formula for the correlation coefficient $r$ between two variables $X$ and $Y$ is:
    $$
    r = \frac{\text{Cov}(X, Y)}{\sigma_X \sigma_Y}
    $$

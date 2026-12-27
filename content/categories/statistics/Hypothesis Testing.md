@@ -4,6 +4,9 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 Used to draw inferences about population parameters based on sample data. The process involves the formulation of two competing hypotheses: the null hypothesis ($H_0$) and the alternative hypothesis ($H_1$). 
 
@@ -12,16 +15,16 @@ Used to draw inferences about population parameters based on sample data. The pr
 - Alternative Hypothesis ($H_1$): The hypothesis that indicates the presence of an effect or a difference.
 - P-value: A measure that helps determine the strength of the evidence against $H_0$. A small p-value (typically $< 0.05$) suggests that we reject $H_0$, indicating that the observed effect is statistically significant.
 ### Decision Making
-- Accepting $H_0$: This means there is insufficient evidence to support the alternative hypothesis, suggesting that any observed effect could be due to random chance.
+- Failing to reject $H_0$: This means there is insufficient evidence to support the alternative hypothesis, suggesting that any observed effect could be due to random chance.
 - Rejecting $H_0$: This indicates that there is enough statistical evidence to conclude that the status quo does not represent the truth.
 ### Limitations
 Hypothesis testing is subject to Type I errors (false positives) and Type II errors (false negatives). A small p-value does not guarantee practical significance or causation, and results can be influenced by sample variability.
 
 ### Example
-An example of hypothesis testing is conducting a [[T-test]] to compare the means of two groups. The null hypothesis states that the means are equal ($H_0: \mu_1 = \mu_2$), while the alternative hypothesis states they are not equal ($H_1: \mu_1 \neq \mu_2$).
+An example of hypothesis testing is conducting a [[T-Test]] to compare the means of two groups. The null hypothesis states that the means are equal ($H_0: \mu_1 = \mu_2$), while the alternative hypothesis states they are not equal ($H_1: \mu_1 \neq \mu_2$).
 
 ### Important Notes
-- Hypothesis testing relies on the formulation of $H_0$ and $H_1$, and the decision to accept or reject $H_0$ is based on the [[p values]].
+- Hypothesis testing relies on the formulation of $H_0$ and $H_1$, and the decision to reject or fail to reject $H_0$ is based on the [[P Values|p values]].
 - A small p-value indicates statistical significance but does not imply practical relevance or causation.
 
 ### Follow-up Questions and Answers

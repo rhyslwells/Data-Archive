@@ -17,7 +17,7 @@ Types of plots:
 - [[Scatter Plots]]
 - [[Boxplot]]
 - [[Histogram]]
-- [[Grouped plots]]
+- [[Grouped Plots]]
 - [[Q-Q Plot]]
 - [[Heatmap]]
 

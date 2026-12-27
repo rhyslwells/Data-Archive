@@ -18,7 +18,7 @@ https://github.com/unpingco/Python-for-Probability-Statistics-and-Machine-Learni
 
 Portal for all statistics notes:
 
-[[Statistical theorems]]
+[[Statistical Theorems]]
 
 [[Statistical Assumptions]]
 
@@ -34,28 +34,28 @@ Portal for all statistics notes:
 
 [[Proportional Hazard Model]]: time to an event
 
-[[Hypothesis testing]]
-[[p values]]
+[[Hypothesis Testing]]
+[[P Values|p values]]
 [[Confidence Interval]]
 
 [[Central Limit Theorem]]
 
 [[Correlation vs Causation]]
 
-[[Markov chain]]
+[[Markov Chain]]
 
-[[parametric vs non-parametric tests]]
+[[Parametric vs Non-Parametric Tests|parametric vs non-parametric tests]]
 
 [[Multicollinearity]]
 
-[[univariate vs multivariate]]
+[[Univariate vs Multivariate|univariate vs multivariate]]
 
 [[R]]
 [[tidyverse]]: visualisation in R
 
 [[Over parameterised models]]
 
-[[Casual Inference]]
+[[Causal Inference]]
 
 [[Bootstrap Sampling]]
 
@@ -65,7 +65,7 @@ Estimation Problems: using data to estimate model parameters
 - [[Maximum Likelihood Estimation]]
 - [[Expectation Maximisation Algorithm]]
 
-[[Likelihood ratio]]: [[Type I Error (False Positive)]] UMP test. used to maximise power. [[T-test]] is a consequence of this.
+[[Likelihood ratio]]: [[Type I Error (False Positive)]] UMP test. used to maximise power. [[T-Test]] is a consequence of this.
 
 [[Estimator]]
 

@@ -1,12 +1,14 @@
 ---
-aliases:
-  - 
+aliases: []
 category: STATISTICS
 date modified: 27-09-2025
 tags:
   - selection
   - statistics
   - term
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 **Parsimonious** refers to a principle in [[Model Selection]] and statistical modeling that emphasizes ==simplicity==. In the context of regression and other statistical models, a parsimonious model is one that explains the data with the fewest possible parameters or predictors while still providing a good fit.
 

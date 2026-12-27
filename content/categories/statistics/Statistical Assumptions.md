@@ -5,6 +5,9 @@ date modified: 27-09-2025
 tags:
 - explainability
 - selection
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 Statistical assumptions are essential conditions that must be met for various statistical methods and models to produce valid results. Necessary for robustness and reliability of statistical analyses. If any assumptions are violated, it may be necessary to employ alternative statistical methods or to transform the data accordingly.
 
@@ -14,9 +17,9 @@ Purpose of Statistical Assumptions:
 
 #### Key Assumptions:
 
-- [[Assumption of Normality]]: This assumption posits that the data follows a normal distribution. Many [[categories/statistics/Statistical Tests]], such as t-tests and [[ANOVA]], rely on this assumption to validate their results. If the data is not normally distributed, alternative methods or transformations may be necessary. Heavy tailed distributions can violate this.
+- [[Assumption of Normality]]: This assumption posits that the data follows a normal distribution. Many [[categories/statistics/Statistical Tests]], such as t-tests and [[ANOVA]], rely on this assumption to validate their results. If the data is not normally distributed, alternative methods or transformations may be necessary. Heavy-tailed distributions can violate this.
 
-- Homoscedasticity: This refers to the assumption that the variance of the residuals (errors) remains constant across all levels of the independent variable(s). Violations of this assumption can lead to inefficient estimates and impact [[Hypothesis testing]].
+- Homoscedasticity: This refers to the assumption that the variance of the residuals (errors) remains constant across all levels of the independent variable(s). Violations of this assumption can lead to inefficient estimates and impact [[Hypothesis Testing]].
 	- Huber Error?
 
 - ==Independence==: This assumption states that the observations in the dataset should be independent of one another. Dependence among observations can result in biased estimates and incorrect conclusions.
@@ -44,5 +47,5 @@ Consequences of Violating Assumptions: Understanding the implications of assumpt
 
 Transformations and Alternatives: When assumptions are violated, consider:
   - Data Transformations: Such as log, square root, or Box-Cox transformations to meet assumptions.
-  - Alternative Methods: Using robust statistical techniques that are less sensitive to assumption violations, such as bootstrapping or [[non-parametric]] tests.
+  - Alternative Methods: Using robust statistical techniques that are less sensitive to assumption violations, such as bootstrapping or [[Non-Parametric|non-parametric]] tests.
   - Contextual Relevance: The relevance of specific assumptions may vary depending on the context of the analysis and the nature of the data. Always consider the specific characteristics of the dataset when evaluating assumptions.

@@ -5,6 +5,9 @@ date modified: 27-09-2025
 tags:
 - statistics
 - visualization
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 The mean represents the arithmetic average, sensitive to [[Outliers|outliers]], while the median is the middle value, robust to skewed data.  
 

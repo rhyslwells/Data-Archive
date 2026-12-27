@@ -6,6 +6,9 @@ tags:
 - code_snippet
 - math
 - security
+hub:
+  - "[[Mathematics]]"
+status: draft
 ---
 Cryptography is the foundation of digital [[Data Security]], enabling privacy and secure communication over the internet.
 

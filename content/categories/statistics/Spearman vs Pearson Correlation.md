@@ -5,6 +5,9 @@ date modified: 27-09-2025
 tags:
 - analysis
 - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 Spearman [[Correlation]] is a rank-based measure of association, whereas Pearson correlation quantifies the strength of a linear relationship between two continuous variables.
 ### Key Differences
@@ -20,7 +23,7 @@ Spearman [[Correlation]] is a rank-based measure of association, whereas Pearson
      * Non-normal [[Distributions]]
      * Nonlinear but monotonic relationships
 
-1. Sensitivity to [[storage/utils/file_getter/selected_files/Outliers|Outliers]]
+1. Sensitivity to [[Outliers]]
    * Pearson is sensitive to outliers, as it directly uses raw values.
    * Spearman works on ranks, making it more robust to extreme values or skewed distributions.
 
@@ -50,7 +53,7 @@ np.random.seed(0)
 x = np.random.choice([0, 1, 2, 3, 4], size=100, p=[0.2, 0.3, 0.3, 0.15, 0.05])
 
 # Simulate y: nonlinear monotonic trend with noise
-y = x2 + np.random.normal(0, 2, size=100)
+y = x**2 + np.random.normal(0, 2, size=100)
 
 # Inject outliers
 y[::15] += np.random.randint(10, 20, size=7)

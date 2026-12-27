@@ -20,7 +20,7 @@ In [[DE_Tools]] see:
    - Wide to Long Transformation: `melt` helps in converting data with many columns (wide format) into a more normalized form with fewer columns (long format). This is useful for many statistical and visualization libraries that prefer long-format data.
    
 1. Easier Analysis and [[Data Visualisation]]:
-   - Compatibility with Plotting Libraries: Many plotting libraries like `[[seaborn]]` and `ggplot` require data in a long format for creating certain types of plots, such as [[Grouped plots]].
+   - Compatibility with Plotting Libraries: Many plotting libraries like `[[seaborn]]` and `ggplot` require data in a long format for creating certain types of plots, such as [[Grouped Plots]].
 
 1. Simplifying Complex Data Structures:
    - Handling [[Multi-level index]]: If a DataFrame has multiple levels of columns, `melt` can help flatten this structure, making it easier to work with.

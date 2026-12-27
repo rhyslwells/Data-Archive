@@ -4,6 +4,12 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
+hub:
+  - "[[Statistics]]"
+related:
+  - "[[Probability]]"
+  - "[[Prediction Intervals vs Confidence Interval]]"
+status: draft
 ---
 Prediction intervals estimate the range within which a future observation from the same distribution is likely to fall, with a specified confidence level.
 

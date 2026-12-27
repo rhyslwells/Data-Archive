@@ -7,7 +7,7 @@ tags:
 ---
 [[Linear Regression]]
 
-[[T-test]] - to compare means between two populations.
+[[T-Test]] - to compare means between two populations.
 
 [[ANOVA]] - tests 
 

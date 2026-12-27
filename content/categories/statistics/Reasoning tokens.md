@@ -5,10 +5,14 @@ date modified: 27-09-2025
 tags:
 - GenAI
 - math
+hub:
+  - "[[Mathematics]]"
+  - "[[Language Models]]"
+status: draft
 ---
 Transformers rely on pattern recognition and language-based reasoning.
 
-**Reasoning tokens serve as a mechanism for token-based logical progression**, allowing models like [[ChatGPT]] to simulate math insights by leveraging pattern recognition, token relationships, and sequential reasoning, even without explicit [[Symbolic computation]] or mathematical processing built into the model itself (see [[Mathematical Reasoning in Transformers]]).
+**Reasoning tokens serve as a mechanism for token-based logical progression**, allowing models like [[ChatGPT]] to simulate math insights by leveraging pattern recognition, token relationships, and sequential reasoning, even without explicit [[Symbolic Computation]] or mathematical processing built into the model itself (see [[Mathematical Reasoning in Transformers]]).
 
 In the context of models like ChatGPT, **reasoning tokens** refer to the individual pieces of language that contribute to the step-by-step logical process used by the model to solve problems, including mathematical ones.
 

@@ -5,6 +5,9 @@ date modified: 27-09-2025
 tags:
   - statistics
   - ML_Tools
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 Multicollinearity can impact the performance and [[Interpretability]] of regression models by causing instability in coefficient estimates and complicating the analysis of variable significance. Techniques like PCA can help by transforming correlated variables into uncorrelated principal components, thereby improving model stability and interpretability.
 
@@ -20,17 +23,24 @@ Multicollinearity can impact the performance and [[Interpretability]] of regress
 ### Example Code
 
 ```python
-
-# edit this to explore how to address multi collinusing pca 
-from statsmodels.stats.outliers_influence import variance_inflation_factor
 import pandas as pd
+from sklearn.decomposition import PCA
+from sklearn.preprocessing import StandardScaler
+from statsmodels.stats.outliers_influence import variance_inflation_factor
+from statsmodels.tools.tools import add_constant
 
-variables = data_cleaned[['var1', 'var2', 'var3']]
-vif = pd.DataFrame()
-vif["VIF"] = [variance_inflation_factor(variables.values, i) for i in range(variables.shape[1])]
-vif["features"] = variables.columns
+features = data_cleaned[['var1', 'var2', 'var3']]
 
-# Drop feature with VIF > 10
-data_no_multicollinearity = data_cleaned.drop(['Year'], axis=1)
+# Diagnose: VIF above about 10 suggests multicollinearity
+X = add_constant(features)
+vif = pd.DataFrame({
+    "feature": features.columns,
+    "VIF": [variance_inflation_factor(X.values, i) for i in range(1, X.shape[1])],
+})
+
+# Address: replace the correlated features with uncorrelated principal components
+scaled = StandardScaler().fit_transform(features)
+pca = PCA(n_components=0.95)  # keep 95% of the variance
+components = pca.fit_transform(scaled)
 ```
 

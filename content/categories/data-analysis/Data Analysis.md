@@ -16,7 +16,7 @@ Exploration and understanding:
 Forward looking:
 - Predictive: Uses historical data and statistical algorithms to ==forecast future outcome==s. It helps in identifying trends and making predictions about future events based on past data.
 - Prescriptive: Goes a step further by ==recommending actions based on the predictions made==. It uses optimization and simulation algorithms to suggest the best course of action for a given situation.
-- Inferential: Makes inferences and predictions about a population based on a sample of data. It often involves [[Hypothesis testing]] and [[Confidence Interval]].
+- Inferential: Makes inferences and predictions about a population based on a sample of data. It often involves [[Hypothesis Testing]] and [[Confidence Interval]].
 
 ### [[LLM|Large Language Models]] can analyse graphs
 

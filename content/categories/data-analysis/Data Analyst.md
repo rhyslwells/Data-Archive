@@ -22,7 +22,7 @@ Summary:
   
 - Choose the Right Tools: Utilize appropriate tools and software for analysis, such as Excel, R, Python, SQL, or specialized platforms.
   
-- [[Statistics]]: Apply various statistical methods and techniques, such as regression analysis, clustering, and [[Hypothesis testing]].
+- [[Statistics]]: Apply various statistical methods and techniques, such as regression analysis, clustering, and [[Hypothesis Testing]].
   
 - [[Data Visualisation]]: Use visualization techniques to effectively present findings and communicate insights.
   

@@ -12,7 +12,7 @@ These metrics provide various ways to evaluate the performance of regression mod
  [[Mean Absolute Percentage Error]]
  [[Mean Squared Error]]
  [[Root Mean Squared Error]]
- [[R squared]]
+ [[R Squared]]
  [[Adjusted R squared]]
  [[Median Absolute Error]]
 ### Evaluating Regression Models

@@ -4,6 +4,13 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - statistics
+hub:
+  - "[[Statistics]]"
+related:
+  - "[[Boxplot]]"
+  - "[[Distributions]]"
+  - "[[Variance in ML]]"
+status: draft
 ---
 Variance in a dataset is a statistical measure that represents the degree of spread or dispersion of the data points around the mean (average) of the dataset. 
 

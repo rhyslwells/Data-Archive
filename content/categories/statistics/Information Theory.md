@@ -4,6 +4,9 @@ category: STATISTICS
 date modified: 27-09-2025
 tags:
 - math
+hub:
+  - "[[Mathematics]]"
+status: draft
 ---
 Information theory is a mathematical framework for quantifying the transmission, processing, and storage of information. 
 

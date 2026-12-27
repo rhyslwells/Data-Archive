@@ -5,6 +5,9 @@ date modified: 27-03-2026
 tags:
   - modeling
   - statistics
+hub:
+  - "[[Statistics]]"
+status: draft
 ---
 ## Model understanding through predictions ([[Model Evaluation by Prediction Difference]])
  

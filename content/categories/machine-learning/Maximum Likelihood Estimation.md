@@ -29,7 +29,7 @@ Properties of a MLE:
 Assumptions for MLE:
 - Regularity
 
-[[parametric vs non-parametric models]]
+[[Parametric vs Non-Parametric Models|parametric vs non-parametric models]]
 
 Likelihood is a function of a parameter
 

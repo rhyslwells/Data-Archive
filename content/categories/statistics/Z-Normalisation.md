@@ -5,6 +5,10 @@ date modified: 27-09-2025
 tags:
 - preprocessing
 - transformation
+hub:
+  - "[[Preprocessing]]"
+  - "[[Normalisation]]"
+status: draft
 ---
 https://github.com/rhyslwells/ML_Tools/blob/main/Explorations/Preprocess/Outliers/outliers_z_score.py
 
@@ -47,16 +51,17 @@ Where $m$ is the number of examples.
 
 ![[Pasted image 20241224091151.png]]
 
-See that they are centred around 0.
+See that they are centered around 0.
 
 ![[Pasted image 20241224091157.png]]
 
-Below we see that its centered around 0 and been brought together.
+Below we see that it is centered around 0 and has been brought together.
 
 ![[Pasted image 20241224091007.png]]
 
 
-==Rescales the feature values== to a range of [0, 1]. This is useful when you want to ensure that all features contribute equally to the distance calculations.
+### Min-Max Scaling (a Different Method)
+Unlike z-score normalisation, min-max scaling ==rescales the feature values== to a range of [0, 1]. This is useful when you want to ensure that all features contribute equally to the distance calculations.
 ```python
 from sklearn.preprocessing import MinMaxScaler
 scaler = MinMaxScaler()

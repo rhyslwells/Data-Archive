@@ -1,11 +1,15 @@
 ---
-aliases:
-- null
+aliases: []
 category: STATISTICS
 date modified: 27-09-2025
 tags:
 - management
 - statistics
+hub:
+  - "[[Statistics]]"
+  - "[[Data Cleansing]]"
+  - "[[Preprocessing]]"
+status: draft
 ---
 Handling different [[Distributions]] is needed for developing robust, fair, and accurate machine learning models that can adapt to a wide range of data environments.
 

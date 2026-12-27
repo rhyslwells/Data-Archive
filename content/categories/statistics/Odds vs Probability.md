@@ -5,6 +5,10 @@ date modified: 27-09-2025
 tags:
 - math
 - statistics
+hub:
+  - "[[Statistics]]"
+  - "[[Mathematics]]"
+status: draft
 ---
 The terms [[Odds]] and [[Probability]] are related but distinct concepts used to describe the likelihood of events.
 

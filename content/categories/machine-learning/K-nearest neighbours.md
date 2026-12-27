@@ -7,7 +7,7 @@ tags:
 - classifier
 - ml
 ---
-K-Nearest Neighbors is a [[non-parametric]], [[Supervised Learning]] algorithm used for both classification and regression tasks. It predicts the label of a new data point based on the labels of its $k$ nearest neighbors in the training data, where $k$ is a user-defined positive integer.
+K-Nearest Neighbors is a [[Non-Parametric|non-parametric]], [[Supervised Learning]] algorithm used for both classification and regression tasks. It predicts the label of a new data point based on the labels of its $k$ nearest neighbors in the training data, where $k$ is a user-defined positive integer.
 
 ### How It Works
 
@@ -17,7 +17,7 @@ K-Nearest Neighbors is a [[non-parametric]], [[Supervised Learning]] algorithm u
 * Choice of $k$: Small $k$: sensitive to noise, Large $k$ : smoother but may blur decision boundaries
 ### Characteristics
 
-* [[non-parametric]]: Makes no assumptions about the underlying data distribution.
+* [[Non-Parametric|non-parametric]]: Makes no assumptions about the underlying data distribution.
 * Instance-based: Stores training data and delays computation until prediction.
 * Simple and [[Interpretability|interpretable]]: Easy to understand and implement.
 * Computationally expensive: Requires distance computation to all training points at prediction time.

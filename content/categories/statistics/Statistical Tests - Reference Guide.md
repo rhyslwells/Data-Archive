@@ -1,3 +1,14 @@
+---
+hub:
+  - "[[Statistics]]"
+related:
+  - "[[Statistical Tests]]"
+status: draft
+aliases: []
+category: STATISTICS
+tags:
+  - statistics
+---
 # Statistical Tests Reference Guide
 
 ## Purpose
